@@ -1,0 +1,338 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "BrewCraftLab" [ref=e4] [cursor=pointer]:
+        - /url: /
+      - navigation "Primary navigation" [ref=e5]:
+        - button "Equipment" [ref=e7]
+        - link "Starter Kits" [ref=e10] [cursor=pointer]:
+          - /url: /shop/starter-kits
+        - link "Learn" [ref=e11] [cursor=pointer]:
+          - /url: /learn
+        - link "Our Method" [ref=e12] [cursor=pointer]:
+          - /url: /about
+      - generic [ref=e13]:
+        - button "Search" [ref=e14]
+        - link "Account" [ref=e18] [cursor=pointer]:
+          - /url: /account
+        - button "Cart" [ref=e22]
+  - main [ref=e27]:
+    - main [ref=e28]:
+      - region [ref=e29]:
+        - generic [ref=e31]:
+          - img "Home brewer recording a batch in a workshop" [ref=e32]
+          - generic [ref=e34]:
+            - generic [ref=e35]:
+              - generic [ref=e36]:
+                - generic [ref=e37]: Built for the next batch
+                - generic [ref=e38]: Log no. 001—2026
+              - generic [ref=e39]:
+                - paragraph [ref=e40]: Equipment for small-batch makers
+                - heading [level=1] [ref=e41]:
+                  - text: Make something
+                  - emphasis [ref=e42]: worth sharing.
+                - paragraph [ref=e43]: Dependable tools, useful specifications, and clear guidance for brewers who care about every decision from setup to pour.
+                - generic [ref=e44]:
+                  - link "Build your setup" [ref=e45] [cursor=pointer]:
+                    - /url: /shop/starter-kits
+                  - link "Shop equipment" [ref=e49] [cursor=pointer]:
+                    - /url: /shop
+              - generic [ref=e52]:
+                - paragraph [ref=e53]: Start with a system
+                - generic [ref=e54]:
+                  - link "Starter systems" [ref=e55] [cursor=pointer]:
+                    - /url: /shop/starter-kits
+                  - link "Measurement" [ref=e59] [cursor=pointer]:
+                    - /url: /shop/testing-tools
+                  - link "Fermentation" [ref=e63] [cursor=pointer]:
+                    - /url: /shop/fermentation
+            - complementary [ref=e67]:
+              - generic [ref=e68]:
+                - paragraph [ref=e69]: The Batch Ledger
+                - heading "Good tools. Clear notes. Better batches." [level=2] [ref=e70]
+                - paragraph [ref=e71]: A considered workbench for the next small-batch experiment.
+                - link "Explore fermentation equipment" [ref=e72] [cursor=pointer]:
+                  - /url: /shop/fermentation
+      - region [ref=e76]:
+        - generic [ref=e77]:
+          - generic [ref=e78]:
+            - generic [ref=e79]:
+              - paragraph [ref=e80]: Choose by process
+              - heading "Shop the way you brew, not the way a catalog is filed." [level=2] [ref=e81]:
+                - text: Shop the way you brew,
+                - generic [ref=e82]: not the way a catalog is filed.
+            - paragraph [ref=e83]: Start with the job in front of you. Each stage brings together the equipment that supports the next clear decision.
+          - generic [ref=e84]:
+            - article [ref=e85]:
+              - link "01 / Stage 19 tools Prepare Starter kits and the essentials that make brew day easier to organize." [ref=e86] [cursor=pointer]:
+                - /url: /shop/starter-kits
+                - generic [ref=e87]:
+                  - generic [ref=e88]: 01 / Stage
+                  - generic [ref=e89]: 19 tools
+                - generic [ref=e91]:
+                  - heading "Prepare" [level=3] [ref=e93]
+                  - paragraph [ref=e97]: Starter kits and the essentials that make brew day easier to organize.
+            - article [ref=e98]:
+              - link "02 / Stage 20 tools Measure Testing tools for temperature, gravity, and the readings that guide a batch." [ref=e99] [cursor=pointer]:
+                - /url: /shop/testing-tools
+                - generic [ref=e100]:
+                  - generic [ref=e101]: 02 / Stage
+                  - generic [ref=e102]: 20 tools
+                - generic [ref=e104]:
+                  - heading "Measure" [level=3] [ref=e106]
+                  - paragraph [ref=e110]: Testing tools for temperature, gravity, and the readings that guide a batch.
+            - article [ref=e111]:
+              - link "03 / Stage 20 tools Ferment Vessels and accessories for the stage where time does the important work." [ref=e112] [cursor=pointer]:
+                - /url: /shop/fermentation
+                - generic [ref=e113]:
+                  - generic [ref=e114]: 03 / Stage
+                  - generic [ref=e115]: 20 tools
+                - generic [ref=e117]:
+                  - heading "Ferment" [level=3] [ref=e119]
+                  - paragraph [ref=e123]: Vessels and accessories for the stage where time does the important work.
+            - article [ref=e124]:
+              - link "04 / Stage 21 tools Package Bottling and presentation tools for a clean, considered finish." [ref=e125] [cursor=pointer]:
+                - /url: /shop/bottling-accessories
+                - generic [ref=e126]:
+                  - generic [ref=e127]: 04 / Stage
+                  - generic [ref=e128]: 21 tools
+                - generic [ref=e130]:
+                  - heading "Package" [level=3] [ref=e132]
+                  - paragraph [ref=e136]: Bottling and presentation tools for a clean, considered finish.
+          - generic [ref=e137]:
+            - generic [ref=e138]:
+              - paragraph [ref=e139]: Between every batch
+              - paragraph [ref=e140]: Keep the bench clean, dry, and ready.
+            - link "Shop cleaning tools" [ref=e141] [cursor=pointer]:
+              - /url: /shop/cleaning-tools
+      - region [ref=e144]:
+        - generic [ref=e146]:
+          - generic [ref=e147]:
+            - generic [ref=e148]:
+              - paragraph [ref=e149]: Bench-tested favorites
+              - heading "The useful core of a serious setup." [level=2] [ref=e150]
+              - paragraph [ref=e151]: Practical equipment selected from the catalog for clear purpose, useful detail, and a permanent place on the bench.
+            - link "View all 100 tools" [ref=e152] [cursor=pointer]:
+              - /url: /shop
+          - article [ref=e155]:
+            - link "Craft A Brew - American Pale Ale - Beer Making Kit - Make Your Own Craft Beer... Tool / 01" [ref=e156] [cursor=pointer]:
+              - /url: /product/craft-a-brew-american-pale-ale-beer-making-kit-make-your-own-craft-beer
+              - img "Craft A Brew - American Pale Ale - Beer Making Kit - Make Your Own Craft Beer..." [ref=e157]
+              - generic [ref=e158]: Tool / 01
+            - generic [ref=e159]:
+              - generic [ref=e160]:
+                - paragraph [ref=e161]: Starter Kits
+                - generic [ref=e162]: "4.5"
+              - link [ref=e166] [cursor=pointer]:
+                - /url: /product/craft-a-brew-american-pale-ale-beer-making-kit-make-your-own-craft-beer
+                - heading "Craft A Brew - American Pale Ale - Beer Making Kit - Make Your Own Craft Beer..." [level=3] [ref=e167]
+              - paragraph [ref=e168]: 98 catalog reviews
+              - generic [ref=e169]:
+                - generic [ref=e170]:
+                  - paragraph [ref=e171]: $112.70
+                  - paragraph [ref=e172]: $446.63
+                - button "Add Craft A Brew - American Pale Ale - Beer Making Kit - Make Your Own Craft Beer... to cart" [ref=e173]: Add
+          - article [ref=e175]:
+            - link "Wine Making Kit Home Brewing - Complete Grape Juice Brew Starter Set for Begi... Tool / 02" [ref=e176] [cursor=pointer]:
+              - /url: /product/wine-making-kit-home-brewing-complete-grape-juice-brew-starter-set-for-begi
+              - img "Wine Making Kit Home Brewing - Complete Grape Juice Brew Starter Set for Begi..." [ref=e177]
+              - generic [ref=e178]: Tool / 02
+            - generic [ref=e179]:
+              - generic [ref=e180]:
+                - paragraph [ref=e181]: Starter Kits
+                - generic [ref=e182]: "4.6"
+              - link [ref=e186] [cursor=pointer]:
+                - /url: /product/wine-making-kit-home-brewing-complete-grape-juice-brew-starter-set-for-begi
+                - heading "Wine Making Kit Home Brewing - Complete Grape Juice Brew Starter Set for Begi..." [level=3] [ref=e187]
+              - paragraph [ref=e188]: 127 catalog reviews
+              - generic [ref=e189]:
+                - paragraph [ref=e191]: $201.19
+                - button "Add Wine Making Kit Home Brewing - Complete Grape Juice Brew Starter Set for Begi... to cart" [ref=e192]: Add
+          - article [ref=e194]:
+            - link "Craft A Brew - Oktoberfest Ale - Beer Making Kit - Make Your Own Craft Beer - Complete Equipment and Tool / 03" [ref=e195] [cursor=pointer]:
+              - /url: /product/craft-a-brew-oktoberfest-ale-beer-making-kit-make-your-own-craft-beer-complete-equipment-and
+              - img "Craft A Brew - Oktoberfest Ale - Beer Making Kit - Make Your Own Craft Beer - Complete Equipment and" [ref=e196]
+              - generic [ref=e197]: Tool / 03
+            - generic [ref=e198]:
+              - generic [ref=e199]:
+                - paragraph [ref=e200]: Starter Kits
+                - generic [ref=e201]: "4.6"
+              - link [ref=e205] [cursor=pointer]:
+                - /url: /product/craft-a-brew-oktoberfest-ale-beer-making-kit-make-your-own-craft-beer-complete-equipment-and
+                - heading "Craft A Brew - Oktoberfest Ale - Beer Making Kit - Make Your Own Craft Beer - Complete Equipment and" [level=3] [ref=e206]
+              - paragraph [ref=e207]: 200 catalog reviews
+              - generic [ref=e208]:
+                - generic [ref=e209]:
+                  - paragraph [ref=e210]: $372.19
+                  - paragraph [ref=e211]: $118.80
+                - button "Add Craft A Brew - Oktoberfest Ale - Beer Making Kit - Make Your Own Craft Beer - Complete Equipment and to cart" [ref=e212]: Add
+      - region [ref=e214]:
+        - generic [ref=e215]:
+          - generic [ref=e216]:
+            - paragraph [ref=e217]: The BrewCraft Method
+            - heading [level=2] [ref=e218]:
+              - text: A better batch starts
+              - emphasis [ref=e219]: before brew day.
+            - paragraph [ref=e220]: We organize equipment around the part it plays in your process, so the useful details stay visible and the next step stays clear.
+            - generic [ref=e221]:
+              - generic [ref=e222]:
+                - generic [ref=e223]: "01"
+                - heading "Choose by the decision" [level=3] [ref=e224]
+                - paragraph [ref=e225]: Every tool should make a brewing choice clearer.
+              - generic [ref=e226]:
+                - generic [ref=e227]: "02"
+                - heading "Read the useful details" [level=3] [ref=e228]
+                - paragraph [ref=e229]: Capacity, material, and use case stay visible.
+              - generic [ref=e230]:
+                - generic [ref=e231]: "03"
+                - heading "Improve the next batch" [level=3] [ref=e232]
+                - paragraph [ref=e233]: A repeatable process matters more than more gear.
+            - link "Read our method" [ref=e234] [cursor=pointer]:
+              - /url: /about
+          - generic [ref=e238]:
+            - img "Batch notebook and measuring glassware on a home-brewing workbench" [ref=e239]
+            - generic [ref=e241]: Method / the considered workbench
+            - generic [ref=e242]:
+              - generic [ref=e243]:
+                - generic [ref=e244]: Catalog
+                - strong [ref=e245]: 100 tools
+              - generic [ref=e246]:
+                - generic [ref=e247]: Categories
+                - strong [ref=e248]: 5 stages
+              - generic [ref=e249]:
+                - generic [ref=e250]: Focus
+                - strong [ref=e251]: Small batch
+      - region [ref=e252]:
+        - generic [ref=e253]:
+          - generic [ref=e254]:
+            - generic [ref=e255]:
+              - paragraph [ref=e256]: Batch notes / issue 04
+              - heading [level=2] [ref=e257]:
+                - text: Knowledge for
+                - emphasis [ref=e258]: the workbench.
+            - link "Open the journal" [ref=e259] [cursor=pointer]:
+              - /url: /learn
+          - generic [ref=e263]:
+            - article [ref=e264]:
+              - link "Begin here · 8 min 01 Your first small-batch setup, without the guesswork. A practical route through the tools, space, and habits that matter first." [ref=e265] [cursor=pointer]:
+                - /url: /learn/beginner-guide
+                - generic [ref=e266]:
+                  - generic [ref=e267]: Begin here · 8 min
+                  - generic [ref=e268]: "01"
+                - generic [ref=e269]:
+                  - heading "Your first small-batch setup, without the guesswork." [level=3] [ref=e270]
+                  - paragraph [ref=e272]: A practical route through the tools, space, and habits that matter first.
+            - article [ref=e276]:
+              - link "Process · 6 min 02 Better readings, cleaner decisions. Use temperature and gravity as useful signals rather than isolated numbers." [ref=e277] [cursor=pointer]:
+                - /url: /learn/brewing-tips
+                - generic [ref=e278]:
+                  - generic [ref=e279]: Process · 6 min
+                  - generic [ref=e280]: "02"
+                - generic [ref=e281]:
+                  - heading "Better readings, cleaner decisions." [level=3] [ref=e282]
+                  - paragraph [ref=e284]: Use temperature and gravity as useful signals rather than isolated numbers.
+            - article [ref=e288]:
+              - link "Workspace · 5 min 03 Build a brewing bench that stays usable. Arrange a small workspace around the sequence of the batch." [ref=e289] [cursor=pointer]:
+                - /url: /learn/setup-ideas
+                - generic [ref=e290]:
+                  - generic [ref=e291]: Workspace · 5 min
+                  - generic [ref=e292]: "03"
+                - generic [ref=e293]:
+                  - heading "Build a brewing bench that stays usable." [level=3] [ref=e294]
+                  - paragraph [ref=e296]: Arrange a small workspace around the sequence of the batch.
+      - region [ref=e300]:
+        - generic [ref=e301]:
+          - generic [ref=e302]:
+            - paragraph [ref=e303]: Notes from the bench
+            - heading "Make the next batch count." [level=2] [ref=e304]
+          - generic [ref=e305]:
+            - paragraph [ref=e306]: Monthly brewing notes, useful tools, and practical ideas for a clearer process. Kept concise on purpose.
+            - generic [ref=e307]:
+              - generic [ref=e308]: Email address
+              - textbox "Email address" [ref=e309]:
+                - /placeholder: Your email address
+              - button "Join the batch list" [ref=e310]
+  - contentinfo [ref=e313]:
+    - generic [ref=e314]:
+      - generic [ref=e315]:
+        - generic [ref=e316]:
+          - link "B BrewCraft Lab" [ref=e317] [cursor=pointer]:
+            - /url: /
+            - generic [ref=e318]: B
+            - generic [ref=e319]:
+              - generic [ref=e320]: BrewCraft
+              - generic [ref=e321]: Lab
+          - paragraph [ref=e322]: Tools for small batch creators. Designed to make the work more precise, organized, and enjoyable.
+        - generic [ref=e323]:
+          - heading "Shop" [level=4] [ref=e324]
+          - list [ref=e325]:
+            - listitem [ref=e326]:
+              - link "Starter Kits" [ref=e327] [cursor=pointer]:
+                - /url: /shop/starter-kits
+            - listitem [ref=e328]:
+              - link "Fermentation" [ref=e329] [cursor=pointer]:
+                - /url: /shop/fermentation
+            - listitem [ref=e330]:
+              - link "Testing Tools" [ref=e331] [cursor=pointer]:
+                - /url: /shop/testing-tools
+            - listitem [ref=e332]:
+              - link "Cleaning Tools" [ref=e333] [cursor=pointer]:
+                - /url: /shop/cleaning-tools
+        - generic [ref=e334]:
+          - heading "Company" [level=4] [ref=e335]
+          - list [ref=e336]:
+            - listitem [ref=e337]:
+              - link "About Us" [ref=e338] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=e339]:
+              - link "Community" [ref=e340] [cursor=pointer]:
+                - /url: /community
+            - listitem [ref=e341]:
+              - link "Learn" [ref=e342] [cursor=pointer]:
+                - /url: /learn
+            - listitem [ref=e343]:
+              - link "Contact" [ref=e344] [cursor=pointer]:
+                - /url: /contact
+        - generic [ref=e345]:
+          - heading "Support" [level=4] [ref=e346]
+          - list [ref=e347]:
+            - listitem [ref=e348]:
+              - link "Shipping Policy" [ref=e349] [cursor=pointer]:
+                - /url: /policies/shipping
+            - listitem [ref=e350]:
+              - link "Return Policy" [ref=e351] [cursor=pointer]:
+                - /url: /policies/returns
+            - listitem [ref=e352]:
+              - link "Refund Policy" [ref=e353] [cursor=pointer]:
+                - /url: /policies/refund
+            - listitem [ref=e354]:
+              - link "Privacy Policy" [ref=e355] [cursor=pointer]:
+                - /url: /policies/privacy
+            - listitem [ref=e356]:
+              - link "Cookie Policy" [ref=e357] [cursor=pointer]:
+                - /url: /policies/cookie
+            - listitem [ref=e358]:
+              - link "Terms of Service" [ref=e359] [cursor=pointer]:
+                - /url: /policies/terms
+            - listitem [ref=e360]:
+              - link "Accessibility" [ref=e361] [cursor=pointer]:
+                - /url: /policies/accessibility
+            - listitem [ref=e362]:
+              - link "FAQ" [ref=e363] [cursor=pointer]:
+                - /url: /policies/faq
+      - generic [ref=e364]:
+        - generic [ref=e365]:
+          - paragraph [ref=e366]: Payment methods
+          - generic "Supported payment methods" [ref=e368]:
+            - generic "Visa" [ref=e369]
+            - generic "Mastercard" [ref=e372]
+            - generic "American Express" [ref=e375]
+            - generic "Discover" [ref=e378]
+            - generic "PayPal" [ref=e381]
+            - generic "Apple Pay" [ref=e384]
+            - generic "Google Pay" [ref=e387]
+        - generic [ref=e390]:
+          - paragraph [ref=e391]: © 2026 BrewCraft Lab. All rights reserved. Denver, Colorado.
+          - link "Do Not Sell My Personal Information" [ref=e392] [cursor=pointer]:
+            - /url: /policies/privacy
+  - alert [ref=e393]

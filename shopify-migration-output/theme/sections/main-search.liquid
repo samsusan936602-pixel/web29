@@ -1,0 +1,21 @@
+<section class="search-main section-spacing">
+  <div class="page-width">
+    <header class="page-header"><p class="eyebrow eyebrow--terracotta">Catalog search</p><h1>Search equipment</h1></header>
+    <form action="{{ routes.search_url }}" method="get" class="search-main__form" role="search"><label class="visually-hidden" for="SearchInput-{{ section.id }}">Search</label><input id="SearchInput-{{ section.id }}" type="search" name="q" value="{{ search.terms | escape }}" placeholder="Search vessels, testing tools, cleaning gear"><button class="button button--terracotta" type="submit">Search</button></form>
+    {% if search.performed %}
+      <p class="search-main__count">{{ search.results_count }} results for “{{ search.terms }}”</p>
+      {% paginate search.results by 24 %}
+        <div class="product-grid">
+          {% for item in search.results %}
+            {% if item.object_type == 'product' %}{% render 'card-product', product: item %}{% else %}<article class="search-result"><p class="eyebrow">{{ item.object_type }}</p><h2><a href="{{ item.url }}">{{ item.title }}</a></h2><p>{{ item.content | strip_html | truncate: 160 }}</p></article>{% endif %}
+          {% else %}<p class="empty-state">No matching results.</p>{% endfor %}
+        </div>
+        {% if paginate.pages > 1 %}<nav class="pagination" aria-label="Pagination">{{ paginate | default_pagination }}</nav>{% endif %}
+      {% endpaginate %}
+    {% endif %}
+  </div>
+</section>
+
+{% schema %}
+{ "name": "Search", "settings": [] }
+{% endschema %}

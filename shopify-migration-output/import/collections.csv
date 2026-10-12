@@ -1,0 +1,6 @@
+Handle,Title,Description,Sort Order,Published,Theme template,Import note
+starter-kits,Starter Kits,Everything needed to begin a small-batch setup.,manual,FALSE,collection,Create as manual collection after products have passed review.
+fermentation,Fermentation,Vessels and accessories for a considered fermentation process.,manual,FALSE,collection,Create as manual collection after products have passed review.
+testing-tools,Testing Tools,"Tools for temperature, gravity, and useful readings.",manual,FALSE,collection,Create as manual collection after products have passed review.
+bottling-accessories,Bottling Accessories,"Tools for bottling, organizing, and finishing a batch.",manual,FALSE,collection,Create as manual collection after products have passed review.
+cleaning-tools,Cleaning Tools,"Tools to keep the bench clean, dry, and ready.",manual,FALSE,collection,Create as manual collection after products have passed review.

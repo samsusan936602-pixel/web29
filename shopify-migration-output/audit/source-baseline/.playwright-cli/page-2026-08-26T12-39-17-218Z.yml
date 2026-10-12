@@ -1,0 +1,132 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "BrewCraftLab" [ref=e4] [cursor=pointer]:
+        - /url: /
+      - navigation "Primary navigation" [ref=e5]:
+        - button "Equipment" [ref=e7]
+        - link "Starter Kits" [ref=e10] [cursor=pointer]:
+          - /url: /shop/starter-kits
+        - link "Learn" [ref=e11] [cursor=pointer]:
+          - /url: /learn
+        - link "Our Method" [ref=e12] [cursor=pointer]:
+          - /url: /about
+      - generic [ref=e13]:
+        - button "Search" [ref=e14]
+        - link "Account" [ref=e18] [cursor=pointer]:
+          - /url: /account
+        - button "Cart" [ref=e22]
+  - main [ref=e27]:
+    - generic [ref=e28]:
+      - generic [ref=e29]:
+        - img "Contact" [ref=e30]
+        - generic [ref=e32]:
+          - heading "Contact Us" [level=1] [ref=e33]
+          - paragraph [ref=e34]: We're here to help with your brewing journey.
+      - generic [ref=e36]:
+        - generic [ref=e37]:
+          - heading "Get in Touch" [level=2] [ref=e38]
+          - generic [ref=e39]:
+            - generic [ref=e44]:
+              - generic [ref=e45]: Email
+              - generic [ref=e46]: support@brewcraftlab.com
+            - generic [ref=e50]:
+              - generic [ref=e51]: Phone
+              - generic [ref=e52]: +1 (303) 555-0142
+            - generic [ref=e57]:
+              - generic [ref=e58]: Address
+              - generic [ref=e59]: Denver, Colorado, USA
+            - generic [ref=e64]:
+              - generic [ref=e65]: Hours
+              - generic [ref=e66]: Mon-Fri 9AM-5PM MT
+        - generic [ref=e68]:
+          - heading "Send a Message" [level=2] [ref=e69]
+          - textbox "Your Name" [ref=e70]
+          - textbox "Your Email" [ref=e71]
+          - textbox "Subject" [ref=e72]
+          - textbox "Your Message" [ref=e73]
+          - button "Send Message" [ref=e74]
+  - contentinfo [ref=e75]:
+    - generic [ref=e76]:
+      - generic [ref=e77]:
+        - generic [ref=e78]:
+          - link "B BrewCraft Lab" [ref=e79] [cursor=pointer]:
+            - /url: /
+            - generic [ref=e80]: B
+            - generic [ref=e81]:
+              - generic [ref=e82]: BrewCraft
+              - generic [ref=e83]: Lab
+          - paragraph [ref=e84]: Tools for small batch creators. Designed to make the work more precise, organized, and enjoyable.
+        - generic [ref=e85]:
+          - heading "Shop" [level=4] [ref=e86]
+          - list [ref=e87]:
+            - listitem [ref=e88]:
+              - link "Starter Kits" [ref=e89] [cursor=pointer]:
+                - /url: /shop/starter-kits
+            - listitem [ref=e90]:
+              - link "Fermentation" [ref=e91] [cursor=pointer]:
+                - /url: /shop/fermentation
+            - listitem [ref=e92]:
+              - link "Testing Tools" [ref=e93] [cursor=pointer]:
+                - /url: /shop/testing-tools
+            - listitem [ref=e94]:
+              - link "Cleaning Tools" [ref=e95] [cursor=pointer]:
+                - /url: /shop/cleaning-tools
+        - generic [ref=e96]:
+          - heading "Company" [level=4] [ref=e97]
+          - list [ref=e98]:
+            - listitem [ref=e99]:
+              - link "About Us" [ref=e100] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=e101]:
+              - link "Community" [ref=e102] [cursor=pointer]:
+                - /url: /community
+            - listitem [ref=e103]:
+              - link "Learn" [ref=e104] [cursor=pointer]:
+                - /url: /learn
+            - listitem [ref=e105]:
+              - link "Contact" [ref=e106] [cursor=pointer]:
+                - /url: /contact
+        - generic [ref=e107]:
+          - heading "Support" [level=4] [ref=e108]
+          - list [ref=e109]:
+            - listitem [ref=e110]:
+              - link "Shipping Policy" [ref=e111] [cursor=pointer]:
+                - /url: /policies/shipping
+            - listitem [ref=e112]:
+              - link "Return Policy" [ref=e113] [cursor=pointer]:
+                - /url: /policies/returns
+            - listitem [ref=e114]:
+              - link "Refund Policy" [ref=e115] [cursor=pointer]:
+                - /url: /policies/refund
+            - listitem [ref=e116]:
+              - link "Privacy Policy" [ref=e117] [cursor=pointer]:
+                - /url: /policies/privacy
+            - listitem [ref=e118]:
+              - link "Cookie Policy" [ref=e119] [cursor=pointer]:
+                - /url: /policies/cookie
+            - listitem [ref=e120]:
+              - link "Terms of Service" [ref=e121] [cursor=pointer]:
+                - /url: /policies/terms
+            - listitem [ref=e122]:
+              - link "Accessibility" [ref=e123] [cursor=pointer]:
+                - /url: /policies/accessibility
+            - listitem [ref=e124]:
+              - link "FAQ" [ref=e125] [cursor=pointer]:
+                - /url: /policies/faq
+      - generic [ref=e126]:
+        - generic [ref=e127]:
+          - paragraph [ref=e128]: Payment methods
+          - generic "Supported payment methods" [ref=e130]:
+            - generic "Visa" [ref=e131]
+            - generic "Mastercard" [ref=e134]
+            - generic "American Express" [ref=e137]
+            - generic "Discover" [ref=e140]
+            - generic "PayPal" [ref=e143]
+            - generic "Apple Pay" [ref=e146]
+            - generic "Google Pay" [ref=e149]
+        - generic [ref=e152]:
+          - paragraph [ref=e153]: © 2026 BrewCraft Lab. All rights reserved. Denver, Colorado.
+          - link "Do Not Sell My Personal Information" [ref=e154] [cursor=pointer]:
+            - /url: /policies/privacy
+  - alert [ref=e155]

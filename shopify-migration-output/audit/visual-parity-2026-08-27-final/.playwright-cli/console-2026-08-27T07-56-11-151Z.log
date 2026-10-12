@@ -1,0 +1,8 @@
+[    2722ms] [INFO] Slow network is detected. See https://www.chromestatus.com/feature/5636954674692096 for more details. Fallback font will be used while loading: https://cdn.shopify.com/shopify-marketing_assets/static/ShopifySans--regular.woff @ https://advaninchbrewcraft-com-au0nfzqi.myshopify.com/password:0
+[    2724ms] [INFO] Slow network is detected. See https://www.chromestatus.com/feature/5636954674692096 for more details. Fallback font will be used while loading: https://cdn.shopify.com/shopify-marketing_assets/static/ShopifySans--bold.woff2 @ https://advaninchbrewcraft-com-au0nfzqi.myshopify.com/password:0
+[    2750ms] [INFO] Slow network is detected. See https://www.chromestatus.com/feature/5636954674692096 for more details. Fallback font will be used while loading: https://cdn.shopify.com/shopify-marketing_assets/static/ShopifySans--light.woff2 @ https://advaninchbrewcraft-com-au0nfzqi.myshopify.com/password:0
+[    3922ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://cdn.shopify.com/shopify-marketing_assets/static/ShopifySans--regular.woff:0
+[    4303ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://advaninchbrewcraft-com-au0nfzqi.myshopify.com/favicon.ico:0
+[   42910ms] [ERROR] Framing 'https://shop.app/' violates the following Content Security Policy directive: "frame-ancestors 'self' https://shop.app https://admin.shopify.com". The request has been blocked.
+ @ :0
+[   42912ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ chrome-error://chromewebdata/:0

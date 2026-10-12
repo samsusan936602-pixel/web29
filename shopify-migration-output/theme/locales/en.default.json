@@ -1,0 +1,21 @@
+{
+  "general": {
+    "accessibility": {
+      "skip_to_text": "Skip to content",
+      "close": "Close"
+    },
+    "cart": {
+      "title": "Your cart",
+      "empty": "Your cart is empty.",
+      "checkout": "Checkout",
+      "view_cart": "View cart",
+      "continue_shopping": "Browse equipment"
+    },
+    "search": {
+      "title": "Search",
+      "submit": "Search",
+      "placeholder": "Search vessels, testing tools, cleaning gear",
+      "results": "Search results"
+    }
+  }
+}

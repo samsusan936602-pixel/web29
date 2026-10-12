@@ -1,0 +1,30 @@
+{%- assign card_variant = product.selected_or_first_available_variant -%}
+<article class="product-card">
+  <a class="product-card__media" href="{{ product.url }}" aria-label="{{ product.title | escape }}">
+    {%- if product.featured_media != blank -%}
+      {{ product.featured_media | image_url: width: 900 | image_tag: loading: 'lazy', widths: '320, 480, 640, 900', alt: product.featured_media.alt | escape }}
+    {%- else -%}
+      <div class="product-card__empty" aria-hidden="true"></div>
+    {%- endif -%}
+  </a>
+  <div class="product-card__content">
+    <div class="product-card__meta">{%- if product.type != blank -%}<p class="eyebrow">{{ product.type }}</p>{%- endif -%}{%- if product.available -%}<span>Available</span>{%- endif -%}</div>
+    <h3 class="product-card__title"><a href="{{ product.url }}">{{ product.title }}</a></h3>
+    <div class="price" data-product-card-price>
+      {%- if card_variant.compare_at_price > card_variant.price -%}
+        <s class="price__compare">{{ card_variant.compare_at_price | money }}</s>
+      {%- endif -%}
+      <span>{% if product.price_varies %}From {% endif %}{{ card_variant.price | money }}</span>
+    </div>
+    {%- if product.available and product.has_only_default_variant -%}
+      <form action="{{ routes.cart_add_url }}" method="post" data-product-form>
+        <input type="hidden" name="id" value="{{ card_variant.id }}"><input type="hidden" name="quantity" value="1">
+        <button class="button button--ink" type="submit"><span>Add to cart</span>{% render 'icon', icon: 'arrow' %}</button>
+      </form>
+    {%- elsif product.available -%}
+      <a class="button button--ink" href="{{ product.url }}"><span>Choose options</span>{% render 'icon', icon: 'arrow' %}</a>
+    {%- else -%}
+      <span class="button button--outline" aria-disabled="true">Unavailable</span>
+    {%- endif -%}
+  </div>
+</article>

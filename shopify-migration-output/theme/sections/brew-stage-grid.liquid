@@ -1,0 +1,61 @@
+<section class="stage-grid section-spacing" aria-labelledby="StageGridTitle">
+  <div class="page-width">
+    <div class="section-heading section-heading--split">
+      <div>
+        {%- if section.settings.eyebrow != blank -%}<p class="eyebrow eyebrow--terracotta">{{ section.settings.eyebrow }}</p>{%- endif -%}
+        <h2 id="StageGridTitle">{{ section.settings.heading | replace: 'not the way a catalog is filed.', '<em>not the way a catalog is filed.</em>' }}</h2>
+      </div>
+      {%- if section.settings.text != blank -%}<div class="rte">{{ section.settings.text }}</div>{%- endif -%}
+    </div>
+    <div class="stage-grid__items">
+      {%- for block in section.blocks -%}
+        {%- assign stage_collection = block.settings.collection -%}
+        {%- assign stage_link = stage_collection.url | default: block.settings.link -%}
+        <article class="stage-card" {{ block.shopify_attributes }}>
+          <a href="{{ stage_link }}" class="stage-card__link">
+            <div class="stage-card__topline"><span>{{ forloop.index | prepend: '0' }} / Stage</span>{%- if stage_collection != blank -%}<span>{{ stage_collection.all_products_count }} tools</span>{%- endif -%}</div>
+            <div class="stage-card__media">
+              {%- if block.settings.image != blank -%}
+                {{ block.settings.image | image_url: width: 800 | image_tag: loading: 'lazy', widths: '320, 480, 640, 800', alt: block.settings.image.alt | escape }}
+              {%- elsif stage_collection.image != blank -%}
+                {{ stage_collection.image | image_url: width: 800 | image_tag: loading: 'lazy', widths: '320, 480, 640, 800', alt: stage_collection.image.alt | escape }}
+              {%- elsif block.settings.image_asset != blank -%}
+                <img src="{{ block.settings.image_asset | asset_url }}" alt="{{ block.settings.title | escape }} tools" width="800" height="800" loading="lazy">
+              {%- endif -%}
+            </div>
+            <div class="stage-card__body"><h3>{{ block.settings.title }}</h3>{% render 'icon', icon: 'arrow' %}<p>{{ block.settings.text }}</p></div>
+          </a>
+        </article>
+      {%- endfor -%}
+    </div>
+    {%- if section.settings.support_label != blank and section.settings.support_link != blank -%}
+      <a class="stage-grid__support" href="{{ section.settings.support_link }}"><span><small>{{ section.settings.support_eyebrow }}</small>{{ section.settings.support_label }}</span>{% render 'icon', icon: 'arrow' %}</a>
+    {%- endif -%}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Brew stage grid",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "Choose by process" },
+    { "type": "inline_richtext", "id": "heading", "label": "Heading", "default": "Shop the way you brew, not the way a catalog is filed." },
+    { "type": "richtext", "id": "text", "label": "Text", "default": "<p>Start with the job in front of you. Each stage brings together the equipment that supports the next clear decision.</p>" },
+    { "type": "text", "id": "support_eyebrow", "label": "Support eyebrow", "default": "Between every batch" },
+    { "type": "text", "id": "support_label", "label": "Support label", "default": "Keep the bench clean, dry, and ready." },
+    { "type": "url", "id": "support_link", "label": "Support link" }
+  ],
+  "blocks": [
+    { "type": "stage", "name": "Stage", "settings": [
+      { "type": "collection", "id": "collection", "label": "Collection" },
+      { "type": "image_picker", "id": "image", "label": "Editorial image override" },
+      { "type": "text", "id": "image_asset", "label": "Fallback product image asset" },
+      { "type": "text", "id": "title", "label": "Title", "default": "Prepare" },
+      { "type": "textarea", "id": "text", "label": "Text", "default": "Equipment arranged for the next clear decision." },
+      { "type": "url", "id": "link", "label": "Fallback link" }
+    ] }
+  ],
+  "max_blocks": 5,
+  "presets": [{ "name": "Brew stage grid", "blocks": [{ "type": "stage" }, { "type": "stage" }, { "type": "stage" }, { "type": "stage" }]}]
+}
+{% endschema %}

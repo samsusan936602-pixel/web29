@@ -1,0 +1,9 @@
+
+> web29@0.1.0 dev
+> next dev -p 3015
+
+▲ Next.js 16.2.12 (Turbopack)
+- Local:         http://localhost:3015
+- Network:       http://192.168.8.101:3015
+✓ Ready in 1642ms
+[?25h

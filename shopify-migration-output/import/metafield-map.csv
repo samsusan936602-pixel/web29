@@ -1,0 +1,6 @@
+owner_type,namespace,key,type,name,description,source_field,status
+PRODUCT,custom,specifications,multi_line_text_field,Specifications,Approved product specifications.,specs,SOURCE_VALUES_REQUIRE_REVIEW
+PRODUCT,custom,material,single_line_text_field,Material,Approved product material.,material,SOURCE_VALUES_REQUIRE_REVIEW
+PRODUCT,custom,dimensions,single_line_text_field,Dimensions,Approved dimensions.,,MISSING
+PRODUCT,custom,care,multi_line_text_field,Care,Approved care instructions.,,MISSING
+PRODUCT,custom,lead_time,single_line_text_field,Handling time,Confirmed dispatch time.,,MISSING

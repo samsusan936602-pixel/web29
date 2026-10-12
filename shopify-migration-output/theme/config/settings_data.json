@@ -1,0 +1,34 @@
+{
+  "current": {
+    "brand_name": "BrewCraft Lab",
+    "brand_tagline": "Tools for small batch creators.",
+    "legal_business_name": "ADRON LAVENO LLC",
+    "support_email": "support@advaninchbrewcraft.com",
+    "business_address": "28323 Hillfield Ln 6\nCanyon Country, CA 91351\nUnited States",
+    "color_paper": "#F3EEE3",
+    "color_ink": "#172B31",
+    "color_teal": "#16363C",
+    "color_teal_dark": "#10262C",
+    "color_terracotta": "#A9472B",
+    "color_salmon": "#E4A087",
+    "color_light": "#F4EDDF",
+    "color_divider": "#C9C0B2"
+  },
+  "presets": {
+    "Default": {
+      "brand_name": "BrewCraft Lab",
+      "brand_tagline": "Tools for small batch creators.",
+      "legal_business_name": "ADRON LAVENO LLC",
+      "support_email": "support@advaninchbrewcraft.com",
+      "business_address": "28323 Hillfield Ln 6\nCanyon Country, CA 91351\nUnited States",
+      "color_paper": "#F3EEE3",
+      "color_ink": "#172B31",
+      "color_teal": "#16363C",
+      "color_teal_dark": "#10262C",
+      "color_terracotta": "#A9472B",
+      "color_salmon": "#E4A087",
+      "color_light": "#F4EDDF",
+      "color_divider": "#C9C0B2"
+    }
+  }
+}

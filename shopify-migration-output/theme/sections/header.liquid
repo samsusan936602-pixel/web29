@@ -1,0 +1,100 @@
+{%- assign primary_menu = section.settings.menu | default: linklists['brewcraft-main-menu'] -%}
+<header class="site-header" data-header>
+  <div class="site-header__inner page-width">
+    <a class="brand-lockup" href="{{ routes.root_url }}" aria-label="{{ settings.brand_name | default: shop.name | escape }} home">
+      {%- if settings.logo != blank -%}
+        {{ settings.logo | image_url: width: 480 | image_tag: widths: '120, 180, 240, 360, 480', alt: settings.brand_name | default: shop.name | escape }}
+      {%- else -%}
+        <span class="brand-lockup__name">{{ settings.brand_name | default: shop.name }}</span>
+        <span class="brand-lockup__lab">Lab</span>
+      {%- endif -%}
+    </a>
+
+    <nav class="desktop-navigation" aria-label="Primary navigation">
+      {%- if primary_menu.links != blank -%}
+        {%- for link in primary_menu.links -%}
+          {%- if link.links != blank -%}
+            <details class="desktop-navigation__details">
+              <summary class="navigation-link">{{ link.title }} {% render 'icon', icon: 'plus' %}</summary>
+              <div class="desktop-navigation__submenu">
+                <a class="submenu__overview" href="{{ link.url }}">All {{ link.title }}</a>
+                <ul role="list">
+                  {%- for child_link in link.links -%}
+                    <li><a href="{{ child_link.url }}">{{ child_link.title }}</a></li>
+                  {%- endfor -%}
+                </ul>
+              </div>
+            </details>
+          {%- else -%}
+            <a class="navigation-link{% if link.active %} is-active{% endif %}" href="{{ link.url }}">{{ link.title }}</a>
+          {%- endif -%}
+        {%- endfor -%}
+      {%- else -%}
+        <details class="desktop-navigation__details header-navigation--fallback">
+          <summary class="navigation-link">Equipment {% render 'icon', icon: 'plus' %}</summary>
+          <div class="desktop-navigation__submenu">
+            <a class="submenu__overview" href="{{ routes.all_products_collection_url }}">All equipment</a>
+            <ul role="list">
+              <li><a href="{{ routes.collections_url }}/starter-kits">Starter kits</a></li>
+              <li><a href="{{ routes.collections_url }}/fermentation">Fermentation</a></li>
+              <li><a href="{{ routes.collections_url }}/testing-tools">Testing tools</a></li>
+              <li><a href="{{ routes.collections_url }}/bottling-accessories">Bottling accessories</a></li>
+              <li><a href="{{ routes.collections_url }}/cleaning-tools">Cleaning tools</a></li>
+            </ul>
+          </div>
+        </details>
+        <a class="navigation-link" href="{{ routes.collections_url }}/starter-kits">Starter kits</a>
+        <a class="navigation-link" href="/blogs/journal">Learn</a>
+        <a class="navigation-link" href="/pages/about">Our method</a>
+      {%- endif -%}
+    </nav>
+
+    <div class="header-actions">
+      <details class="header-search">
+        <summary class="icon-button" aria-label="Search">{% render 'icon', icon: 'search' %}</summary>
+        <form action="{{ routes.search_url }}" method="get" class="header-search__form" role="search">
+          <label class="visually-hidden" for="HeaderSearch">Search</label>
+          <input id="HeaderSearch" type="search" name="q" placeholder="Search equipment" value="{{ search.terms | escape }}">
+          <button type="submit" class="button button--terracotta">Search</button>
+        </form>
+      </details>
+      <a class="icon-button" href="{{ routes.account_url }}" aria-label="Account">{% render 'icon', icon: 'account' %}</a>
+      <a class="icon-button icon-button--cart" href="{{ routes.cart_url }}" data-cart-open aria-label="Cart, {{ cart.item_count }} items">
+        {% render 'icon', icon: 'bag' %}
+        {%- if cart.item_count > 0 -%}<span class="cart-count" data-cart-count>{{ cart.item_count }}</span>{%- endif -%}
+      </a>
+      <details class="mobile-menu">
+        <summary class="icon-button" aria-label="Open navigation">{% render 'icon', icon: 'menu' %}</summary>
+        <nav class="mobile-menu__panel" aria-label="Mobile navigation">
+          {%- if primary_menu.links != blank -%}
+            {%- for link in primary_menu.links -%}
+              {%- if link.links != blank -%}
+                <details>
+                  <summary>{{ link.title }}</summary>
+                  <a href="{{ link.url }}">All {{ link.title }}</a>
+                  {%- for child_link in link.links -%}<a href="{{ child_link.url }}">{{ child_link.title }}</a>{%- endfor -%}
+                </details>
+              {%- else -%}
+                <a href="{{ link.url }}">{{ link.title }}</a>
+              {%- endif -%}
+            {%- endfor -%}
+          {%- else -%}
+            <a href="{{ routes.all_products_collection_url }}">Equipment</a>
+            <a href="{{ routes.collections_url }}/starter-kits">Starter kits</a>
+            <a href="/blogs/journal">Learn</a>
+            <a href="/pages/about">Our method</a>
+          {%- endif -%}
+        </nav>
+      </details>
+    </div>
+  </div>
+</header>
+
+{% schema %}
+{
+  "name": "Header",
+  "settings": [
+    { "type": "link_list", "id": "menu", "label": "Primary navigation" }
+  ]
+}
+{% endschema %}

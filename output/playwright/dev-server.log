@@ -1,0 +1,12 @@
+
+> web29@0.1.0 dev
+> next dev -p 3010
+
+▲ Next.js 16.2.12 (Turbopack)
+- Local:         http://localhost:3010
+- Network:       http://192.168.8.101:3010
+✓ Ready in 3.5s
+
+ GET /shop 200 in 1644ms (next.js: 430ms, application-code: 1214ms)
+ GET /product/bench-bottle-capper-with-150-crown-caps 200 in 1618ms (next.js: 1389ms, application-code: 229ms)
+ GET /checkout 200 in 132ms (next.js: 51ms, application-code: 81ms)

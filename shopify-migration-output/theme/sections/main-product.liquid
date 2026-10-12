@@ -1,0 +1,66 @@
+{%- assign current_variant = product.selected_or_first_available_variant -%}
+<section class="product-main section-spacing" data-product-root>
+  <div class="page-width">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="{{ routes.root_url }}">Home</a><span>/</span>{%- if collection != blank -%}<a href="{{ collection.url }}">{{ collection.title }}</a><span>/</span>{%- endif -%}<span>{{ product.title }}</span></nav>
+    <div class="product-main__grid">
+      <div class="product-gallery-wrap" data-product-gallery>
+        <div class="product-gallery">
+        {%- for media in product.media -%}
+          <div class="product-gallery__item{% if media.id == current_variant.featured_media.id or forloop.first %} is-current{% endif %}" data-product-media="{{ media.id }}">
+            {{ media.preview_image | image_url: width: 1600 | image_tag: loading: 'lazy', widths: '500, 750, 1000, 1600', alt: media.alt | escape }}
+          </div>
+        {%- else -%}<div class="product-gallery__empty" aria-hidden="true"></div>{%- endfor -%}
+        </div>
+        {%- if product.media.size > 1 -%}
+          <div class="product-gallery__thumbs" aria-label="Product media">
+            {%- for media in product.media -%}
+              <button class="product-gallery__thumb{% if media.id == current_variant.featured_media.id or forloop.first %} is-current{% endif %}" type="button" data-product-gallery-thumb="{{ media.id }}" aria-label="View media {{ forloop.index }}" aria-pressed="{% if media.id == current_variant.featured_media.id or forloop.first %}true{% else %}false{% endif %}">
+                {{ media.preview_image | image_url: width: 160 | image_tag: loading: 'lazy', widths: '80, 120, 160', alt: media.alt | escape }}
+              </button>
+            {%- endfor -%}
+          </div>
+        {%- endif -%}
+      </div>
+      <div class="product-main__details">
+        <div class="product-main__identity">
+          {%- if product.type != blank -%}<p class="eyebrow eyebrow--terracotta">{{ product.type }}</p>{%- endif -%}
+          {%- if product.vendor != blank -%}<p class="product-main__vendor">{{ product.vendor }}</p>{%- endif -%}
+        </div>
+        <h1>{{ product.title }}</h1>
+        <div class="product-main__price"><s data-product-compare {% unless current_variant.compare_at_price > current_variant.price %}hidden{% endunless %}>{{ current_variant.compare_at_price | money }}</s><strong data-product-price>{{ current_variant.price | money }}</strong></div>
+        <p class="product-main__availability{% unless current_variant.available %} is-unavailable{% endunless %}" data-product-availability>{% if current_variant.available %}Available to add to cart{% else %}Unavailable{% endif %}</p>
+        {%- if product.description != blank -%}<div class="rte product-main__description">{{ product.description }}</div>{%- endif -%}
+        <form action="{{ routes.cart_add_url }}" method="post" data-product-form class="product-form">
+          {%- unless product.has_only_default_variant -%}
+            <label for="VariantSelect-{{ section.id }}">Options</label>
+            <select id="VariantSelect-{{ section.id }}" name="id" data-variant-select>
+              {%- for variant in product.variants -%}<option value="{{ variant.id }}" {% if variant == current_variant %}selected{% endif %} {% unless variant.available %}disabled{% endunless %}>{{ variant.title }}{% unless variant.available %} · Unavailable{% endunless %}</option>{%- endfor -%}
+            </select>
+          {%- else -%}<input type="hidden" name="id" value="{{ current_variant.id }}">{%- endunless -%}
+          <p class="product-main__sku" data-product-sku>{% if current_variant.sku != blank %}SKU: {{ current_variant.sku }}{% endif %}</p>
+          <div class="product-quantity">
+            <label for="ProductQuantity-{{ section.id }}">Quantity</label>
+            <div class="quantity-control quantity-control--product">
+              <button type="button" data-product-quantity-change="-1" aria-label="Decrease quantity">{% render 'icon', icon: 'minus' %}</button>
+              <input id="ProductQuantity-{{ section.id }}" name="quantity" type="number" min="1" value="1" inputmode="numeric">
+              <button type="button" data-product-quantity-change="1" aria-label="Increase quantity">{% render 'icon', icon: 'plus' %}</button>
+            </div>
+          </div>
+          <button class="button button--terracotta button--full" type="submit" data-product-submit {% unless current_variant.available %}disabled{% endunless %}><span>{% if current_variant.available %}Add to cart{% else %}Unavailable{% endif %}</span>{% render 'icon', icon: 'arrow' %}</button>
+        </form>
+        <dl class="product-metafields">
+          {%- if product.metafields.custom.material != blank -%}<div><dt>Material</dt><dd>{{ product.metafields.custom.material.value }}</dd></div>{%- endif -%}
+          {%- if product.metafields.custom.dimensions != blank -%}<div><dt>Dimensions</dt><dd>{{ product.metafields.custom.dimensions.value }}</dd></div>{%- endif -%}
+          {%- if product.metafields.custom.care != blank -%}<div><dt>Care</dt><dd>{{ product.metafields.custom.care.value }}</dd></div>{%- endif -%}
+          {%- if product.metafields.custom.lead_time != blank -%}<div><dt>Handling</dt><dd>{{ product.metafields.custom.lead_time.value }}</dd></div>{%- endif -%}
+          {%- if product.metafields.custom.specifications != blank -%}<div><dt>Specifications</dt><dd>{{ product.metafields.custom.specifications.value | newline_to_br }}</dd></div>{%- endif -%}
+        </dl>
+      </div>
+    </div>
+    <script type="application/json" data-product-json>{{ product.variants | json }}</script>
+  </div>
+</section>
+
+{% schema %}
+{ "name": "Product information", "settings": [] }
+{% endschema %}

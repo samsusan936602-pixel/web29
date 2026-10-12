@@ -1,0 +1,197 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "BrewCraftLab" [ref=e4] [cursor=pointer]:
+        - /url: /
+      - navigation "Primary navigation" [ref=e5]:
+        - button "Equipment" [ref=e7]
+        - link "Starter Kits" [ref=e10] [cursor=pointer]:
+          - /url: /shop/starter-kits
+        - link "Learn" [ref=e11] [cursor=pointer]:
+          - /url: /learn
+        - link "Our Method" [ref=e12] [cursor=pointer]:
+          - /url: /about
+      - generic [ref=e13]:
+        - button "Search" [ref=e14]
+        - link "Account" [ref=e18] [cursor=pointer]:
+          - /url: /account
+        - button "Cart" [ref=e22]
+  - main [ref=e27]:
+    - generic [ref=e28]:
+      - navigation "Breadcrumb" [ref=e30]:
+        - link "Home" [ref=e31] [cursor=pointer]:
+          - /url: /
+        - generic [ref=e32]: /
+        - link "Shop" [ref=e33] [cursor=pointer]:
+          - /url: /shop
+        - generic [ref=e34]: /
+        - link "starter kits" [ref=e35] [cursor=pointer]:
+          - /url: /shop/starter-kits
+        - generic [ref=e36]: /
+        - generic [ref=e37]: Craft A Brew - American Pale Ale - Beer Making Kit - Make Your Own Craft Beer...
+      - generic [ref=e38]:
+        - generic [ref=e39]:
+          - img "Craft A Brew - American Pale Ale - Beer Making Kit - Make Your Own Craft Beer..." [ref=e42]
+          - generic [ref=e43]:
+            - generic [ref=e44]: 4.5 (98 reviews)
+            - heading "Craft A Brew - American Pale Ale - Beer Making Kit - Make Your Own Craft Beer..." [level=1] [ref=e57]
+            - paragraph [ref=e58]: Craft A Brew - American Pale Ale - Beer Making Kit - Make Your Own Craft Beer - Complete Equipment and Supplies - Starte — professional-grade home brewing tool.
+            - generic [ref=e59]:
+              - generic [ref=e60]: $112.70
+              - generic [ref=e61]: $446.63
+              - generic [ref=e62]: Save $333.93
+            - generic [ref=e63]:
+              - generic [ref=e64]: "SKU: BCL-ST-001"
+              - generic [ref=e65]: "Material: Premium Quality"
+            - generic [ref=e66]:
+              - generic [ref=e67]: Quantity
+              - generic [ref=e68]:
+                - button "Decrease quantity" [ref=e69]
+                - generic [ref=e71]: "1"
+                - button "Increase quantity" [ref=e72]
+            - button "Add to Cart — $112.70" [ref=e74]
+            - generic [ref=e78]:
+              - generic [ref=e79]:
+                - generic [ref=e85]: Free Shipping
+                - generic [ref=e86]: On orders over $75
+              - generic [ref=e87]:
+                - generic [ref=e91]: 7-Day Returns
+                - generic [ref=e92]: No questions asked
+              - generic [ref=e93]:
+                - generic [ref=e96]: Secure Checkout
+                - generic [ref=e97]: SSL encrypted
+            - generic [ref=e98]:
+              - heading "Specifications" [level=3] [ref=e99]
+              - generic [ref=e100]:
+                - generic [ref=e101]:
+                  - generic [ref=e102]: Source
+                  - generic [ref=e103]: amazon
+                - generic [ref=e104]:
+                  - generic [ref=e105]: Warranty
+                  - generic [ref=e106]: 1 Year
+            - generic [ref=e107]:
+              - heading "Description" [level=3] [ref=e108]
+              - paragraph [ref=e109]: Craft A Brew - American Pale Ale - Beer Making Kit - Make Your Own Craft Beer - Complete Equipment and Supplies - Starte. Quality brewing equipment for home brewers and small batch creators.
+        - generic [ref=e110]:
+          - heading "You May Also Like" [level=2] [ref=e111]
+          - generic [ref=e112]:
+            - generic [ref=e114]:
+              - link [ref=e115] [cursor=pointer]:
+                - /url: /product/wine-making-kit-mead-making-kit-complete-home-brewing-kit-for-beginners
+                - img "Wine Making Kit & Mead Making Kit | Complete Home Brewing Kit for Beginners &..." [ref=e116]
+              - generic [ref=e117]:
+                - link [ref=e118] [cursor=pointer]:
+                  - /url: /product/wine-making-kit-mead-making-kit-complete-home-brewing-kit-for-beginners
+                  - heading "Wine Making Kit & Mead Making Kit | Complete Home Brewing Kit for Beginners &..." [level=3] [ref=e119]
+                - generic [ref=e120]: $168.88
+            - generic [ref=e122]:
+              - link [ref=e123] [cursor=pointer]:
+                - /url: /product/craft-a-brew-oktoberfest-ale-beer-making-kit-make-your-own-craft-beer
+                - img "Craft A Brew - Oktoberfest Ale - Beer Making Kit - Make Your Own Craft Beer -..." [ref=e124]
+              - generic [ref=e125]:
+                - link [ref=e126] [cursor=pointer]:
+                  - /url: /product/craft-a-brew-oktoberfest-ale-beer-making-kit-make-your-own-craft-beer
+                  - heading "Craft A Brew - Oktoberfest Ale - Beer Making Kit - Make Your Own Craft Beer -..." [level=3] [ref=e127]
+                - generic [ref=e128]: $118.85
+            - generic [ref=e130]:
+              - link [ref=e131] [cursor=pointer]:
+                - /url: /product/mead-making-kit-1-gallon-mead-kit-to-make-your-own-honey-wine-with-reusble
+                - img "Mead Making Kit – 1 Gallon Mead Kit to Make Your own Honey Wine with Reusble..." [ref=e132]
+              - generic [ref=e133]:
+                - link [ref=e134] [cursor=pointer]:
+                  - /url: /product/mead-making-kit-1-gallon-mead-kit-to-make-your-own-honey-wine-with-reusble
+                  - heading "Mead Making Kit – 1 Gallon Mead Kit to Make Your own Honey Wine with Reusble..." [level=3] [ref=e135]
+                - generic [ref=e136]: $107.70
+            - generic [ref=e138]:
+              - link [ref=e139] [cursor=pointer]:
+                - /url: /product/mead-making-kit-reusable-do-it-yourself-honey-mead-making-kit-mead-kit-co
+                - img "Mead Making Kit - Reusable Do-It-Yourself Honey Mead Making Kit - Mead Kit Co..." [ref=e140]
+              - generic [ref=e141]:
+                - link [ref=e142] [cursor=pointer]:
+                  - /url: /product/mead-making-kit-reusable-do-it-yourself-honey-mead-making-kit-mead-kit-co
+                  - heading "Mead Making Kit - Reusable Do-It-Yourself Honey Mead Making Kit - Mead Kit Co..." [level=3] [ref=e143]
+                - generic [ref=e144]: $270.87
+  - contentinfo [ref=e145]:
+    - generic [ref=e146]:
+      - generic [ref=e147]:
+        - generic [ref=e148]:
+          - link "B BrewCraft Lab" [ref=e149] [cursor=pointer]:
+            - /url: /
+            - generic [ref=e150]: B
+            - generic [ref=e151]:
+              - generic [ref=e152]: BrewCraft
+              - generic [ref=e153]: Lab
+          - paragraph [ref=e154]: Tools for small batch creators. Designed to make the work more precise, organized, and enjoyable.
+        - generic [ref=e155]:
+          - heading "Shop" [level=4] [ref=e156]
+          - list [ref=e157]:
+            - listitem [ref=e158]:
+              - link "Starter Kits" [ref=e159] [cursor=pointer]:
+                - /url: /shop/starter-kits
+            - listitem [ref=e160]:
+              - link "Fermentation" [ref=e161] [cursor=pointer]:
+                - /url: /shop/fermentation
+            - listitem [ref=e162]:
+              - link "Testing Tools" [ref=e163] [cursor=pointer]:
+                - /url: /shop/testing-tools
+            - listitem [ref=e164]:
+              - link "Cleaning Tools" [ref=e165] [cursor=pointer]:
+                - /url: /shop/cleaning-tools
+        - generic [ref=e166]:
+          - heading "Company" [level=4] [ref=e167]
+          - list [ref=e168]:
+            - listitem [ref=e169]:
+              - link "About Us" [ref=e170] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=e171]:
+              - link "Community" [ref=e172] [cursor=pointer]:
+                - /url: /community
+            - listitem [ref=e173]:
+              - link "Learn" [ref=e174] [cursor=pointer]:
+                - /url: /learn
+            - listitem [ref=e175]:
+              - link "Contact" [ref=e176] [cursor=pointer]:
+                - /url: /contact
+        - generic [ref=e177]:
+          - heading "Support" [level=4] [ref=e178]
+          - list [ref=e179]:
+            - listitem [ref=e180]:
+              - link "Shipping Policy" [ref=e181] [cursor=pointer]:
+                - /url: /policies/shipping
+            - listitem [ref=e182]:
+              - link "Return Policy" [ref=e183] [cursor=pointer]:
+                - /url: /policies/returns
+            - listitem [ref=e184]:
+              - link "Refund Policy" [ref=e185] [cursor=pointer]:
+                - /url: /policies/refund
+            - listitem [ref=e186]:
+              - link "Privacy Policy" [ref=e187] [cursor=pointer]:
+                - /url: /policies/privacy
+            - listitem [ref=e188]:
+              - link "Cookie Policy" [ref=e189] [cursor=pointer]:
+                - /url: /policies/cookie
+            - listitem [ref=e190]:
+              - link "Terms of Service" [ref=e191] [cursor=pointer]:
+                - /url: /policies/terms
+            - listitem [ref=e192]:
+              - link "Accessibility" [ref=e193] [cursor=pointer]:
+                - /url: /policies/accessibility
+            - listitem [ref=e194]:
+              - link "FAQ" [ref=e195] [cursor=pointer]:
+                - /url: /policies/faq
+      - generic [ref=e196]:
+        - generic [ref=e197]:
+          - paragraph [ref=e198]: Payment methods
+          - generic "Supported payment methods" [ref=e200]:
+            - generic "Visa" [ref=e201]
+            - generic "Mastercard" [ref=e204]
+            - generic "American Express" [ref=e207]
+            - generic "Discover" [ref=e210]
+            - generic "PayPal" [ref=e213]
+            - generic "Apple Pay" [ref=e216]
+            - generic "Google Pay" [ref=e219]
+        - generic [ref=e222]:
+          - paragraph [ref=e223]: © 2026 BrewCraft Lab. All rights reserved. Denver, Colorado.
+          - link "Do Not Sell My Personal Information" [ref=e224] [cursor=pointer]:
+            - /url: /policies/privacy
+  - alert [ref=e225]

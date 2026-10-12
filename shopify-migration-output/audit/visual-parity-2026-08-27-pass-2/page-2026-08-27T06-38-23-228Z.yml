@@ -1,0 +1,223 @@
+- generic [active] [ref=f5e1]:
+  - link "Skip to content" [ref=f5e2] [cursor=pointer]:
+    - /url: "#MainContent"
+  - banner [ref=f5e4]:
+    - generic [ref=f5e5]:
+      - link "BrewCraft Lab home" [ref=f5e6] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f5e7]: BrewCraft Lab
+        - generic [ref=f5e8]: Lab
+      - navigation "Primary navigation" [ref=f5e9]:
+        - group [ref=f5e10]:
+          - generic "Equipment" [ref=f5e11] [cursor=pointer]
+        - link "Starter kits" [ref=f5e14] [cursor=pointer]:
+          - /url: /collections/starter-kits
+        - link "Learn" [ref=f5e15] [cursor=pointer]:
+          - /url: /blogs/journal
+        - link "Our method" [ref=f5e16] [cursor=pointer]:
+          - /url: /pages/about
+      - generic [ref=f5e17]:
+        - group [ref=f5e18]:
+          - generic "Search" [ref=f5e19] [cursor=pointer]
+        - link "Account" [ref=f5e23] [cursor=pointer]:
+          - /url: /account
+        - link "Cart, 0 items" [ref=f5e27] [cursor=pointer]:
+          - /url: /cart
+          - generic [ref=f5e31]: "0"
+  - main [ref=f5e32]:
+    - region [ref=f5e34]:
+      - generic [ref=f5e35]:
+        - img "Home brewer recording a batch in a workshop" [ref=f5e37]
+        - generic [ref=f5e38]:
+          - generic [ref=f5e39]:
+            - generic [ref=f5e40]: Built for the next batch
+            - generic [ref=f5e41]: Log no. 001—2026
+          - generic [ref=f5e42]:
+            - paragraph [ref=f5e43]: Equipment for small-batch makers
+            - heading [level=1] [ref=f5e44]:
+              - text: Make something
+              - emphasis [ref=f5e45]: worth sharing.
+            - paragraph [ref=f5e47]: Dependable tools, useful specifications, and clear guidance for brewers who care about every decision from setup to pour.
+            - generic [ref=f5e48]:
+              - link "Build your setup" [ref=f5e49] [cursor=pointer]:
+                - /url: /collections/starter-kits
+              - link "Shop equipment" [ref=f5e52] [cursor=pointer]:
+                - /url: /collections/all
+          - generic [ref=f5e55]:
+            - paragraph [ref=f5e56]: Start with a system
+            - generic [ref=f5e57]:
+              - link "Starter systems" [ref=f5e58] [cursor=pointer]:
+                - /url: /collections/starter-kits
+              - link "Measurement" [ref=f5e61] [cursor=pointer]:
+                - /url: /collections/testing-tools
+              - link "Fermentation" [ref=f5e64] [cursor=pointer]:
+                - /url: /collections/fermentation
+        - complementary [ref=f5e67]:
+          - paragraph [ref=f5e68]: The Batch Ledger
+          - heading "Good tools. Clear notes. Better batches." [level=2] [ref=f5e69]
+          - paragraph [ref=f5e70]: A considered workbench for the next small-batch experiment.
+          - link "Explore fermentation equipment" [ref=f5e71] [cursor=pointer]:
+            - /url: /collections/fermentation
+    - region [ref=f5e75]:
+      - generic [ref=f5e76]:
+        - generic [ref=f5e77]:
+          - generic [ref=f5e78]:
+            - paragraph [ref=f5e79]: Choose by process
+            - heading [level=2] [ref=f5e80]:
+              - text: Shop the way you brew,
+              - emphasis [ref=f5e81]: not the way a catalog is filed.
+          - paragraph [ref=f5e83]: Start with the job in front of you. Each stage brings together the equipment that supports the next clear decision.
+        - generic [ref=f5e84]:
+          - article [ref=f5e85]:
+            - link "01 / Stage Prepare tools Prepare Starter kits and the essentials that make brew day easier to organize." [ref=f5e86] [cursor=pointer]:
+              - /url: /collections/starter-kits
+              - generic [ref=f5e87]: 01 / Stage
+              - img "Prepare tools" [ref=f5e90]
+              - generic [ref=f5e91]:
+                - heading "Prepare" [level=3] [ref=f5e92]
+                - paragraph [ref=f5e95]: Starter kits and the essentials that make brew day easier to organize.
+          - article [ref=f5e96]:
+            - link "02 / Stage Measure tools Measure Testing tools for temperature, gravity, and the readings that guide a batch." [ref=f5e97] [cursor=pointer]:
+              - /url: /collections/testing-tools
+              - generic [ref=f5e98]: 02 / Stage
+              - img "Measure tools" [ref=f5e101]
+              - generic [ref=f5e102]:
+                - heading "Measure" [level=3] [ref=f5e103]
+                - paragraph [ref=f5e106]: Testing tools for temperature, gravity, and the readings that guide a batch.
+          - article [ref=f5e107]:
+            - link "03 / Stage Ferment tools Ferment Vessels and accessories for the stage where time does the important work." [ref=f5e108] [cursor=pointer]:
+              - /url: /collections/fermentation
+              - generic [ref=f5e109]: 03 / Stage
+              - img "Ferment tools" [ref=f5e112]
+              - generic [ref=f5e113]:
+                - heading "Ferment" [level=3] [ref=f5e114]
+                - paragraph [ref=f5e117]: Vessels and accessories for the stage where time does the important work.
+          - article [ref=f5e118]:
+            - link "04 / Stage Package tools Package Bottling and presentation tools for a clean, considered finish." [ref=f5e119] [cursor=pointer]:
+              - /url: /collections/bottling-accessories
+              - generic [ref=f5e120]: 04 / Stage
+              - img "Package tools" [ref=f5e123]
+              - generic [ref=f5e124]:
+                - heading "Package" [level=3] [ref=f5e125]
+                - paragraph [ref=f5e128]: Bottling and presentation tools for a clean, considered finish.
+        - link "Between every batch Keep the bench clean, dry, and ready." [ref=f5e129] [cursor=pointer]:
+          - /url: /collections/cleaning-tools
+          - generic [ref=f5e130]:
+            - generic [ref=f5e131]: Between every batch
+            - text: Keep the bench clean, dry, and ready.
+    - region [ref=f5e135]:
+      - generic [ref=f5e137]:
+        - paragraph [ref=f5e138]: Bench-tested favorites
+        - heading "The useful core of a serious setup." [level=2] [ref=f5e139]
+        - paragraph [ref=f5e141]: Practical equipment selected for clear purpose, useful detail, and a permanent place on the bench.
+    - region [ref=f5e144]:
+      - generic [ref=f5e145]:
+        - generic [ref=f5e146]:
+          - paragraph [ref=f5e147]: The BrewCraft Method
+          - heading "A better batch starts before brew day." [level=2] [ref=f5e148]
+          - paragraph [ref=f5e150]: We organize equipment around the part it plays in your process, so the useful details stay visible and the next step stays clear.
+          - list [ref=f5e151]:
+            - listitem [ref=f5e152]:
+              - generic [ref=f5e153]: "01"
+              - generic [ref=f5e154]:
+                - heading "Choose by the decision" [level=3] [ref=f5e155]
+                - paragraph [ref=f5e156]: Every tool should make a brewing choice clearer.
+            - listitem [ref=f5e157]:
+              - generic [ref=f5e158]: "02"
+              - generic [ref=f5e159]:
+                - heading "Read the useful details" [level=3] [ref=f5e160]
+                - paragraph [ref=f5e161]: Capacity, material, and use case stay visible.
+            - listitem [ref=f5e162]:
+              - generic [ref=f5e163]: "03"
+              - generic [ref=f5e164]:
+                - heading "Improve the next batch" [level=3] [ref=f5e165]
+                - paragraph [ref=f5e166]: A repeatable process matters more than more gear.
+          - link "Read our method" [ref=f5e167] [cursor=pointer]:
+            - /url: /pages/about
+        - generic [ref=f5e170]:
+          - img "Batch notebook and measuring glassware on a home-brewing workbench" [ref=f5e171]
+          - paragraph [ref=f5e172]: Method / the considered workbench
+          - generic "BrewCraft catalog summary" [ref=f5e173]:
+            - generic [ref=f5e174]:
+              - generic [ref=f5e175]: Catalog
+              - strong [ref=f5e176]: 100 tools
+            - generic [ref=f5e177]:
+              - generic [ref=f5e178]: Categories
+              - strong [ref=f5e179]: 5 stages
+            - generic [ref=f5e180]:
+              - generic [ref=f5e181]: Focus
+              - strong [ref=f5e182]: Small batch
+    - region [ref=f5e184]:
+      - generic [ref=f5e185]:
+        - generic [ref=f5e187]:
+          - paragraph [ref=f5e188]: Batch notes
+          - heading "Knowledge for the workbench." [level=2] [ref=f5e189]
+        - generic [ref=f5e190]:
+          - article [ref=f5e191]:
+            - link "Begin here · 8 min 01 Your first small-batch setup, without the guesswork. A practical route through the tools, space, and habits that matter first." [ref=f5e192] [cursor=pointer]:
+              - /url: /pages/about
+              - generic [ref=f5e193]:
+                - generic [ref=f5e194]: Begin here · 8 min
+                - generic [ref=f5e195]: "01"
+              - heading "Your first small-batch setup, without the guesswork." [level=3] [ref=f5e196]
+              - paragraph [ref=f5e198]: A practical route through the tools, space, and habits that matter first.
+          - article [ref=f5e201]:
+            - link "Process · 6 min 02 Better readings, cleaner decisions. Use temperature and gravity as useful signals rather than isolated numbers." [ref=f5e202] [cursor=pointer]:
+              - /url: /collections/testing-tools
+              - generic [ref=f5e203]:
+                - generic [ref=f5e204]: Process · 6 min
+                - generic [ref=f5e205]: "02"
+              - heading "Better readings, cleaner decisions." [level=3] [ref=f5e206]
+              - paragraph [ref=f5e208]: Use temperature and gravity as useful signals rather than isolated numbers.
+          - article [ref=f5e211]:
+            - link "Workspace · 5 min 03 Build a brewing bench that stays usable. Arrange a small workspace around the sequence of the batch." [ref=f5e212] [cursor=pointer]:
+              - /url: /collections/starter-kits
+              - generic [ref=f5e213]:
+                - generic [ref=f5e214]: Workspace · 5 min
+                - generic [ref=f5e215]: "03"
+              - heading "Build a brewing bench that stays usable." [level=3] [ref=f5e216]
+              - paragraph [ref=f5e218]: Arrange a small workspace around the sequence of the batch.
+    - region [ref=f5e222]:
+      - generic [ref=f5e223]:
+        - generic [ref=f5e224]:
+          - paragraph [ref=f5e225]: Notes from the bench
+          - heading "Make the next batch count." [level=2] [ref=f5e226]
+        - generic [ref=f5e227]:
+          - paragraph [ref=f5e229]: Monthly brewing notes, useful tools, and practical ideas for a clearer process.
+          - generic [ref=f5e230]:
+            - generic [ref=f5e231]: Email address
+            - textbox "Email address" [ref=f5e232]
+            - button "Subscribe" [ref=f5e233] [cursor=pointer]
+  - contentinfo [ref=f5e237]:
+    - generic [ref=f5e238]:
+      - generic [ref=f5e239]:
+        - link "BrewCraft Lab Lab" [ref=f5e240] [cursor=pointer]:
+          - /url: /
+          - generic [ref=f5e241]: BrewCraft Lab
+          - generic [ref=f5e242]: Lab
+        - paragraph [ref=f5e243]: Tools for small batch creators.
+      - generic [ref=f5e244]:
+        - heading "Policies" [level=2] [ref=f5e245]
+        - list [ref=f5e246]:
+          - listitem [ref=f5e247]:
+            - link "Privacy policy" [ref=f5e248] [cursor=pointer]:
+              - /url: /policies/privacy-policy
+    - paragraph [ref=f5e250]: © 2026 BrewCraft Lab. All rights reserved.
+  - iframe [ref=f5e253]:
+    - generic [ref=f7e4]:
+      - button [ref=f7e7] [cursor=pointer]
+      - generic [ref=f7e15]:
+        - generic [ref=f7e18]:
+          - link [ref=f7e19] [cursor=pointer]:
+            - /url: https://admin.shopify.com/store/advaninchbrewcraft-com-au0nfzqi
+            - img "Logo" [ref=f7e20]
+          - generic [ref=f7e21]:
+            - generic [ref=f7e22]:
+              - generic [ref=f7e23]: BrewCraft Lab - Batch Ledger Source Parity
+              - generic [ref=f7e24]: Draft
+            - link "Password protected" [ref=f7e26] [cursor=pointer]:
+              - /url: https://admin.shopify.com/store/advaninchbrewcraft-com-au0nfzqi/online_store/preferences?tutorial=unlock
+        - generic [ref=f7e35]:
+          - button "Hide bar" [ref=f7e37] [cursor=pointer]
+          - button "Exit preview" [ref=f7e40] [cursor=pointer]
+          - button "Copy link" [ref=f7e44] [cursor=pointer]

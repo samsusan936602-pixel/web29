@@ -1,0 +1,12 @@
+handle,title,source_path,theme_template,status
+about,About,/about,page,DRAFT_PAGE
+community,Community,/community,page,DRAFT_PAGE
+contact,Contact,/contact,page.contact,DRAFT_PAGE
+shipping,Shipping Policy,/policies/shipping,page,LEGAL_REVIEW_REQUIRED
+returns,Return & Exchange Policy,/policies/returns,page,LEGAL_REVIEW_REQUIRED
+refund,Refund Policy,/policies/refund,page,LEGAL_REVIEW_REQUIRED
+privacy,Privacy Policy,/policies/privacy,page,LEGAL_REVIEW_REQUIRED
+cookie,Cookie Policy,/policies/cookie,page,LEGAL_REVIEW_REQUIRED
+terms,Terms of Service,/policies/terms,page,LEGAL_REVIEW_REQUIRED
+accessibility,Accessibility Statement,/policies/accessibility,page,LEGAL_REVIEW_REQUIRED
+faq,FAQ,/policies/faq,page,LEGAL_REVIEW_REQUIRED

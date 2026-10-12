@@ -1,0 +1,697 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BrewCraft Lab 首页视觉方向</title>
+  <style>
+    * { box-sizing: border-box; }
+    :root {
+      --canvas: #e9e5dc;
+      --ink: #17231f;
+      --muted: #66706a;
+      --line: rgba(23, 35, 31, .14);
+      --accent: #a9472b;
+    }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background:
+        linear-gradient(rgba(23,35,31,.025) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(23,35,31,.025) 1px, transparent 1px),
+        var(--canvas);
+      background-size: 28px 28px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    .shell { width: min(1400px, calc(100% - 40px)); margin: 0 auto; padding: 54px 0 90px; }
+    .intro {
+      display: grid;
+      grid-template-columns: 1fr minmax(280px, 440px);
+      gap: 42px;
+      align-items: end;
+      margin-bottom: 36px;
+    }
+    .eyebrow {
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+    }
+    h1 {
+      max-width: 820px;
+      margin: 12px 0 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(38px, 5vw, 72px);
+      font-weight: 500;
+      line-height: .98;
+      letter-spacing: -.045em;
+    }
+    .intro p {
+      margin: 0;
+      color: #56615b;
+      font-size: 15px;
+      line-height: 1.7;
+    }
+    .cards { display: grid; gap: 34px; }
+    .card {
+      overflow: hidden;
+      cursor: pointer;
+      border: 2px solid transparent;
+      background: #fff;
+      box-shadow: 0 16px 55px rgba(28, 34, 30, .10);
+      transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+    }
+    .card:hover { transform: translateY(-3px); box-shadow: 0 22px 70px rgba(28, 34, 30, .16); }
+    .card.selected { border-color: #b6492c; box-shadow: 0 0 0 5px rgba(182,73,44,.16), 0 22px 70px rgba(28,34,30,.16); }
+    .card-body {
+      display: grid;
+      grid-template-columns: auto 1fr auto;
+      gap: 18px;
+      align-items: center;
+      padding: 20px 24px;
+      border-top: 1px solid rgba(23,35,31,.10);
+      background: #fff;
+    }
+    .choice {
+      display: grid;
+      place-items: center;
+      width: 34px;
+      height: 34px;
+      border: 1px solid #bcc1bd;
+      border-radius: 50%;
+      font-weight: 800;
+      font-size: 12px;
+    }
+    .card.selected .choice { border-color: #a9472b; color: #fff; background: #a9472b; }
+    .card-body h2 { margin: 0 0 4px; font: 600 22px/1.1 Georgia, serif; }
+    .card-body p { margin: 0; color: #69726d; font-size: 13px; line-height: 1.5; }
+    .fit { color: #7c857f; font-size: 11px; font-weight: 800; letter-spacing: .1em; text-align: right; text-transform: uppercase; }
+    .recommended { color: #a9472b; }
+
+    .mock { min-height: 610px; }
+    .mock-nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      height: 66px;
+      padding: 0 4.2%;
+      font-size: 11px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+    .brand { font-size: 16px; font-weight: 900; letter-spacing: -.01em; text-transform: none; }
+    .brand b { font-family: Georgia, serif; font-size: 18px; font-weight: 500; }
+    .mock-links { display: flex; gap: 24px; }
+    .mock-actions { display: flex; align-items: center; gap: 16px; }
+    .mock-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 42px;
+      padding: 0 19px;
+      border: 1px solid currentColor;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: .09em;
+      text-transform: uppercase;
+    }
+
+    /* A — Batch ledger */
+    .ledger {
+      color: #172b31;
+      background: #f3eee3;
+    }
+    .ledger .mock-nav { border-bottom: 1px solid #c9c1b3; }
+    .ledger-hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.02fr) minmax(420px, .98fr);
+      min-height: 544px;
+    }
+    .ledger-copy {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 68px 7%;
+      border-right: 1px solid #c9c1b3;
+    }
+    .ledger-no {
+      position: absolute;
+      top: 26px;
+      right: 30px;
+      color: #a9472b;
+      font: 700 11px/1 ui-monospace, SFMono-Regular, Consolas, monospace;
+      letter-spacing: .16em;
+    }
+    .ledger-kicker {
+      margin-bottom: 24px;
+      color: #a9472b;
+      font: 700 11px/1 ui-monospace, SFMono-Regular, Consolas, monospace;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+    .ledger h3 {
+      max-width: 690px;
+      margin: 0;
+      font: 500 clamp(50px, 5.7vw, 88px)/.88 Georgia, serif;
+      letter-spacing: -.06em;
+    }
+    .ledger h3 em { color: #a9472b; font-weight: 500; }
+    .ledger-copy > p {
+      max-width: 520px;
+      margin: 28px 0 32px;
+      color: #465a5e;
+      font-size: 14px;
+      line-height: 1.65;
+    }
+    .ledger-ctas { display: flex; align-items: center; gap: 18px; }
+    .ledger .primary { color: #f8f1e5; border-color: #a9472b; background: #a9472b; }
+    .ledger-media {
+      position: relative;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      background: #d8d3c7;
+    }
+    .ledger-media img {
+      width: 76%;
+      height: 440px;
+      object-fit: contain;
+      mix-blend-mode: multiply;
+      filter: saturate(.82) contrast(1.04);
+    }
+    .spec-card {
+      position: absolute;
+      right: 22px;
+      bottom: 22px;
+      width: 205px;
+      padding: 16px;
+      color: #eef0e8;
+      background: #16363c;
+    }
+    .spec-card small { color: #dba18c; font: 700 9px/1 ui-monospace, monospace; letter-spacing: .12em; text-transform: uppercase; }
+    .spec-card strong { display: block; margin: 8px 0 10px; font: 500 17px/1.15 Georgia, serif; }
+    .spec-row { display: flex; justify-content: space-between; padding-top: 8px; border-top: 1px solid rgba(255,255,255,.18); font: 10px/1.3 ui-monospace, monospace; }
+
+    /* B — Workshop */
+    .workshop { color: #f5ead7; background: #20251f; }
+    .workshop .mock-nav { color: #ede3d2; border-bottom: 1px solid rgba(245,234,215,.15); }
+    .workshop .brand b { color: #d57947; }
+    .workshop-hero {
+      display: grid;
+      grid-template-columns: minmax(440px, .9fr) minmax(0, 1.1fr);
+      min-height: 544px;
+    }
+    .workshop-copy {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 66px 7%;
+      background: #252d27;
+    }
+    .workshop-label {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 26px;
+      color: #df8b59;
+      font: 800 10px/1 ui-monospace, monospace;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+    }
+    .workshop-label:before { content: ""; width: 34px; height: 1px; background: #df8b59; }
+    .workshop h3 {
+      max-width: 600px;
+      margin: 0;
+      font-size: clamp(46px, 5.2vw, 78px);
+      line-height: .91;
+      letter-spacing: -.055em;
+      text-transform: uppercase;
+    }
+    .workshop h3 span { color: #df8b59; font-family: Georgia, serif; font-style: italic; font-weight: 400; text-transform: none; }
+    .workshop-copy p { max-width: 480px; margin: 26px 0 32px; color: #b9bbae; font-size: 14px; line-height: 1.65; }
+    .workshop .primary { color: #201f19; border-color: #df8b59; background: #df8b59; }
+    .workshop-media {
+      position: relative;
+      overflow: hidden;
+      background: #9a5234;
+    }
+    .workshop-media > img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      padding: 34px 9% 18px;
+      filter: saturate(.82) contrast(1.08);
+      mix-blend-mode: multiply;
+    }
+    .bench-strip {
+      position: absolute;
+      inset: auto 0 0;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      background: rgba(24,29,25,.94);
+    }
+    .bench-item {
+      min-height: 72px;
+      padding: 14px 18px;
+      border-right: 1px solid rgba(255,255,255,.12);
+      font-size: 10px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+    .bench-item:last-child { border: 0; }
+    .bench-item strong { display: block; margin-top: 6px; color: #fff2df; font-size: 13px; letter-spacing: 0; text-transform: none; }
+
+    /* C — Precision */
+    .precision { color: #142438; background: #edf1f3; }
+    .precision .mock-nav { border-bottom: 1px solid #c2cbd1; }
+    .precision .brand b { color: #2461d4; }
+    .precision-hero {
+      display: grid;
+      grid-template-columns: 1.12fr .88fr;
+      min-height: 544px;
+      background:
+        linear-gradient(rgba(26,56,89,.055) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(26,56,89,.055) 1px, transparent 1px),
+        #edf1f3;
+      background-size: 30px 30px;
+    }
+    .precision-copy { padding: 64px 7%; }
+    .precision-index {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      margin-bottom: 54px;
+      border-top: 1px solid #8397a5;
+      border-bottom: 1px solid #c2cbd1;
+    }
+    .precision-index span { padding: 12px 0; color: #60717f; font: 700 9px/1 ui-monospace, monospace; letter-spacing: .13em; text-transform: uppercase; }
+    .precision h3 {
+      max-width: 720px;
+      margin: 0;
+      font: 500 clamp(50px, 5.4vw, 82px)/.92 Georgia, serif;
+      letter-spacing: -.055em;
+    }
+    .precision h3 span { color: #2461d4; }
+    .precision-copy > p { max-width: 530px; margin: 26px 0 30px; color: #516575; font-size: 14px; line-height: 1.65; }
+    .precision .primary { color: #fff; border-color: #2461d4; background: #2461d4; }
+    .precision-media {
+      position: relative;
+      display: grid;
+      place-items: center;
+      border-left: 1px solid #c2cbd1;
+      background: rgba(255,255,255,.44);
+    }
+    .precision-media img { width: 80%; height: 390px; object-fit: contain; mix-blend-mode: multiply; }
+    .measure {
+      position: absolute;
+      inset: 20px;
+      pointer-events: none;
+      border: 1px solid rgba(36,97,212,.45);
+    }
+    .measure:before, .measure:after {
+      position: absolute;
+      color: #2461d4;
+      background: #edf1f3;
+      font: 700 9px/1 ui-monospace, monospace;
+      letter-spacing: .1em;
+    }
+    .measure:before { content: "VESSEL / 07"; top: -5px; left: 18px; padding: 0 7px; }
+    .measure:after { content: "30 L"; right: -4px; bottom: 24px; padding: 6px 0; writing-mode: vertical-rl; }
+    .accuracy {
+      position: absolute;
+      left: 36px;
+      bottom: 34px;
+      padding: 13px 15px;
+      color: #dbe8ff;
+      background: #142438;
+      font: 700 10px/1.3 ui-monospace, monospace;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+
+    /* Full-homepage systems */
+    .home-block { padding: 54px 5%; }
+    .home-block + .home-block { border-top: 1px solid currentColor; border-top-color: rgba(24,35,31,.14); }
+    .block-head {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: 26px;
+    }
+    .block-head small { font: 800 9px/1 ui-monospace, monospace; letter-spacing: .14em; text-transform: uppercase; }
+    .block-head h4 { max-width: 680px; margin: 7px 0 0; font: 500 clamp(30px, 3vw, 48px)/.98 Georgia, serif; letter-spacing: -.035em; }
+    .block-head a { color: inherit; font-size: 10px; font-weight: 800; letter-spacing: .12em; text-decoration: none; text-transform: uppercase; }
+    .process-grid, .product-rail, .journal-grid { display: grid; gap: 14px; }
+    .process-grid { grid-template-columns: repeat(4, 1fr); }
+    .process-step {
+      min-height: 150px;
+      padding: 18px;
+      border: 1px solid rgba(24,35,31,.18);
+      background: rgba(255,255,255,.23);
+    }
+    .process-step b { display: block; margin-bottom: 46px; font: 700 10px/1 ui-monospace, monospace; letter-spacing: .1em; }
+    .process-step strong { display: block; font: 500 18px/1.1 Georgia, serif; }
+    .process-step span { display: block; margin-top: 6px; color: #65716c; font-size: 11px; }
+    .product-rail { grid-template-columns: repeat(3, 1fr); }
+    .product-tile { overflow: hidden; border: 1px solid rgba(24,35,31,.16); background: rgba(255,255,255,.48); }
+    .product-tile img { width: 100%; height: 210px; object-fit: contain; padding: 20px; mix-blend-mode: multiply; }
+    .product-tile div { display: flex; justify-content: space-between; gap: 10px; padding: 14px 16px; border-top: 1px solid rgba(24,35,31,.12); font-size: 11px; font-weight: 700; }
+    .story-split { display: grid; grid-template-columns: 1.12fr .88fr; min-height: 370px; }
+    .story-copy { display: flex; flex-direction: column; justify-content: center; padding: 58px 7%; }
+    .story-copy small { font: 800 9px/1 ui-monospace, monospace; letter-spacing: .14em; text-transform: uppercase; }
+    .story-copy h4 { max-width: 580px; margin: 16px 0; font: 500 clamp(35px, 4vw, 62px)/.94 Georgia, serif; letter-spacing: -.05em; }
+    .story-copy p { max-width: 500px; margin: 0 0 24px; font-size: 13px; line-height: 1.65; opacity: .76; }
+    .story-media { overflow: hidden; }
+    .story-media img { width: 100%; height: 100%; object-fit: contain; padding: 36px; mix-blend-mode: multiply; }
+    .journal-grid { grid-template-columns: 1.4fr .8fr .8fr; }
+    .journal-card { min-height: 185px; padding: 22px; border: 1px solid rgba(24,35,31,.16); }
+    .journal-card small { font: 700 9px/1 ui-monospace, monospace; letter-spacing: .11em; text-transform: uppercase; }
+    .journal-card strong { display: block; max-width: 420px; margin-top: 56px; font: 500 21px/1.12 Georgia, serif; }
+    .join-strip {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      align-items: center;
+      gap: 24px;
+      padding: 34px 5%;
+    }
+    .join-strip strong { font: 500 27px/1 Georgia, serif; }
+    .join-strip span { display: block; margin-top: 7px; font-size: 11px; opacity: .74; }
+
+    .ledger .home-block { background: #f3eee3; }
+    .ledger .home-block small { color: #a9472b; }
+    .ledger .story-split { color: #f4eddf; background: #17383f; }
+    .ledger .story-split .mock-btn { align-self: flex-start; color: #f4eddf; }
+    .ledger .story-media { background: #b7a891; }
+    .ledger .join-strip { color: #f3eee3; background: #a9472b; }
+    .ledger .join-strip .mock-btn { color: #f3eee3; }
+
+    .workshop .home-block { background: #252d27; }
+    .workshop .home-block + .home-block { border-top-color: rgba(245,234,215,.14); }
+    .workshop .home-block small { color: #df8b59; }
+    .workshop .process-step, .workshop .journal-card { border-color: rgba(245,234,215,.17); background: rgba(255,255,255,.025); }
+    .workshop .process-step span { color: #aeb4aa; }
+    .workshop .product-tile { border-color: rgba(245,234,215,.17); background: #e8dfcd; color: #222a24; }
+    .workshop .story-split { color: #241f19; background: #d37a49; }
+    .workshop .story-media { background: #c5b9a4; }
+    .workshop .join-strip { color: #f6ebd9; background: #171b18; }
+    .workshop .join-strip .mock-btn { color: #f6ebd9; }
+
+    .precision .home-block { background: #edf1f3; }
+    .precision .home-block small { color: #2461d4; }
+    .precision .process-step { border-color: #b8c4cd; background: rgba(255,255,255,.5); }
+    .precision .product-tile { border-color: #b8c4cd; background: rgba(255,255,255,.62); }
+    .precision .story-split { color: #ecf2f8; background: #15283e; }
+    .precision .story-media { background: #d5dce0; }
+    .precision .join-strip { color: #fff; background: #2461d4; }
+    .precision .join-strip .mock-btn { color: #fff; }
+
+    .tip {
+      display: flex;
+      justify-content: center;
+      margin-top: 28px;
+      color: #5f6863;
+      font-size: 13px;
+    }
+    @media (max-width: 920px) {
+      .intro { grid-template-columns: 1fr; gap: 18px; }
+      .mock-links { display: none; }
+      .ledger-hero, .workshop-hero, .precision-hero { grid-template-columns: 1fr; }
+      .ledger-media, .workshop-media, .precision-media { min-height: 420px; }
+      .ledger-copy { border-right: 0; border-bottom: 1px solid #c9c1b3; }
+      .precision-media { border-left: 0; border-top: 1px solid #c2cbd1; }
+      .card-body { grid-template-columns: auto 1fr; }
+      .fit { display: none; }
+      .process-grid { grid-template-columns: repeat(2, 1fr); }
+      .story-split { grid-template-columns: 1fr; }
+      .story-media { min-height: 320px; }
+      .journal-grid { grid-template-columns: 1fr 1fr; }
+      .journal-card:first-child { grid-column: 1 / -1; }
+    }
+    @media (max-width: 600px) {
+      .shell { width: min(100% - 20px, 1400px); padding-top: 28px; }
+      .mock { min-height: 0; }
+      .mock-actions span { display: none; }
+      .ledger-copy, .workshop-copy, .precision-copy { padding: 48px 7%; }
+      .ledger h3, .workshop h3, .precision h3 { font-size: 48px; }
+      .ledger-media, .workshop-media, .precision-media { min-height: 340px; }
+      .ledger-media img, .precision-media img { height: 300px; }
+      .bench-strip { grid-template-columns: 1fr; }
+      .bench-item { min-height: auto; }
+      .bench-item:nth-child(n+2) { display: none; }
+      .product-rail, .journal-grid { grid-template-columns: 1fr; }
+      .journal-card:first-child { grid-column: auto; }
+      .join-strip { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <header class="intro">
+      <div>
+        <div class="eyebrow">BrewCraft Lab · Homepage Reframe</div>
+        <h1>哪一种，才像真正的家庭酿造品牌？</h1>
+      </div>
+      <p>三套方案都保留“美式工坊 65% + 精密实验室 35%”，但用不同的叙事重心建立记忆点。点击你最想继续深化的一套。</p>
+    </header>
+
+    <section class="cards">
+      <article class="card" data-choice="A — Batch Ledger" onclick="toggleSelect(this)">
+        <div class="mock ledger">
+          <nav class="mock-nav">
+            <div class="brand"><b>BrewCraft</b> Lab</div>
+            <div class="mock-links"><span>Equipment</span><span>Ingredients</span><span>Learn</span><span>Our Method</span></div>
+            <div class="mock-actions"><span>Search</span><span>Cart / 0</span></div>
+          </nav>
+          <div class="ledger-hero">
+            <div class="ledger-copy">
+              <div class="ledger-no">LOG NO. 001—2026</div>
+              <div class="ledger-kicker">Built for the next batch</div>
+              <h3>Make something <em>worth sharing.</em></h3>
+              <p>Dependable tools, honest specifications and clear guidance for brewers who care about every decision from grain to glass.</p>
+              <div class="ledger-ctas">
+                <span class="mock-btn primary">Build your setup</span>
+                <span class="mock-btn">Shop equipment</span>
+              </div>
+            </div>
+            <div class="ledger-media">
+              <img src="http://localhost:3000/images/products/5df9a1b5.jpg" alt="Stainless steel brewing vessel">
+              <div class="spec-card">
+                <small>Featured apparatus</small>
+                <strong>Conical Fermenter</strong>
+                <div class="spec-row"><span>304 STEEL</span><span>30 L</span><span>±0.5°</span></div>
+              </div>
+            </div>
+          </div>
+          <section class="home-block">
+            <div class="block-head">
+              <div><small>Choose by process</small><h4>Shop the way you brew, not the way a catalog is filed.</h4></div>
+              <a href="#">View all equipment →</a>
+            </div>
+            <div class="process-grid">
+              <div class="process-step"><b>01 / PREP</b><strong>Build the base</strong><span>Kettles, mills and water tools</span></div>
+              <div class="process-step"><b>02 / MEASURE</b><strong>Read the batch</strong><span>Hydrometers and labware</span></div>
+              <div class="process-step"><b>03 / FERMENT</b><strong>Control the change</strong><span>Vessels and temperature</span></div>
+              <div class="process-step"><b>04 / PACKAGE</b><strong>Finish it right</strong><span>Kegging and bottling</span></div>
+            </div>
+          </section>
+          <section class="home-block">
+            <div class="block-head">
+              <div><small>Bench-tested favorites</small><h4>The dependable core of a serious home setup.</h4></div>
+              <a href="#">Shop best sellers →</a>
+            </div>
+            <div class="product-rail">
+              <div class="product-tile"><img src="http://localhost:3000/images/products/3d80aca2.jpg" alt="Brewing instrument"><div><span>Digital Measuring System</span><span>$128.63</span></div></div>
+              <div class="product-tile"><img src="http://localhost:3000/images/products/004c177c.jpg" alt="Home brewing product"><div><span>All-Grain Brew Kit</span><span>$87.99</span></div></div>
+              <div class="product-tile"><img src="http://localhost:3000/images/products/0d657cf0.jpg" alt="Home brewing product"><div><span>Batch Control Essential</span><span>$67.67</span></div></div>
+            </div>
+          </section>
+          <section class="story-split">
+            <div class="story-copy">
+              <small>The BrewCraft Method</small>
+              <h4>A better batch starts before brew day.</h4>
+              <p>We organize every tool around the decisions it helps you make, with plain-language specifications and guidance that respects your time.</p>
+              <span class="mock-btn">Read our method</span>
+            </div>
+            <div class="story-media"><img src="http://localhost:3000/images/products/186acb60.jpg" alt="Stainless home brewing vessel"></div>
+          </section>
+          <section class="home-block">
+            <div class="block-head">
+              <div><small>Batch notes / 04</small><h4>Knowledge for the workbench.</h4></div>
+              <a href="#">Open the journal →</a>
+            </div>
+            <div class="journal-grid">
+              <div class="journal-card"><small>Field guide · 8 min</small><strong>Your first temperature-controlled fermentation, without the guesswork.</strong></div>
+              <div class="journal-card"><small>Protocol · 5 min</small><strong>Calibrate once. Trust every reading.</strong></div>
+              <div class="journal-card"><small>Batch story · 6 min</small><strong>A crisp lager in a spare-room setup.</strong></div>
+            </div>
+          </section>
+          <section class="join-strip"><div><strong>Make the next batch count.</strong><span>Monthly brewing notes, useful tools and no filler.</span></div><span class="mock-btn">Join the batch list</span></section>
+        </div>
+        <div class="card-body">
+          <div class="choice">A</div>
+          <div><h2>Batch Ledger · 批次手账</h2><p>最有品牌专属性。像一本酿造者的实验记录，把工坊温度、产品专业度和“每一批都值得认真”串成主线。</p></div>
+          <div class="fit recommended">推荐 · 差异化最强</div>
+        </div>
+      </article>
+
+      <article class="card" data-choice="B — Garage Workshop" onclick="toggleSelect(this)">
+        <div class="mock workshop">
+          <nav class="mock-nav">
+            <div class="brand"><b>BrewCraft</b> Lab</div>
+            <div class="mock-links"><span>Gear</span><span>Kits</span><span>Ingredients</span><span>Field Notes</span></div>
+            <div class="mock-actions"><span>USD</span><span>Bag / 0</span></div>
+          </nav>
+          <div class="workshop-hero">
+            <div class="workshop-copy">
+              <div class="workshop-label">Independent brewing supply</div>
+              <h3>Better gear.<br><span>Better batches.</span></h3>
+              <p>Workshop-tested essentials for people who would rather make it themselves—and make it properly.</p>
+              <div class="ledger-ctas">
+                <span class="mock-btn primary">Shop the bench</span>
+                <span class="mock-btn">Start brewing</span>
+              </div>
+            </div>
+            <div class="workshop-media">
+              <img src="http://localhost:3000/images/products/186acb60.jpg" alt="Home brewing equipment">
+              <div class="bench-strip">
+                <div class="bench-item">01 / Ferment<strong>Temperature control</strong></div>
+                <div class="bench-item">02 / Measure<strong>Repeatable readings</strong></div>
+                <div class="bench-item">03 / Package<strong>Share the result</strong></div>
+              </div>
+            </div>
+          </div>
+          <section class="home-block">
+            <div class="block-head">
+              <div><small>Shop the workbench</small><h4>Start with the job in front of you.</h4></div>
+              <a href="#">See the full bench →</a>
+            </div>
+            <div class="process-grid">
+              <div class="process-step"><b>STATION / 01</b><strong>Mash & boil</strong><span>Heat, move and build wort</span></div>
+              <div class="process-step"><b>STATION / 02</b><strong>Fermentation</strong><span>Keep the batch on course</span></div>
+              <div class="process-step"><b>STATION / 03</b><strong>Packaging</strong><span>Bottle, keg and serve</span></div>
+              <div class="process-step"><b>STATION / 04</b><strong>Cleaning</strong><span>Protect the next batch</span></div>
+            </div>
+          </section>
+          <section class="home-block">
+            <div class="block-head">
+              <div><small>Gear we reach for</small><h4>No shelf queens. Just useful equipment.</h4></div>
+              <a href="#">Shop workshop picks →</a>
+            </div>
+            <div class="product-rail">
+              <div class="product-tile"><img src="http://localhost:3000/images/products/5df9a1b5.jpg" alt="Fermenter"><div><span>8-Gallon Fermenter</span><span>$29.99</span></div></div>
+              <div class="product-tile"><img src="http://localhost:3000/images/products/0135a070.jpg" alt="Brewing accessory"><div><span>Workshop Essential</span><span>$47.35</span></div></div>
+              <div class="product-tile"><img src="http://localhost:3000/images/products/59583c6a.jpg" alt="Cleaning tools"><div><span>Sanitation Tool Set</span><span>$60.62</span></div></div>
+            </div>
+          </section>
+          <section class="story-split">
+            <div class="story-copy">
+              <small>Built for use</small>
+              <h4>If it doesn’t earn bench space, we don’t feature it.</h4>
+              <p>Every recommendation starts with a simple question: will this make the brewing day clearer, faster or more repeatable?</p>
+              <span class="mock-btn">How we select gear</span>
+            </div>
+            <div class="story-media"><img src="http://localhost:3000/images/products/3d80aca2.jpg" alt="Measuring instrument"></div>
+          </section>
+          <section class="home-block">
+            <div class="block-head">
+              <div><small>Workshop notes</small><h4>Advice from people who actually brew.</h4></div>
+              <a href="#">Read all notes →</a>
+            </div>
+            <div class="journal-grid">
+              <div class="journal-card"><small>Setup · Starter</small><strong>The compact five-tool setup we would buy again.</strong></div>
+              <div class="journal-card"><small>Fix · Fermentation</small><strong>Three causes of a stalled batch.</strong></div>
+              <div class="journal-card"><small>Care · Equipment</small><strong>Keep stainless ready for years.</strong></div>
+            </div>
+          </section>
+          <section class="join-strip"><div><strong>Pull up a stool.</strong><span>New gear, field notes and better batches once a month.</span></div><span class="mock-btn">Join the workshop</span></section>
+        </div>
+        <div class="card-body">
+          <div class="choice">B</div>
+          <div><h2>Garage Workshop · 车库工坊</h2><p>最有力量和生活方式感。更像美国独立工具品牌，适合强调 DIY、耐用装备与玩家社群。</p></div>
+          <div class="fit">更硬朗 · 更玩家</div>
+        </div>
+      </article>
+
+      <article class="card" data-choice="C — Precision System" onclick="toggleSelect(this)">
+        <div class="mock precision">
+          <nav class="mock-nav">
+            <div class="brand"><b>BrewCraft</b> Lab</div>
+            <div class="mock-links"><span>Systems</span><span>Measurement</span><span>Fermentation</span><span>Protocols</span></div>
+            <div class="mock-actions"><span>Support</span><span>Cart (0)</span></div>
+          </nav>
+          <div class="precision-hero">
+            <div class="precision-copy">
+              <div class="precision-index"><span>System / 01</span><span>Batch / Control</span><span>Made / Repeatable</span></div>
+              <h3>Control the process.<br><span>Own the result.</span></h3>
+              <p>Purpose-built equipment and practical brewing protocols engineered to remove guesswork from your next batch.</p>
+              <div class="ledger-ctas">
+                <span class="mock-btn primary">Find your system</span>
+                <span class="mock-btn">Browse instruments</span>
+              </div>
+            </div>
+            <div class="precision-media">
+              <div class="measure"></div>
+              <img src="http://localhost:3000/images/products/5df9a1b5.jpg" alt="Precision stainless steel fermenter">
+              <div class="accuracy">Process control<br>starts here.</div>
+            </div>
+          </div>
+          <section class="home-block">
+            <div class="block-head">
+              <div><small>System architecture</small><h4>Four controls. One repeatable process.</h4></div>
+              <a href="#">Map your system →</a>
+            </div>
+            <div class="process-grid">
+              <div class="process-step"><b>INPUT / 01</b><strong>Preparation</strong><span>Volume, grain and water</span></div>
+              <div class="process-step"><b>INPUT / 02</b><strong>Measurement</strong><span>Gravity, pH and temperature</span></div>
+              <div class="process-step"><b>INPUT / 03</b><strong>Fermentation</strong><span>Time, pressure and control</span></div>
+              <div class="process-step"><b>OUTPUT / 04</b><strong>Packaging</strong><span>Stable, clean and ready</span></div>
+            </div>
+          </section>
+          <section class="home-block">
+            <div class="block-head">
+              <div><small>Core instruments</small><h4>Equipment chosen by the variable it controls.</h4></div>
+              <a href="#">Compare systems →</a>
+            </div>
+            <div class="product-rail">
+              <div class="product-tile"><img src="http://localhost:3000/images/products/3d80aca2.jpg" alt="Measurement equipment"><div><span>Measurement System 01</span><span>$128.63</span></div></div>
+              <div class="product-tile"><img src="http://localhost:3000/images/products/0c7afe8f.jpg" alt="Brewing equipment"><div><span>Process System 02</span><span>$148.95</span></div></div>
+              <div class="product-tile"><img src="http://localhost:3000/images/products/5df9a1b5.jpg" alt="Fermentation equipment"><div><span>Fermentation System 03</span><span>$29.99</span></div></div>
+            </div>
+          </section>
+          <section class="story-split">
+            <div class="story-copy">
+              <small>Protocol library</small>
+              <h4>Equipment works better with a method.</h4>
+              <p>Short, testable protocols connect every tool to the reading, decision or repeatable result it was designed to support.</p>
+              <span class="mock-btn">Browse protocols</span>
+            </div>
+            <div class="story-media"><img src="http://localhost:3000/images/products/0135a070.jpg" alt="Brewing system component"></div>
+          </section>
+          <section class="home-block">
+            <div class="block-head">
+              <div><small>Protocol index</small><h4>Reduce variables. Improve the batch.</h4></div>
+              <a href="#">View all protocols →</a>
+            </div>
+            <div class="journal-grid">
+              <div class="journal-card"><small>PRT–014 · Temperature</small><strong>Build a simple fermentation control loop.</strong></div>
+              <div class="journal-card"><small>PRT–008 · Gravity</small><strong>Reading trends, not single numbers.</strong></div>
+              <div class="journal-card"><small>PRT–021 · Sanitation</small><strong>A repeatable clean-down sequence.</strong></div>
+            </div>
+          </section>
+          <section class="join-strip"><div><strong>Keep the process in range.</strong><span>One practical brewing protocol delivered monthly.</span></div><span class="mock-btn">Receive protocols</span></section>
+        </div>
+        <div class="card-body">
+          <div class="choice">C</div>
+          <div><h2>Precision System · 精密系统</h2><p>最现代、最理性。技术感和产品规格占主导，适合把品牌塑造成家庭酿造里的“专业仪器系统”。</p></div>
+          <div class="fit">更理性 · 更高级</div>
+        </div>
+      </article>
+    </section>
+
+    <div class="tip">点击任一方案完成选择，然后回到对话继续。</div>
+  </main>
+</body>
+</html>

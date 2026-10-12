@@ -84,22 +84,19 @@ export default function BrandStory() {
           whileInView={{ opacity: 1, scale: 1 }}
           viewport={{ once: true, amount: 0.2 }}
           transition={{ duration: 0.55 }}
-          className="relative min-h-[520px] overflow-hidden border-t border-[#496067] bg-[#B9B0A1] lg:min-h-0 lg:border-l lg:border-t-0"
+          className="relative min-h-[520px] overflow-hidden border-t border-[#496067] bg-[#10262C] lg:min-h-0 lg:border-l lg:border-t-0"
         >
-          <div className="absolute inset-0 grid grid-rows-[1fr_0.42fr]">
-            <div className="bg-[#D8D3C7]" />
-            <div className="bg-[#A9472B]" />
-          </div>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/images/products/186acb60.jpg"
-            alt="Home brewing equipment selected for a repeatable process"
-            className="absolute inset-0 z-10 h-full w-full object-contain p-10 mix-blend-multiply sm:p-16"
+            src="/images/brand/method-batch-ledger-workbench-v1.png"
+            alt="Batch notebook and measuring glassware on a home-brewing workbench"
+            className="absolute inset-0 z-10 h-full w-full object-cover object-center"
           />
-          <div className="absolute left-5 top-5 z-20 border border-[#172B31]/25 bg-[#F3EEE3]/90 px-3 py-2 font-mono text-[9px] font-bold uppercase tracking-[0.15em] text-[#172B31] sm:left-8 sm:top-8">
-            Method / equipment with purpose
+          <div aria-hidden="true" className="absolute inset-0 z-20 bg-[#0D2429]/15" />
+          <div className="absolute left-5 top-5 z-30 border border-[#F4EDDF]/30 bg-[#10262C]/90 px-3 py-2 font-mono text-[9px] font-bold uppercase tracking-[0.15em] text-[#F4EDDF] backdrop-blur-sm sm:left-8 sm:top-8">
+            Method / the considered workbench
           </div>
-          <div className="absolute inset-x-5 bottom-5 z-20 grid grid-cols-3 border border-white/30 bg-[#16363C] font-mono text-[8px] font-bold uppercase tracking-[0.11em] text-[#F4EDDF] sm:inset-x-8 sm:bottom-8">
+          <div className="absolute inset-x-5 bottom-5 z-30 grid grid-cols-3 border border-white/30 bg-[#16363C]/95 font-mono text-[8px] font-bold uppercase tracking-[0.11em] text-[#F4EDDF] backdrop-blur-sm sm:inset-x-8 sm:bottom-8">
             <div className="p-4">
               <span className="block text-[#8FA5A0]">Catalog</span>
               <strong className="mt-1 block text-xs font-bold text-[#F4EDDF]">

@@ -1,0 +1,16 @@
+
+> web29@0.1.0 dev
+> next dev -p 3011
+
+▲ Next.js 16.2.12 (Turbopack)
+- Local:         http://localhost:3011
+- Network:       http://192.168.8.101:3011
+✓ Ready in 2.7s
+
+ GET / 200 in 3.2s (next.js: 1510ms, application-code: 1734ms)
+ GET / 200 in 4.3s (next.js: 200ms, application-code: 4.1s)
+ GET /shop/starter-kits 200 in 3.6s (next.js: 2.7s, application-code: 826ms)
+ GET /shop/starter-kits 200 in 466ms (next.js: 63ms, application-code: 403ms)
+ GET / 200 in 705ms (next.js: 14ms, application-code: 691ms)
+ GET /product/craft-a-brew-american-pale-ale-beer-making-kit-make-your-own-craft-beer-complete-equipment-a 200 in 2.9s (next.js: 2.0s, application-code: 865ms)
+✓ Compiled in 455ms

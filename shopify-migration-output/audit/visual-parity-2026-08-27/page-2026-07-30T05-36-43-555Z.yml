@@ -1,0 +1,211 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e4]:
+      - link "B BrewCraft Lab" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e6]: B
+        - generic [ref=e8]:
+          - generic [ref=e9]: BrewCraft
+          - generic [ref=e10]: Lab
+      - navigation [ref=e11]:
+        - link "Home" [ref=e12] [cursor=pointer]:
+          - /url: /
+        - button "Shop" [ref=e14]
+        - link "Learn" [ref=e17] [cursor=pointer]:
+          - /url: /learn
+        - link "Community" [ref=e18] [cursor=pointer]:
+          - /url: /community
+        - link "About" [ref=e19] [cursor=pointer]:
+          - /url: /about
+      - generic [ref=e20]:
+        - button "Search" [ref=e21]
+        - link "Account" [ref=e25] [cursor=pointer]:
+          - /url: /account
+        - button "Cart" [ref=e29]
+  - main [ref=e34]:
+    - generic [ref=e35]:
+      - navigation [ref=e37]:
+        - link "Home" [ref=e38] [cursor=pointer]:
+          - /url: /
+        - generic [ref=e39]: /
+        - link "Shop" [ref=e40] [cursor=pointer]:
+          - /url: /shop
+        - generic [ref=e41]: /
+        - link "bottling accessories" [ref=e42] [cursor=pointer]:
+          - /url: /shop/bottling-accessories
+        - generic [ref=e43]: /
+        - generic [ref=e44]: Steel Dual-Lever Bottle Capper with 150 Crown Caps
+      - generic [ref=e45]:
+        - generic [ref=e46]:
+          - img "Steel Dual-Lever Bottle Capper with 150 Crown Caps" [ref=e49]
+          - generic [ref=e50]:
+            - generic [ref=e51]: 4.4 (127 reviews)
+            - heading "Steel Dual-Lever Bottle Capper with 150 Crown Caps" [level=1] [ref=e64]
+            - paragraph [ref=e65]: A handheld steel dual-lever bottle capper with 150 crown caps for sealing standard glass beer bottles at home.
+            - generic [ref=e66]: $146.17
+            - generic [ref=e68]:
+              - generic [ref=e69]: "SKU: BCL-BO-012"
+              - generic [ref=e70]: "Material: Steel"
+            - generic [ref=e71]:
+              - generic [ref=e72]: Quantity
+              - generic [ref=e73]:
+                - button [ref=e74]
+                - generic [ref=e76]: "1"
+                - button [ref=e77]
+            - button "Add to Cart — $146.17" [ref=e79]
+            - generic [ref=e83]:
+              - generic [ref=e84]:
+                - generic [ref=e90]: Free Shipping
+                - generic [ref=e91]: On orders over $75
+              - generic [ref=e92]:
+                - generic [ref=e96]: 7-Day Returns
+                - generic [ref=e97]: No questions asked
+              - generic [ref=e98]:
+                - generic [ref=e101]: Secure Checkout
+                - generic [ref=e102]: SSL encrypted
+            - generic [ref=e103]:
+              - heading "Specifications" [level=3] [ref=e104]
+              - generic [ref=e105]:
+                - generic [ref=e106]:
+                  - generic [ref=e107]: Material
+                  - generic [ref=e108]: Steel
+                - generic [ref=e109]:
+                  - generic [ref=e110]: Warranty
+                  - generic [ref=e111]: 1 Year
+                - generic [ref=e112]:
+                  - generic [ref=e113]: Skill Level
+                  - generic [ref=e114]: Beginner
+                - generic [ref=e115]:
+                  - generic [ref=e116]: Origin
+                  - generic [ref=e117]: Imported
+            - generic [ref=e118]:
+              - heading "Description" [level=3] [ref=e119]
+              - paragraph [ref=e120]: This handheld steel dual-lever capper uses two long handles to apply standard crown caps to glass beer bottles. The included 150 caps make it a practical bottling-day starter set.
+        - generic [ref=e121]:
+          - heading "You May Also Like" [level=2] [ref=e122]
+          - generic [ref=e123]:
+            - generic [ref=e125]:
+              - link [ref=e126] [cursor=pointer]:
+                - /url: /product/1000-removable-food-labels-water-oil-tear-resistant-blank-stickers-with-perf
+                - img "1000 Removable Food Labels, Water/Oil/Tear Resistant Blank Stickers with Perf..." [ref=e127]
+              - generic [ref=e128]:
+                - link [ref=e129] [cursor=pointer]:
+                  - /url: /product/1000-removable-food-labels-water-oil-tear-resistant-blank-stickers-with-perf
+                  - heading "1000 Removable Food Labels, Water/Oil/Tear Resistant Blank Stickers with Perf..." [level=3] [ref=e130]
+                - generic [ref=e131]: $60.89
+            - generic [ref=e133]:
+              - link [ref=e134] [cursor=pointer]:
+                - /url: /product/480-pcs-waterproof-labels-for-kids-stuff-daycare-name-bottle-essentials-ani
+                - img "480 Pcs Waterproof Labels for Kids Stuff Daycare Name Bottle Essentials | Ani..." [ref=e135]
+              - generic [ref=e136]:
+                - link [ref=e137] [cursor=pointer]:
+                  - /url: /product/480-pcs-waterproof-labels-for-kids-stuff-daycare-name-bottle-essentials-ani
+                  - heading "480 Pcs Waterproof Labels for Kids Stuff Daycare Name Bottle Essentials | Ani..." [level=3] [ref=e138]
+                - generic [ref=e139]: $47.35
+            - generic [ref=e141]:
+              - link [ref=e142] [cursor=pointer]:
+                - /url: /product/onupgo-chalkboard-labels-180pcs-waterproof-reusable-blackboard-stickers-with
+                - img "ONUPGO Chalkboard Labels-180pcs Waterproof Reusable Blackboard Stickers with..." [ref=e143]
+              - generic [ref=e144]:
+                - link [ref=e145] [cursor=pointer]:
+                  - /url: /product/onupgo-chalkboard-labels-180pcs-waterproof-reusable-blackboard-stickers-with
+                  - heading "ONUPGO Chalkboard Labels-180pcs Waterproof Reusable Blackboard Stickers with..." [level=3] [ref=e146]
+                - generic [ref=e147]: $67.67
+            - generic [ref=e149]:
+              - link [ref=e150] [cursor=pointer]:
+                - /url: /product/imeepa-kraft-brown-mason-jar-bottle-label-stickers-2-x1-2-300pcs-blank
+                - img "Imeepa Kraft Brown Mason Jar & Bottle Label Stickers, 2\"x1.2\", 300PCS | Blank..." [ref=e151]
+              - generic [ref=e152]:
+                - link [ref=e153] [cursor=pointer]:
+                  - /url: /product/imeepa-kraft-brown-mason-jar-bottle-label-stickers-2-x1-2-300pcs-blank
+                  - heading "Imeepa Kraft Brown Mason Jar & Bottle Label Stickers, 2\"x1.2\", 300PCS | Blank..." [level=3] [ref=e154]
+                - generic [ref=e155]: $42.60
+  - contentinfo [ref=e156]:
+    - generic [ref=e159]:
+      - generic [ref=e160]:
+        - heading "Join the Craft" [level=3] [ref=e161]
+        - paragraph [ref=e162]: Get brewing tips, new product alerts, and exclusive offers. No spam, just craft.
+      - generic [ref=e163]:
+        - textbox "Enter your email" [ref=e164]
+        - button "Subscribe" [ref=e165]
+    - generic [ref=e166]:
+      - generic [ref=e167]:
+        - generic [ref=e168]:
+          - link "B BrewCraft Lab" [ref=e169] [cursor=pointer]:
+            - /url: /
+            - generic [ref=e170]: B
+            - generic [ref=e172]:
+              - generic [ref=e173]: BrewCraft
+              - generic [ref=e174]: Lab
+          - paragraph [ref=e175]: Tools for small batch creators. Professional brewing equipment, fermentation accessories, and workspace solutions.
+          - generic [ref=e176]:
+            - link [ref=e177] [cursor=pointer]:
+              - /url: "#"
+            - link [ref=e181] [cursor=pointer]:
+              - /url: "#"
+            - link [ref=e185] [cursor=pointer]:
+              - /url: "#"
+            - link [ref=e188] [cursor=pointer]:
+              - /url: "#"
+        - generic [ref=e195]:
+          - heading "Shop" [level=4] [ref=e196]
+          - list [ref=e197]:
+            - listitem [ref=e198]:
+              - link "Starter Kits" [ref=e199] [cursor=pointer]:
+                - /url: /shop/starter-kits
+            - listitem [ref=e200]:
+              - link "Fermentation" [ref=e201] [cursor=pointer]:
+                - /url: /shop/fermentation
+            - listitem [ref=e202]:
+              - link "Testing Tools" [ref=e203] [cursor=pointer]:
+                - /url: /shop/testing-tools
+            - listitem [ref=e204]:
+              - link "Cleaning Tools" [ref=e205] [cursor=pointer]:
+                - /url: /shop/cleaning-tools
+        - generic [ref=e206]:
+          - heading "Company" [level=4] [ref=e207]
+          - list [ref=e208]:
+            - listitem [ref=e209]:
+              - link "About Us" [ref=e210] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=e211]:
+              - link "Community" [ref=e212] [cursor=pointer]:
+                - /url: /community
+            - listitem [ref=e213]:
+              - link "Learn" [ref=e214] [cursor=pointer]:
+                - /url: /learn
+            - listitem [ref=e215]:
+              - link "Contact" [ref=e216] [cursor=pointer]:
+                - /url: /contact
+        - generic [ref=e217]:
+          - heading "Support" [level=4] [ref=e218]
+          - list [ref=e219]:
+            - listitem [ref=e220]:
+              - link "Shipping Policy" [ref=e221] [cursor=pointer]:
+                - /url: /policies/shipping
+            - listitem [ref=e222]:
+              - link "Return Policy" [ref=e223] [cursor=pointer]:
+                - /url: /policies/returns
+            - listitem [ref=e224]:
+              - link "Refund Policy" [ref=e225] [cursor=pointer]:
+                - /url: /policies/refund
+            - listitem [ref=e226]:
+              - link "Privacy Policy" [ref=e227] [cursor=pointer]:
+                - /url: /policies/privacy
+            - listitem [ref=e228]:
+              - link "Cookie Policy" [ref=e229] [cursor=pointer]:
+                - /url: /policies/cookie
+            - listitem [ref=e230]:
+              - link "Terms of Service" [ref=e231] [cursor=pointer]:
+                - /url: /policies/terms
+            - listitem [ref=e232]:
+              - link "Accessibility" [ref=e233] [cursor=pointer]:
+                - /url: /policies/accessibility
+            - listitem [ref=e234]:
+              - link "FAQ" [ref=e235] [cursor=pointer]:
+                - /url: /policies/faq
+      - generic [ref=e238]:
+        - paragraph [ref=e239]: © 2026 BrewCraft Lab. All rights reserved. Denver, Colorado.
+        - link "Do Not Sell My Personal Information" [ref=e240] [cursor=pointer]:
+          - /url: /policies/privacy
+  - button "Open Next.js Dev Tools" [ref=e246] [cursor=pointer]

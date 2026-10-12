@@ -1,0 +1,27 @@
+menu_handle,parent_title,title,destination,position,status
+main-menu,,Equipment,/collections/all,1,CREATE_IN_SHOPIFY_NAVIGATION_AFTER_TARGETS_EXIST
+main-menu,Equipment,Starter Kits,/collections/starter-kits,1,CREATE_IN_SHOPIFY_NAVIGATION_AFTER_TARGETS_EXIST
+main-menu,Equipment,Fermentation,/collections/fermentation,2,CREATE_IN_SHOPIFY_NAVIGATION_AFTER_TARGETS_EXIST
+main-menu,Equipment,Testing Tools,/collections/testing-tools,3,CREATE_IN_SHOPIFY_NAVIGATION_AFTER_TARGETS_EXIST
+main-menu,Equipment,Bottling Accessories,/collections/bottling-accessories,4,CREATE_IN_SHOPIFY_NAVIGATION_AFTER_TARGETS_EXIST
+main-menu,Equipment,Cleaning Tools,/collections/cleaning-tools,5,CREATE_IN_SHOPIFY_NAVIGATION_AFTER_TARGETS_EXIST
+main-menu,,Starter Kits,/collections/starter-kits,2,CREATE_IN_SHOPIFY_NAVIGATION_AFTER_TARGETS_EXIST
+main-menu,,Learn,/blogs/journal,3,CREATE_IN_SHOPIFY_NAVIGATION_AFTER_TARGETS_EXIST
+main-menu,,Our Method,/pages/about,4,CREATE_IN_SHOPIFY_NAVIGATION_AFTER_TARGETS_EXIST
+footer-shop,,Starter Kits,/collections/starter-kits,1,CREATE_IN_SHOPIFY_NAVIGATION_AFTER_TARGETS_EXIST
+footer-shop,,Fermentation,/collections/fermentation,2,CREATE_IN_SHOPIFY_NAVIGATION_AFTER_TARGETS_EXIST
+footer-shop,,Testing Tools,/collections/testing-tools,3,CREATE_IN_SHOPIFY_NAVIGATION_AFTER_TARGETS_EXIST
+footer-shop,,Bottling Accessories,/collections/bottling-accessories,4,CREATE_IN_SHOPIFY_NAVIGATION_AFTER_TARGETS_EXIST
+footer-shop,,Cleaning Tools,/collections/cleaning-tools,5,CREATE_IN_SHOPIFY_NAVIGATION_AFTER_TARGETS_EXIST
+footer-company,,About Us,/pages/about,1,CREATE_IN_SHOPIFY_NAVIGATION_AFTER_TARGETS_EXIST
+footer-company,,Community,/pages/community,2,CREATE_IN_SHOPIFY_NAVIGATION_AFTER_TARGETS_EXIST
+footer-company,,Learn,/blogs/journal,3,CREATE_IN_SHOPIFY_NAVIGATION_AFTER_TARGETS_EXIST
+footer-company,,Contact,/pages/contact,4,CREATE_IN_SHOPIFY_NAVIGATION_AFTER_TARGETS_EXIST
+footer-support,,FAQ,/pages/faq,1,CREATE_IN_SHOPIFY_NAVIGATION_AFTER_TARGETS_EXIST
+footer-support,,Shipping Policy,[Shopify policy URL after legal approval],2,CREATE_IN_SHOPIFY_NAVIGATION_AFTER_TARGETS_EXIST
+footer-support,,Return Policy,/pages/returns,3,CREATE_IN_SHOPIFY_NAVIGATION_AFTER_TARGETS_EXIST
+footer-support,,Refund Policy,[Shopify policy URL after legal approval],4,CREATE_IN_SHOPIFY_NAVIGATION_AFTER_TARGETS_EXIST
+footer-support,,Privacy Policy,[Shopify policy URL after legal approval],5,CREATE_IN_SHOPIFY_NAVIGATION_AFTER_TARGETS_EXIST
+footer-support,,Cookie Policy,/pages/cookie,6,CREATE_IN_SHOPIFY_NAVIGATION_AFTER_TARGETS_EXIST
+footer-support,,Terms of Service,[Shopify policy URL after legal approval],7,CREATE_IN_SHOPIFY_NAVIGATION_AFTER_TARGETS_EXIST
+footer-support,,Accessibility,/pages/accessibility,8,CREATE_IN_SHOPIFY_NAVIGATION_AFTER_TARGETS_EXIST

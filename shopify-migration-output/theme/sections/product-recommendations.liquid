@@ -1,0 +1,14 @@
+<section class="product-recommendations section-spacing" data-product-recommendations data-url="{{ routes.product_recommendations_url }}?section_id={{ section.id }}&product_id={{ product.id }}&limit=4">
+  {%- if recommendations.performed and recommendations.products_count > 0 -%}
+    <div class="page-width">
+      <div class="section-heading section-heading--row"><div><p class="eyebrow eyebrow--terracotta">Continue the process</p><h2>Tools that work well beside this one.</h2></div></div>
+      <div class="product-grid product-grid--recommendations">
+        {%- for recommendation in recommendations.products -%}{% render 'card-product', product: recommendation %}{%- endfor -%}
+      </div>
+    </div>
+  {%- endif -%}
+</section>
+
+{% schema %}
+{ "name": "Product recommendations", "settings": [] }
+{% endschema %}

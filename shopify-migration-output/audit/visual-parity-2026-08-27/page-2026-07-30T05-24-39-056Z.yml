@@ -1,0 +1,1658 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e4]:
+      - link "B BrewCraft Lab" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e6]: B
+        - generic [ref=e8]:
+          - generic [ref=e9]: BrewCraft
+          - generic [ref=e10]: Lab
+      - navigation [ref=e11]:
+        - link "Home" [ref=e12] [cursor=pointer]:
+          - /url: /
+        - button "Shop" [ref=e14]
+        - link "Learn" [ref=e17] [cursor=pointer]:
+          - /url: /learn
+        - link "Community" [ref=e18] [cursor=pointer]:
+          - /url: /community
+        - link "About" [ref=e19] [cursor=pointer]:
+          - /url: /about
+      - generic [ref=e20]:
+        - button "Search" [ref=e21]
+        - link "Account" [ref=e25] [cursor=pointer]:
+          - /url: /account
+        - button "Cart" [ref=e29]
+  - main [ref=e34]:
+    - generic [ref=e35]:
+      - generic [ref=e36]:
+        - img "Shop" [ref=e37]
+        - generic [ref=e39]:
+          - heading "All Products" [level=1] [ref=e40]
+          - paragraph [ref=e41]: 95 products available
+      - generic [ref=e43]:
+        - complementary [ref=e44]:
+          - generic [ref=e45]:
+            - generic [ref=e46]:
+              - heading "Categories" [level=3] [ref=e47]
+              - generic [ref=e48]:
+                - button "All Products" [ref=e49]
+                - button "Starter Kits" [ref=e50]
+                - button "Fermentation" [ref=e51]
+                - button "Testing Tools" [ref=e52]
+                - button "Bottling Accessories" [ref=e53]
+                - button "Cleaning Tools" [ref=e54]
+            - generic [ref=e55]:
+              - heading "Price Range" [level=3] [ref=e56]
+              - generic [ref=e57]:
+                - generic [ref=e58]:
+                  - generic [ref=e59]: $0
+                  - generic [ref=e60]: —
+                  - generic [ref=e61]: $350
+                - slider [ref=e62]: "350"
+        - generic [ref=e63]:
+          - combobox [ref=e65]:
+            - option "Featured" [selected]
+            - 'option "Price: Low to High"'
+            - 'option "Price: High to Low"'
+            - option "Top Rated"
+          - generic [ref=e66]:
+            - generic [ref=e68]:
+              - link "Craft A Brew - American Pale Ale - Beer Making Kit - Make Your Own Craft Beer... SALE" [ref=e69] [cursor=pointer]:
+                - /url: /product/craft-a-brew-american-pale-ale-beer-making-kit-make-your-own-craft-beer
+                - img "Craft A Brew - American Pale Ale - Beer Making Kit - Make Your Own Craft Beer..." [ref=e70]
+                - generic [ref=e71]: SALE
+              - generic [ref=e72]:
+                - generic [ref=e73]: starter kits
+                - link [ref=e74] [cursor=pointer]:
+                  - /url: /product/craft-a-brew-american-pale-ale-beer-making-kit-make-your-own-craft-beer
+                  - heading "Craft A Brew - American Pale Ale - Beer Making Kit - Make Your Own Craft Beer..." [level=3] [ref=e75]
+                - generic [ref=e76]:
+                  - generic [ref=e79]: "4.5"
+                  - generic [ref=e80]: (98)
+                - generic [ref=e81]:
+                  - generic [ref=e82]:
+                    - generic [ref=e83]: $112.70
+                    - generic [ref=e84]: $446.63
+                  - button [ref=e85]
+            - generic [ref=e90]:
+              - link [ref=e91] [cursor=pointer]:
+                - /url: /product/wine-making-kit-mead-making-kit-complete-home-brewing-kit-for-beginners
+                - img "Wine Making Kit & Mead Making Kit | Complete Home Brewing Kit for Beginners &..." [ref=e92]
+              - generic [ref=e93]:
+                - generic [ref=e94]: starter kits
+                - link [ref=e95] [cursor=pointer]:
+                  - /url: /product/wine-making-kit-mead-making-kit-complete-home-brewing-kit-for-beginners
+                  - heading "Wine Making Kit & Mead Making Kit | Complete Home Brewing Kit for Beginners &..." [level=3] [ref=e96]
+                - generic [ref=e97]:
+                  - generic [ref=e100]: "4.5"
+                  - generic [ref=e101]: (318)
+                - generic [ref=e102]:
+                  - generic [ref=e103]: $168.88
+                  - button [ref=e105]
+            - generic [ref=e110]:
+              - link [ref=e111] [cursor=pointer]:
+                - /url: /product/craft-a-brew-oktoberfest-ale-beer-making-kit-make-your-own-craft-beer
+                - img "Craft A Brew - Oktoberfest Ale - Beer Making Kit - Make Your Own Craft Beer -..." [ref=e112]
+              - generic [ref=e113]:
+                - generic [ref=e114]: starter kits
+                - link [ref=e115] [cursor=pointer]:
+                  - /url: /product/craft-a-brew-oktoberfest-ale-beer-making-kit-make-your-own-craft-beer
+                  - heading "Craft A Brew - Oktoberfest Ale - Beer Making Kit - Make Your Own Craft Beer -..." [level=3] [ref=e116]
+                - generic [ref=e117]:
+                  - generic [ref=e120]: "4.8"
+                  - generic [ref=e121]: (202)
+                - generic [ref=e122]:
+                  - generic [ref=e123]: $118.85
+                  - button [ref=e125]
+            - generic [ref=e130]:
+              - link [ref=e131] [cursor=pointer]:
+                - /url: /product/mead-making-kit-1-gallon-mead-kit-to-make-your-own-honey-wine-with-reusble
+                - img "Mead Making Kit – 1 Gallon Mead Kit to Make Your own Honey Wine with Reusble..." [ref=e132]
+              - generic [ref=e133]:
+                - generic [ref=e134]: starter kits
+                - link [ref=e135] [cursor=pointer]:
+                  - /url: /product/mead-making-kit-1-gallon-mead-kit-to-make-your-own-honey-wine-with-reusble
+                  - heading "Mead Making Kit – 1 Gallon Mead Kit to Make Your own Honey Wine with Reusble..." [level=3] [ref=e136]
+                - generic [ref=e137]:
+                  - generic [ref=e140]: "4.6"
+                  - generic [ref=e141]: (94)
+                - generic [ref=e142]:
+                  - generic [ref=e143]: $107.70
+                  - button [ref=e145]
+            - generic [ref=e150]:
+              - link [ref=e151] [cursor=pointer]:
+                - /url: /product/mead-making-kit-reusable-do-it-yourself-honey-mead-making-kit-mead-kit-co
+                - img "Mead Making Kit - Reusable Do-It-Yourself Honey Mead Making Kit - Mead Kit Co..." [ref=e152]
+              - generic [ref=e153]:
+                - generic [ref=e154]: starter kits
+                - link [ref=e155] [cursor=pointer]:
+                  - /url: /product/mead-making-kit-reusable-do-it-yourself-honey-mead-making-kit-mead-kit-co
+                  - heading "Mead Making Kit - Reusable Do-It-Yourself Honey Mead Making Kit - Mead Kit Co..." [level=3] [ref=e156]
+                - generic [ref=e157]:
+                  - generic [ref=e160]: "4.5"
+                  - generic [ref=e161]: (171)
+                - generic [ref=e162]:
+                  - generic [ref=e163]: $270.87
+                  - button [ref=e165]
+            - generic [ref=e170]:
+              - link [ref=e171] [cursor=pointer]:
+                - /url: /product/wine-making-kit-home-brewing-complete-grape-juice-brew-starter-set-for-begi
+                - img "Wine Making Kit Home Brewing - Complete Grape Juice Brew Starter Set for Begi..." [ref=e172]
+              - generic [ref=e173]:
+                - generic [ref=e174]: starter kits
+                - link [ref=e175] [cursor=pointer]:
+                  - /url: /product/wine-making-kit-home-brewing-complete-grape-juice-brew-starter-set-for-begi
+                  - heading "Wine Making Kit Home Brewing - Complete Grape Juice Brew Starter Set for Begi..." [level=3] [ref=e176]
+                - generic [ref=e177]:
+                  - generic [ref=e180]: "4.6"
+                  - generic [ref=e181]: (127)
+                - generic [ref=e182]:
+                  - generic [ref=e183]: $201.19
+                  - button [ref=e185]
+            - generic [ref=e190]:
+              - link [ref=e191] [cursor=pointer]:
+                - /url: /product/mead-making-kit-for-beginners-complete-home-brewing-starter-set-with-reusab
+                - img "Mead Making Kit for Beginners - Complete Home Brewing Starter Set with Reusab..." [ref=e192]
+              - generic [ref=e193]:
+                - generic [ref=e194]: starter kits
+                - link [ref=e195] [cursor=pointer]:
+                  - /url: /product/mead-making-kit-for-beginners-complete-home-brewing-starter-set-with-reusab
+                  - heading "Mead Making Kit for Beginners - Complete Home Brewing Starter Set with Reusab..." [level=3] [ref=e196]
+                - generic [ref=e197]:
+                  - generic [ref=e200]: "4.7"
+                  - generic [ref=e201]: (183)
+                - generic [ref=e202]:
+                  - generic [ref=e203]: $195.62
+                  - button [ref=e205]
+            - generic [ref=e210]:
+              - link "Mead Making Kit for Beginners 1 Gallon Home Brewing Kit with Glass Fermentati... SALE" [ref=e211] [cursor=pointer]:
+                - /url: /product/mead-making-kit-for-beginners-1-gallon-home-brewing-kit-with-glass-fermentati
+                - img "Mead Making Kit for Beginners 1 Gallon Home Brewing Kit with Glass Fermentati..." [ref=e212]
+                - generic [ref=e213]: SALE
+              - generic [ref=e214]:
+                - generic [ref=e215]: starter kits
+                - link [ref=e216] [cursor=pointer]:
+                  - /url: /product/mead-making-kit-for-beginners-1-gallon-home-brewing-kit-with-glass-fermentati
+                  - heading "Mead Making Kit for Beginners 1 Gallon Home Brewing Kit with Glass Fermentati..." [level=3] [ref=e217]
+                - generic [ref=e218]:
+                  - generic [ref=e221]: "4.6"
+                  - generic [ref=e222]: (30)
+                - generic [ref=e223]:
+                  - generic [ref=e224]:
+                    - generic [ref=e225]: $250.55
+                    - generic [ref=e226]: $300.66
+                  - button [ref=e227]
+            - generic [ref=e232]:
+              - link [ref=e233] [cursor=pointer]:
+                - /url: /product/deluxe-mead-making-kit-with-storage-bottles-hydrometer-extra-yeast-nutrien
+                - img "DELUXE Mead Making Kit with Storage Bottles, Hydrometer & Extra Yeast Nutrien..." [ref=e234]
+              - generic [ref=e235]:
+                - generic [ref=e236]: starter kits
+                - link [ref=e237] [cursor=pointer]:
+                  - /url: /product/deluxe-mead-making-kit-with-storage-bottles-hydrometer-extra-yeast-nutrien
+                  - heading "DELUXE Mead Making Kit with Storage Bottles, Hydrometer & Extra Yeast Nutrien..." [level=3] [ref=e238]
+                - generic [ref=e239]:
+                  - generic [ref=e242]: "4.5"
+                  - generic [ref=e243]: (51)
+                - generic [ref=e244]:
+                  - generic [ref=e245]: $188.37
+                  - button [ref=e247]
+            - generic [ref=e252]:
+              - link "Craft A Brew - DIY Make Your Own Craft Root Beer - Complete Equipment and Sup... SALE" [ref=e253] [cursor=pointer]:
+                - /url: /product/craft-a-brew-diy-make-your-own-craft-root-beer-complete-equipment-and-sup
+                - img "Craft A Brew - DIY Make Your Own Craft Root Beer - Complete Equipment and Sup..." [ref=e254]
+                - generic [ref=e255]: SALE
+              - generic [ref=e256]:
+                - generic [ref=e257]: starter kits
+                - link [ref=e258] [cursor=pointer]:
+                  - /url: /product/craft-a-brew-diy-make-your-own-craft-root-beer-complete-equipment-and-sup
+                  - heading "Craft A Brew - DIY Make Your Own Craft Root Beer - Complete Equipment and Sup..." [level=3] [ref=e259]
+                - generic [ref=e260]:
+                  - generic [ref=e263]: "4.4"
+                  - generic [ref=e264]: (32)
+                - generic [ref=e265]:
+                  - generic [ref=e266]:
+                    - generic [ref=e267]: $237.00
+                    - generic [ref=e268]: $284.40
+                  - button [ref=e269]
+            - generic [ref=e274]:
+              - link "Craft A Brew - Single Hop IPA (Cascade) - Beer Making Kit - Make Your Own Cra... SALE" [ref=e275] [cursor=pointer]:
+                - /url: /product/craft-a-brew-single-hop-ipa-cascade-beer-making-kit-make-your-own-cra
+                - img "Craft A Brew - Single Hop IPA (Cascade) - Beer Making Kit - Make Your Own Cra..." [ref=e276]
+                - generic [ref=e277]: SALE
+              - generic [ref=e278]:
+                - generic [ref=e279]: starter kits
+                - link [ref=e280] [cursor=pointer]:
+                  - /url: /product/craft-a-brew-single-hop-ipa-cascade-beer-making-kit-make-your-own-cra
+                  - heading "Craft A Brew - Single Hop IPA (Cascade) - Beer Making Kit - Make Your Own Cra..." [level=3] [ref=e281]
+                - generic [ref=e282]:
+                  - generic [ref=e285]: "4.5"
+                  - generic [ref=e286]: (128)
+                - generic [ref=e287]:
+                  - generic [ref=e288]:
+                    - generic [ref=e289]: $292.97
+                    - generic [ref=e290]: $471.01
+                  - button [ref=e291]
+            - generic [ref=e296]:
+              - link "Craft A Brew - Fruit Wine Making Kit - Easy for Beginners - At Home Wine Maki... SALE" [ref=e297] [cursor=pointer]:
+                - /url: /product/craft-a-brew-fruit-wine-making-kit-easy-for-beginners-at-home-wine-maki
+                - img "Craft A Brew - Fruit Wine Making Kit - Easy for Beginners - At Home Wine Maki..." [ref=e298]
+                - generic [ref=e299]: SALE
+              - generic [ref=e300]:
+                - generic [ref=e301]: starter kits
+                - link [ref=e302] [cursor=pointer]:
+                  - /url: /product/craft-a-brew-fruit-wine-making-kit-easy-for-beginners-at-home-wine-maki
+                  - heading "Craft A Brew - Fruit Wine Making Kit - Easy for Beginners - At Home Wine Maki..." [level=3] [ref=e303]
+                - generic [ref=e304]:
+                  - generic [ref=e307]: "4.9"
+                  - generic [ref=e308]: (118)
+                - generic [ref=e309]:
+                  - generic [ref=e310]:
+                    - generic [ref=e311]: $194.31
+                    - generic [ref=e312]: $609.52
+                  - button [ref=e313]
+            - generic [ref=e318]:
+              - link [ref=e319] [cursor=pointer]:
+                - /url: /product/signature-pro-beer-making-kit-no-airlock-or-siphon-required-conical-ferme
+                - img "Signature Pro Beer Making Kit – NO AIRLOCK OR SIPHON REQUIRED – Conical Ferme..." [ref=e320]
+              - generic [ref=e321]:
+                - generic [ref=e322]: starter kits
+                - link [ref=e323] [cursor=pointer]:
+                  - /url: /product/signature-pro-beer-making-kit-no-airlock-or-siphon-required-conical-ferme
+                  - heading "Signature Pro Beer Making Kit – NO AIRLOCK OR SIPHON REQUIRED – Conical Ferme..." [level=3] [ref=e324]
+                - generic [ref=e325]:
+                  - generic [ref=e328]: "4.4"
+                  - generic [ref=e329]: (264)
+                - generic [ref=e330]:
+                  - generic [ref=e331]: $240.72
+                  - button [ref=e333]
+            - generic [ref=e338]:
+              - link [ref=e339] [cursor=pointer]:
+                - /url: /product/complete-home-brewing-starter-kit
+                - img "Complete Home Brewing Starter Kit" [ref=e340]
+              - generic [ref=e341]:
+                - generic [ref=e342]: starter kits
+                - link [ref=e343] [cursor=pointer]:
+                  - /url: /product/complete-home-brewing-starter-kit
+                  - heading "Complete Home Brewing Starter Kit" [level=3] [ref=e344]
+                - generic [ref=e345]:
+                  - generic [ref=e348]: "4.5"
+                  - generic [ref=e349]: (240)
+                - generic [ref=e350]:
+                  - generic [ref=e351]: $79.00
+                  - button [ref=e353]
+            - generic [ref=e358]:
+              - link [ref=e359] [cursor=pointer]:
+                - /url: /product/craft-a-brew-hard-cider-kit-beer-making-kit-make-your-own-craft-beer-complete-equipment-and
+                - img "Craft A Brew - Hard Cider Kit - Beer Making Kit - Make Your Own Craft Beer - Complete Equipment and" [ref=e360]
+              - generic [ref=e361]:
+                - generic [ref=e362]: starter kits
+                - link [ref=e363] [cursor=pointer]:
+                  - /url: /product/craft-a-brew-hard-cider-kit-beer-making-kit-make-your-own-craft-beer-complete-equipment-and
+                  - heading "Craft A Brew - Hard Cider Kit - Beer Making Kit - Make Your Own Craft Beer - Complete Equipment and" [level=3] [ref=e364]
+                - generic [ref=e365]:
+                  - generic [ref=e368]: "4.8"
+                  - generic [ref=e369]: (284)
+                - generic [ref=e370]:
+                  - generic [ref=e371]: $338.33
+                  - button [ref=e373]
+            - generic [ref=e378]:
+              - link [ref=e379] [cursor=pointer]:
+                - /url: /product/vevor-fermentation-tank-8-gallon-stainless-steel-beer-brew-fermentor-brew-buc
+                - img "VEVOR Fermentation tank 8 Gallon Stainless Steel Beer Brew Fermentor Brew Buc..." [ref=e380]
+              - generic [ref=e381]:
+                - generic [ref=e382]: fermentation
+                - link [ref=e383] [cursor=pointer]:
+                  - /url: /product/vevor-fermentation-tank-8-gallon-stainless-steel-beer-brew-fermentor-brew-buc
+                  - heading "VEVOR Fermentation tank 8 Gallon Stainless Steel Beer Brew Fermentor Brew Buc..." [level=3] [ref=e384]
+                - generic [ref=e385]:
+                  - generic [ref=e388]: "4.7"
+                  - generic [ref=e389]: (83)
+                - generic [ref=e390]:
+                  - generic [ref=e391]: $29.99
+                  - button [ref=e393]
+            - generic [ref=e398]:
+              - link [ref=e399] [cursor=pointer]:
+                - /url: /product/3-piece-airlock-fermentation-beer-wine-brewing-air-locks-3pack-with-silicone
+                - img "3-Piece Airlock Fermentation Beer Wine Brewing Air Locks 3Pack with Silicone..." [ref=e400]
+              - generic [ref=e401]:
+                - generic [ref=e402]: fermentation
+                - link [ref=e403] [cursor=pointer]:
+                  - /url: /product/3-piece-airlock-fermentation-beer-wine-brewing-air-locks-3pack-with-silicone
+                  - heading "3-Piece Airlock Fermentation Beer Wine Brewing Air Locks 3Pack with Silicone..." [level=3] [ref=e404]
+                - generic [ref=e405]:
+                  - generic [ref=e408]: "4.5"
+                  - generic [ref=e409]: (315)
+                - generic [ref=e410]:
+                  - generic [ref=e411]: $51.41
+                  - button [ref=e413]
+            - generic [ref=e418]:
+              - link "Fastrack Twin Bubble Airlock and Carboy Bung (2-Pack) | Fermentation Airlocks... SALE" [ref=e419] [cursor=pointer]:
+                - /url: /product/fastrack-twin-bubble-airlock-and-carboy-bung-2-pack-fermentation-airlocks
+                - img "Fastrack Twin Bubble Airlock and Carboy Bung (2-Pack) | Fermentation Airlocks..." [ref=e420]
+                - generic [ref=e421]: SALE
+              - generic [ref=e422]:
+                - generic [ref=e423]: fermentation
+                - link [ref=e424] [cursor=pointer]:
+                  - /url: /product/fastrack-twin-bubble-airlock-and-carboy-bung-2-pack-fermentation-airlocks
+                  - heading "Fastrack Twin Bubble Airlock and Carboy Bung (2-Pack) | Fermentation Airlocks..." [level=3] [ref=e425]
+                - generic [ref=e426]:
+                  - generic [ref=e429]: "4.8"
+                  - generic [ref=e430]: (70)
+                - generic [ref=e431]:
+                  - generic [ref=e432]:
+                    - generic [ref=e433]: $40.57
+                    - generic [ref=e434]: $48.68
+                  - button [ref=e435]
+            - generic [ref=e440]:
+              - link "VEVOR Fermentation Tank 16 Gal,Stainless Steel Beer Brew Fermentor, Brew Buck... SALE" [ref=e441] [cursor=pointer]:
+                - /url: /product/vevor-fermentation-tank-16-gal-stainless-steel-beer-brew-fermentor-brew-buck
+                - img "VEVOR Fermentation Tank 16 Gal,Stainless Steel Beer Brew Fermentor, Brew Buck..." [ref=e442]
+                - generic [ref=e443]: SALE
+              - generic [ref=e444]:
+                - generic [ref=e445]: fermentation
+                - link [ref=e446] [cursor=pointer]:
+                  - /url: /product/vevor-fermentation-tank-16-gal-stainless-steel-beer-brew-fermentor-brew-buck
+                  - heading "VEVOR Fermentation Tank 16 Gal,Stainless Steel Beer Brew Fermentor, Brew Buck..." [level=3] [ref=e447]
+                - generic [ref=e448]:
+                  - generic [ref=e451]: "4.5"
+                  - generic [ref=e452]: (48)
+                - generic [ref=e453]:
+                  - generic [ref=e454]:
+                    - generic [ref=e455]: $29.99
+                    - generic [ref=e456]: $35.99
+                  - button [ref=e457]
+            - generic [ref=e462]:
+              - link [ref=e463] [cursor=pointer]:
+                - /url: /product/vevor-alcohol-still-5gal-20l-alcohol-distiller-with-thumper-keg-distillery
+                - img "VEVOR Alcohol Still 5GAL/20L, Alcohol Distiller with Thumper Keg, Distillery..." [ref=e464]
+              - generic [ref=e465]:
+                - generic [ref=e466]: fermentation
+                - link [ref=e467] [cursor=pointer]:
+                  - /url: /product/vevor-alcohol-still-5gal-20l-alcohol-distiller-with-thumper-keg-distillery
+                  - heading "VEVOR Alcohol Still 5GAL/20L, Alcohol Distiller with Thumper Keg, Distillery..." [level=3] [ref=e468]
+                - generic [ref=e469]:
+                  - generic [ref=e472]: "4.7"
+                  - generic [ref=e473]: (163)
+                - generic [ref=e474]:
+                  - generic [ref=e475]: $63.71
+                  - button [ref=e477]
+            - generic [ref=e482]:
+              - link [ref=e483] [cursor=pointer]:
+                - /url: /product/masontops-pickle-pipes-airlock-fermentation-lids-fermentation-kit-for-wid
+                - img "Masontops Pickle Pipes - Airlock Fermentation Lids - Fermentation Kit For Wid..." [ref=e484]
+              - generic [ref=e485]:
+                - generic [ref=e486]: fermentation
+                - link [ref=e487] [cursor=pointer]:
+                  - /url: /product/masontops-pickle-pipes-airlock-fermentation-lids-fermentation-kit-for-wid
+                  - heading "Masontops Pickle Pipes - Airlock Fermentation Lids - Fermentation Kit For Wid..." [level=3] [ref=e488]
+                - generic [ref=e489]:
+                  - generic [ref=e492]: "4.7"
+                  - generic [ref=e493]: (43)
+                - generic [ref=e494]:
+                  - generic [ref=e495]: $73.16
+                  - button [ref=e497]
+            - generic [ref=e502]:
+              - link "4-Pack Mason Jar Fermentation Kit With Four 32 Oz Jars And Plastic Lids | Com... SALE" [ref=e503] [cursor=pointer]:
+                - /url: /product/4-pack-mason-jar-fermentation-kit-with-four-32-oz-jars-and-plastic-lids-com
+                - img "4-Pack Mason Jar Fermentation Kit With Four 32 Oz Jars And Plastic Lids | Com..." [ref=e504]
+                - generic [ref=e505]: SALE
+              - generic [ref=e506]:
+                - generic [ref=e507]: fermentation
+                - link [ref=e508] [cursor=pointer]:
+                  - /url: /product/4-pack-mason-jar-fermentation-kit-with-four-32-oz-jars-and-plastic-lids-com
+                  - heading "4-Pack Mason Jar Fermentation Kit With Four 32 Oz Jars And Plastic Lids | Com..." [level=3] [ref=e509]
+                - generic [ref=e510]:
+                  - generic [ref=e513]: "4.5"
+                  - generic [ref=e514]: (213)
+                - generic [ref=e515]:
+                  - generic [ref=e516]:
+                    - generic [ref=e517]: $98.21
+                    - generic [ref=e518]: $325.04
+                  - button [ref=e519]
+            - generic [ref=e524]:
+              - link [ref=e525] [cursor=pointer]:
+                - /url: /product/north-mountain-supply-fermenting-jug-starter-kit-1-gallon-home-brewing-st
+                - img "North Mountain Supply Fermenting Jug Starter Kit, 1 Gallon | Home Brewing, St..." [ref=e526]
+              - generic [ref=e527]:
+                - generic [ref=e528]: fermentation
+                - link [ref=e529] [cursor=pointer]:
+                  - /url: /product/north-mountain-supply-fermenting-jug-starter-kit-1-gallon-home-brewing-st
+                  - heading "North Mountain Supply Fermenting Jug Starter Kit, 1 Gallon | Home Brewing, St..." [level=3] [ref=e530]
+                - generic [ref=e531]:
+                  - generic [ref=e534]: "4.7"
+                  - generic [ref=e535]: (135)
+                - generic [ref=e536]:
+                  - generic [ref=e537]: $64.72
+                  - button [ref=e539]
+            - generic [ref=e544]:
+              - link "Fastrack 6.5 Gallon Fermenting Bucket with Lid | White | 100% Food Grade-BPA... SALE" [ref=e545] [cursor=pointer]:
+                - /url: /product/fastrack-6-5-gallon-fermenting-bucket-with-lid-white-100-food-grade-bpa
+                - img "Fastrack 6.5 Gallon Fermenting Bucket with Lid | White | 100% Food Grade-BPA..." [ref=e546]
+                - generic [ref=e547]: SALE
+              - generic [ref=e548]:
+                - generic [ref=e549]: fermentation
+                - link [ref=e550] [cursor=pointer]:
+                  - /url: /product/fastrack-6-5-gallon-fermenting-bucket-with-lid-white-100-food-grade-bpa
+                  - heading "Fastrack 6.5 Gallon Fermenting Bucket with Lid | White | 100% Food Grade-BPA..." [level=3] [ref=e551]
+                - generic [ref=e552]:
+                  - generic [ref=e555]: "4.9"
+                  - generic [ref=e556]: (221)
+                - generic [ref=e557]:
+                  - generic [ref=e558]:
+                    - generic [ref=e559]: $17.35
+                    - generic [ref=e560]: $259.69
+                  - button [ref=e561]
+            - generic [ref=e566]:
+              - link [ref=e567] [cursor=pointer]:
+                - /url: /product/bubble-airlock-set-4-airlocks-for-fermenting-4-drilling-6-stoppers-and-8-a
+                - 'img "Bubble Airlock Set, 4 Airlocks for Fermenting, 4 Drilling #6 Stoppers and 8 A..." [ref=e568]'
+              - generic [ref=e569]:
+                - generic [ref=e570]: fermentation
+                - link [ref=e571] [cursor=pointer]:
+                  - /url: /product/bubble-airlock-set-4-airlocks-for-fermenting-4-drilling-6-stoppers-and-8-a
+                  - 'heading "Bubble Airlock Set, 4 Airlocks for Fermenting, 4 Drilling #6 Stoppers and 8 A..." [level=3] [ref=e572]'
+                - generic [ref=e573]:
+                  - generic [ref=e576]: "4.4"
+                  - generic [ref=e577]: (238)
+                - generic [ref=e578]:
+                  - generic [ref=e579]: $67.67
+                  - button [ref=e581]
+            - generic [ref=e586]:
+              - link "North Mountain Supply Glass Fermenting Jug, 1 Gallon, with Rubber Stopper | H... SALE" [ref=e587] [cursor=pointer]:
+                - /url: /product/north-mountain-supply-glass-fermenting-jug-1-gallon-with-rubber-stopper-h
+                - img "North Mountain Supply Glass Fermenting Jug, 1 Gallon, with Rubber Stopper | H..." [ref=e588]
+                - generic [ref=e589]: SALE
+              - generic [ref=e590]:
+                - generic [ref=e591]: fermentation
+                - link [ref=e592] [cursor=pointer]:
+                  - /url: /product/north-mountain-supply-glass-fermenting-jug-1-gallon-with-rubber-stopper-h
+                  - heading "North Mountain Supply Glass Fermenting Jug, 1 Gallon, with Rubber Stopper | H..." [level=3] [ref=e593]
+                - generic [ref=e594]:
+                  - generic [ref=e597]: "4.6"
+                  - generic [ref=e598]: (216)
+                - generic [ref=e599]:
+                  - generic [ref=e600]:
+                    - generic [ref=e601]: $55.65
+                    - generic [ref=e602]: $121.84
+                  - button [ref=e603]
+            - generic [ref=e608]:
+              - link [ref=e609] [cursor=pointer]:
+                - /url: /product/folinstall-1-5-gallon-large-fermentation-jars-wide-mouth-glass-mason-jar-4
+                - img "Folinstall 1.5 Gallon Large Fermentation Jars, Wide Mouth Glass Mason Jar | 4..." [ref=e610]
+              - generic [ref=e611]:
+                - generic [ref=e612]: fermentation
+                - link [ref=e613] [cursor=pointer]:
+                  - /url: /product/folinstall-1-5-gallon-large-fermentation-jars-wide-mouth-glass-mason-jar-4
+                  - heading "Folinstall 1.5 Gallon Large Fermentation Jars, Wide Mouth Glass Mason Jar | 4..." [level=3] [ref=e614]
+                - generic [ref=e615]:
+                  - generic [ref=e618]: "4.7"
+                  - generic [ref=e619]: (246)
+                - generic [ref=e620]:
+                  - generic [ref=e621]: $94.93
+                  - button [ref=e623]
+            - generic [ref=e628]:
+              - link [ref=e629] [cursor=pointer]:
+                - /url: /product/2-gallon-fermentation-jar-with-airlocks-wide-mouth-glass-jar-7600ml-wine
+                - img "2 Gallon Fermentation Jar with Airlocks, Wide Mouth Glass Jar (7600ML) | Wine..." [ref=e630]
+              - generic [ref=e631]:
+                - generic [ref=e632]: fermentation
+                - link [ref=e633] [cursor=pointer]:
+                  - /url: /product/2-gallon-fermentation-jar-with-airlocks-wide-mouth-glass-jar-7600ml-wine
+                  - heading "2 Gallon Fermentation Jar with Airlocks, Wide Mouth Glass Jar (7600ML) | Wine..." [level=3] [ref=e634]
+                - generic [ref=e635]:
+                  - generic [ref=e638]: "4.7"
+                  - generic [ref=e639]: (149)
+                - generic [ref=e640]:
+                  - generic [ref=e641]: $77.61
+                  - button [ref=e643]
+            - generic [ref=e648]:
+              - link [ref=e649] [cursor=pointer]:
+                - /url: /product/5-gallon-glass-fermentation-jar-with-wide-mouth-stainless-handles-1-pack
+                - img "5 Gallon Glass Fermentation Jar with Wide Mouth, Stainless Handles, 1 Pack |..." [ref=e650]
+              - generic [ref=e651]:
+                - generic [ref=e652]: fermentation
+                - link [ref=e653] [cursor=pointer]:
+                  - /url: /product/5-gallon-glass-fermentation-jar-with-wide-mouth-stainless-handles-1-pack
+                  - heading "5 Gallon Glass Fermentation Jar with Wide Mouth, Stainless Handles, 1 Pack |..." [level=3] [ref=e654]
+                - generic [ref=e655]:
+                  - generic [ref=e658]: "4.6"
+                  - generic [ref=e659]: (261)
+                - generic [ref=e660]:
+                  - generic [ref=e661]: $77.75
+                  - button [ref=e663]
+            - generic [ref=e668]:
+              - link [ref=e669] [cursor=pointer]:
+                - /url: /product/2-pack-1-gallon-glass-jar-with-lid-wide-mouth-twin-bubble-airlock-set-hea
+                - img "2-Pack 1 Gallon Glass Jar with Lid | Wide Mouth Twin Bubble Airlock Set | Hea..." [ref=e670]
+              - generic [ref=e671]:
+                - generic [ref=e672]: fermentation
+                - link [ref=e673] [cursor=pointer]:
+                  - /url: /product/2-pack-1-gallon-glass-jar-with-lid-wide-mouth-twin-bubble-airlock-set-hea
+                  - heading "2-Pack 1 Gallon Glass Jar with Lid | Wide Mouth Twin Bubble Airlock Set | Hea..." [level=3] [ref=e674]
+                - generic [ref=e675]:
+                  - generic [ref=e678]: "4.7"
+                  - generic [ref=e679]: (191)
+                - generic [ref=e680]:
+                  - generic [ref=e681]: $85.93
+                  - button [ref=e683]
+            - generic [ref=e688]:
+              - link [ref=e689] [cursor=pointer]:
+                - /url: /product/1-gallon-glass-jug-with-airlock-6-5-rubber-bung-and-twin-bubble-design-cl
+                - 'img "1 Gallon Glass Jug with Airlock, #6.5 Rubber Bung and Twin Bubble Design | Cl..." [ref=e690]'
+              - generic [ref=e691]:
+                - generic [ref=e692]: fermentation
+                - link [ref=e693] [cursor=pointer]:
+                  - /url: /product/1-gallon-glass-jug-with-airlock-6-5-rubber-bung-and-twin-bubble-design-cl
+                  - 'heading "1 Gallon Glass Jug with Airlock, #6.5 Rubber Bung and Twin Bubble Design | Cl..." [level=3] [ref=e694]'
+                - generic [ref=e695]:
+                  - generic [ref=e698]: "4.4"
+                  - generic [ref=e699]: (314)
+                - generic [ref=e700]:
+                  - generic [ref=e701]: $15.00
+                  - button [ref=e703]
+            - generic [ref=e708]:
+              - link [ref=e709] [cursor=pointer]:
+                - /url: /product/5-gallon-square-fermentation-jar-with-wide-mouth-stainless-handles-1-pack
+                - img "5 Gallon Square Fermentation Jar with Wide Mouth, Stainless Handles, 1 Pack |..." [ref=e710]
+              - generic [ref=e711]:
+                - generic [ref=e712]: fermentation
+                - link [ref=e713] [cursor=pointer]:
+                  - /url: /product/5-gallon-square-fermentation-jar-with-wide-mouth-stainless-handles-1-pack
+                  - heading "5 Gallon Square Fermentation Jar with Wide Mouth, Stainless Handles, 1 Pack |..." [level=3] [ref=e714]
+                - generic [ref=e715]:
+                  - generic [ref=e718]: "4.9"
+                  - generic [ref=e719]: (87)
+                - generic [ref=e720]:
+                  - generic [ref=e721]: $75.65
+                  - button [ref=e723]
+            - generic [ref=e728]:
+              - link [ref=e729] [cursor=pointer]:
+                - /url: /product/3-gallon-glass-water-jug-glass-carboy-for-beer-wine-brewing-clear-1-pc-w
+                - img "3 Gallon Glass Water Jug, Glass Carboy for Beer Wine Brewing | Clear, 1 Pc, w..." [ref=e730]
+              - generic [ref=e731]:
+                - generic [ref=e732]: fermentation
+                - link [ref=e733] [cursor=pointer]:
+                  - /url: /product/3-gallon-glass-water-jug-glass-carboy-for-beer-wine-brewing-clear-1-pc-w
+                  - heading "3 Gallon Glass Water Jug, Glass Carboy for Beer Wine Brewing | Clear, 1 Pc, w..." [level=3] [ref=e734]
+                - generic [ref=e735]:
+                  - generic [ref=e738]: "4.8"
+                  - generic [ref=e739]: (159)
+                - generic [ref=e740]:
+                  - generic [ref=e741]: $48.30
+                  - button [ref=e743]
+            - generic [ref=e748]:
+              - link [ref=e749] [cursor=pointer]:
+                - /url: /product/italian-6-gallon-carboy-clear-glass-fermenter-for-wine-and-beer-reusable
+                - img "Italian 6 Gallon Carboy | Clear Glass Fermenter for Wine and Beer | Reusable..." [ref=e750]
+              - generic [ref=e751]:
+                - generic [ref=e752]: fermentation
+                - link [ref=e753] [cursor=pointer]:
+                  - /url: /product/italian-6-gallon-carboy-clear-glass-fermenter-for-wine-and-beer-reusable
+                  - heading "Italian 6 Gallon Carboy | Clear Glass Fermenter for Wine and Beer | Reusable..." [level=3] [ref=e754]
+                - generic [ref=e755]:
+                  - generic [ref=e758]: "4.4"
+                  - generic [ref=e759]: (115)
+                - generic [ref=e760]:
+                  - generic [ref=e761]: $13.89
+                  - button [ref=e763]
+            - generic [ref=e768]:
+              - link "Brewer's Elite Hydrometer for Home Brew Beer, Wine, Mead and Kombucha - Delux... SALE" [ref=e769] [cursor=pointer]:
+                - /url: /product/brewer-s-elite-hydrometer-for-home-brew-beer-wine-mead-and-kombucha-delux
+                - img "Brewer's Elite Hydrometer for Home Brew Beer, Wine, Mead and Kombucha - Delux..." [ref=e770]
+                - generic [ref=e771]: SALE
+              - generic [ref=e772]:
+                - generic [ref=e773]: testing tools
+                - link [ref=e774] [cursor=pointer]:
+                  - /url: /product/brewer-s-elite-hydrometer-for-home-brew-beer-wine-mead-and-kombucha-delux
+                  - heading "Brewer's Elite Hydrometer for Home Brew Beer, Wine, Mead and Kombucha - Delux..." [level=3] [ref=e775]
+                - generic [ref=e776]:
+                  - generic [ref=e779]: "4.8"
+                  - generic [ref=e780]: (279)
+                - generic [ref=e781]:
+                  - generic [ref=e782]:
+                    - generic [ref=e783]: $87.99
+                    - generic [ref=e784]: $105.59
+                  - button [ref=e785]
+            - generic [ref=e790]:
+              - link [ref=e791] [cursor=pointer]:
+                - /url: /product/hydrometer-plastic-test-jar-for-home-brew-beer-wine-mead-and-kombucha
+                - img "Hydrometer & Plastic Test Jar - for Home Brew Beer, Wine, Mead and Kombucha -..." [ref=e792]
+              - generic [ref=e793]:
+                - generic [ref=e794]: testing tools
+                - link [ref=e795] [cursor=pointer]:
+                  - /url: /product/hydrometer-plastic-test-jar-for-home-brew-beer-wine-mead-and-kombucha
+                  - heading "Hydrometer & Plastic Test Jar - for Home Brew Beer, Wine, Mead and Kombucha -..." [level=3] [ref=e796]
+                - generic [ref=e797]:
+                  - generic [ref=e800]: "4.6"
+                  - generic [ref=e801]: (173)
+                - generic [ref=e802]:
+                  - generic [ref=e803]: $148.95
+                  - button [ref=e805]
+            - generic [ref=e810]:
+              - link "Circrane Hydrometer & Glass Test Jar Set, Triple Scale Alcohol Hydrometer wit... SALE" [ref=e811] [cursor=pointer]:
+                - /url: /product/circrane-hydrometer-glass-test-jar-set-triple-scale-alcohol-hydrometer-wit
+                - img "Circrane Hydrometer & Glass Test Jar Set, Triple Scale Alcohol Hydrometer wit..." [ref=e812]
+                - generic [ref=e813]: SALE
+              - generic [ref=e814]:
+                - generic [ref=e815]: testing tools
+                - link [ref=e816] [cursor=pointer]:
+                  - /url: /product/circrane-hydrometer-glass-test-jar-set-triple-scale-alcohol-hydrometer-wit
+                  - heading "Circrane Hydrometer & Glass Test Jar Set, Triple Scale Alcohol Hydrometer wit..." [level=3] [ref=e817]
+                - generic [ref=e818]:
+                  - generic [ref=e821]: "4.7"
+                  - generic [ref=e822]: (308)
+                - generic [ref=e823]:
+                  - generic [ref=e824]:
+                    - generic [ref=e825]: $87.99
+                    - generic [ref=e826]: $105.59
+                  - button [ref=e827]
+            - generic [ref=e832]:
+              - link [ref=e833] [cursor=pointer]:
+                - /url: /product/soligt-triple-scale-hydrometer-and-glass-test-jar-for-wine-beer-mead-cide
+                - img "SOLIGT Triple Scale Hydrometer and Glass Test Jar for Wine, Beer, Mead & Cide..." [ref=e834]
+              - generic [ref=e835]:
+                - generic [ref=e836]: testing tools
+                - link [ref=e837] [cursor=pointer]:
+                  - /url: /product/soligt-triple-scale-hydrometer-and-glass-test-jar-for-wine-beer-mead-cide
+                  - heading "SOLIGT Triple Scale Hydrometer and Glass Test Jar for Wine, Beer, Mead & Cide..." [level=3] [ref=e838]
+                - generic [ref=e839]:
+                  - generic [ref=e842]: "4.8"
+                  - generic [ref=e843]: (309)
+                - generic [ref=e844]:
+                  - generic [ref=e845]: $128.56
+                  - button [ref=e847]
+            - generic [ref=e852]:
+              - link [ref=e853] [cursor=pointer]:
+                - /url: /product/kosoeur-triple-scale-hydrometer-alcohol-hydrometer-for-wine-mead-kombucha
+                - img "Kosoeur Triple Scale Hydrometer, Alcohol Hydrometer for Wine, Mead, Kombucha..." [ref=e854]
+              - generic [ref=e855]:
+                - generic [ref=e856]: testing tools
+                - link [ref=e857] [cursor=pointer]:
+                  - /url: /product/kosoeur-triple-scale-hydrometer-alcohol-hydrometer-for-wine-mead-kombucha
+                  - heading "Kosoeur Triple Scale Hydrometer, Alcohol Hydrometer for Wine, Mead, Kombucha..." [level=3] [ref=e858]
+                - generic [ref=e859]:
+                  - generic [ref=e862]: "4.5"
+                  - generic [ref=e863]: (124)
+                - generic [ref=e864]:
+                  - generic [ref=e865]: $67.67
+                  - button [ref=e867]
+            - generic [ref=e872]:
+              - link "Hydrometer Test Kit, Triple Scale Alcohol Tester Hydrometer for Wine, Beer, K... SALE" [ref=e873] [cursor=pointer]:
+                - /url: /product/hydrometer-test-kit-triple-scale-alcohol-tester-hydrometer-for-wine-beer-k
+                - img "Hydrometer Test Kit, Triple Scale Alcohol Tester Hydrometer for Wine, Beer, K..." [ref=e874]
+                - generic [ref=e875]: SALE
+              - generic [ref=e876]:
+                - generic [ref=e877]: testing tools
+                - link [ref=e878] [cursor=pointer]:
+                  - /url: /product/hydrometer-test-kit-triple-scale-alcohol-tester-hydrometer-for-wine-beer-k
+                  - heading "Hydrometer Test Kit, Triple Scale Alcohol Tester Hydrometer for Wine, Beer, K..." [level=3] [ref=e879]
+                - generic [ref=e880]:
+                  - generic [ref=e883]: "4.4"
+                  - generic [ref=e884]: (86)
+                - generic [ref=e885]:
+                  - generic [ref=e886]:
+                    - generic [ref=e887]: $101.53
+                    - generic [ref=e888]: $121.84
+                  - button [ref=e889]
+            - generic [ref=e894]:
+              - link [ref=e895] [cursor=pointer]:
+                - /url: /product/cimalab-triple-scale-hydrometer-specific-gravity-hydrometer-for-wine-making
+                - img "CIMALAB Triple Scale Hydrometer, Specific Gravity Hydrometer for Wine Making,..." [ref=e896]
+              - generic [ref=e897]:
+                - generic [ref=e898]: testing tools
+                - link [ref=e899] [cursor=pointer]:
+                  - /url: /product/cimalab-triple-scale-hydrometer-specific-gravity-hydrometer-for-wine-making
+                  - heading "CIMALAB Triple Scale Hydrometer, Specific Gravity Hydrometer for Wine Making,..." [level=3] [ref=e900]
+                - generic [ref=e901]:
+                  - generic [ref=e904]: "4.7"
+                  - generic [ref=e905]: (187)
+                - generic [ref=e906]:
+                  - generic [ref=e907]: $67.67
+                  - button [ref=e909]
+            - generic [ref=e914]:
+              - link "Hydrometer Alcohol Meter Kit, Hydrometer Alcohol 0-200 Proof and Tralle, Alco... SALE" [ref=e915] [cursor=pointer]:
+                - /url: /product/hydrometer-alcohol-meter-kit-hydrometer-alcohol-0-200-proof-and-tralle-alco
+                - img "Hydrometer Alcohol Meter Kit, Hydrometer Alcohol 0-200 Proof and Tralle, Alco..." [ref=e916]
+                - generic [ref=e917]: SALE
+              - generic [ref=e918]:
+                - generic [ref=e919]: testing tools
+                - link [ref=e920] [cursor=pointer]:
+                  - /url: /product/hydrometer-alcohol-meter-kit-hydrometer-alcohol-0-200-proof-and-tralle-alco
+                  - heading "Hydrometer Alcohol Meter Kit, Hydrometer Alcohol 0-200 Proof and Tralle, Alco..." [level=3] [ref=e921]
+                - generic [ref=e922]:
+                  - generic [ref=e925]: "4.7"
+                  - generic [ref=e926]: (268)
+                - generic [ref=e927]:
+                  - generic [ref=e928]:
+                    - generic [ref=e929]: $135.40
+                    - generic [ref=e930]: $162.48
+                  - button [ref=e931]
+            - generic [ref=e936]:
+              - link "Hydrometer - for Home Brew Beer, Wine, Mead and Kombucha - Deluxe Triple Scal... SALE" [ref=e937] [cursor=pointer]:
+                - /url: /product/hydrometer-for-home-brew-beer-wine-mead-and-kombucha-deluxe-triple-scal
+                - img "Hydrometer - for Home Brew Beer, Wine, Mead and Kombucha - Deluxe Triple Scal..." [ref=e938]
+                - generic [ref=e939]: SALE
+              - generic [ref=e940]:
+                - generic [ref=e941]: testing tools
+                - link [ref=e942] [cursor=pointer]:
+                  - /url: /product/hydrometer-for-home-brew-beer-wine-mead-and-kombucha-deluxe-triple-scal
+                  - heading "Hydrometer - for Home Brew Beer, Wine, Mead and Kombucha - Deluxe Triple Scal..." [level=3] [ref=e943]
+                - generic [ref=e944]:
+                  - generic [ref=e947]: "4.7"
+                  - generic [ref=e948]: (85)
+                - generic [ref=e949]:
+                  - generic [ref=e950]:
+                    - generic [ref=e951]: $133.46
+                    - generic [ref=e952]: $243.76
+                  - button [ref=e953]
+            - generic [ref=e958]:
+              - link [ref=e959] [cursor=pointer]:
+                - /url: /product/fastrack-triple-scale-hydrometer-abv-hydrometer-specific-gravity-hydromet
+                - img "FastRack Triple-Scale Hydrometer - ABV Hydrometer - Specific Gravity Hydromet..." [ref=e960]
+              - generic [ref=e961]:
+                - generic [ref=e962]: testing tools
+                - link [ref=e963] [cursor=pointer]:
+                  - /url: /product/fastrack-triple-scale-hydrometer-abv-hydrometer-specific-gravity-hydromet
+                  - heading "FastRack Triple-Scale Hydrometer - ABV Hydrometer - Specific Gravity Hydromet..." [level=3] [ref=e964]
+                - generic [ref=e965]:
+                  - generic [ref=e968]: "4.8"
+                  - generic [ref=e969]: (115)
+                - generic [ref=e970]:
+                  - generic [ref=e971]: $51.34
+                  - button [ref=e973]
+            - generic [ref=e978]:
+              - link [ref=e979] [cursor=pointer]:
+                - /url: /product/hydrometer-for-home-brew-beer-wine-mead-and-kombucha-deluxe-triple-scale-set-with-hardcase-and-c
+                - img "Hydrometer for Home Brew Beer, Wine, Mead and Kombucha - Deluxe Triple Scale Set with Hardcase and C" [ref=e980]
+              - generic [ref=e981]:
+                - generic [ref=e982]: testing tools
+                - link [ref=e983] [cursor=pointer]:
+                  - /url: /product/hydrometer-for-home-brew-beer-wine-mead-and-kombucha-deluxe-triple-scale-set-with-hardcase-and-c
+                  - heading "Hydrometer for Home Brew Beer, Wine, Mead and Kombucha - Deluxe Triple Scale Set with Hardcase and C" [level=3] [ref=e984]
+                - generic [ref=e985]:
+                  - generic [ref=e988]: "4.5"
+                  - generic [ref=e989]: (218)
+                - generic [ref=e990]:
+                  - generic [ref=e991]: $87.99
+                  - button [ref=e993]
+            - generic [ref=e998]:
+              - link [ref=e999] [cursor=pointer]:
+                - /url: /product/aichose-brix-refractometer-with-atc-dual-scale-specific-gravity-brix-hy
+                - img "aichose Brix Refractometer with ATC, Dual Scale - Specific Gravity & Brix, Hy..." [ref=e1000]
+              - generic [ref=e1001]:
+                - generic [ref=e1002]: testing tools
+                - link [ref=e1003] [cursor=pointer]:
+                  - /url: /product/aichose-brix-refractometer-with-atc-dual-scale-specific-gravity-brix-hy
+                  - heading "aichose Brix Refractometer with ATC, Dual Scale - Specific Gravity & Brix, Hy..." [level=3] [ref=e1004]
+                - generic [ref=e1005]:
+                  - generic [ref=e1008]: "4.3"
+                  - generic [ref=e1009]: (35)
+                - generic [ref=e1010]:
+                  - generic [ref=e1011]: $128.63
+                  - button [ref=e1013]
+            - generic [ref=e1018]:
+              - link "Hydrometer Set - for Mead, Wine, Kombucha and Home Brew Beer, Alcohol Tester... SALE" [ref=e1019] [cursor=pointer]:
+                - /url: /product/hydrometer-set-for-mead-wine-kombucha-and-home-brew-beer-alcohol-tester
+                - img "Hydrometer Set - for Mead, Wine, Kombucha and Home Brew Beer, Alcohol Tester..." [ref=e1020]
+                - generic [ref=e1021]: SALE
+              - generic [ref=e1022]:
+                - generic [ref=e1023]: testing tools
+                - link [ref=e1024] [cursor=pointer]:
+                  - /url: /product/hydrometer-set-for-mead-wine-kombucha-and-home-brew-beer-alcohol-tester
+                  - heading "Hydrometer Set - for Mead, Wine, Kombucha and Home Brew Beer, Alcohol Tester..." [level=3] [ref=e1025]
+                - generic [ref=e1026]:
+                  - generic [ref=e1029]: "4.4"
+                  - generic [ref=e1030]: (275)
+                - generic [ref=e1031]:
+                  - generic [ref=e1032]:
+                    - generic [ref=e1033]: $148.95
+                    - generic [ref=e1034]: $178.74
+                  - button [ref=e1035]
+            - generic [ref=e1040]:
+              - link [ref=e1041] [cursor=pointer]:
+                - /url: /product/100ml-hydrometer-test-tube-for-homebrew-beer-wine
+                - img "100ml Hydrometer Test Tube For Homebrew Beer Wine" [ref=e1042]
+              - generic [ref=e1043]:
+                - generic [ref=e1044]: testing tools
+                - link [ref=e1045] [cursor=pointer]:
+                  - /url: /product/100ml-hydrometer-test-tube-for-homebrew-beer-wine
+                  - heading "100ml Hydrometer Test Tube For Homebrew Beer Wine" [level=3] [ref=e1046]
+                - generic [ref=e1047]:
+                  - generic [ref=e1050]: "4.4"
+                  - generic [ref=e1051]: (181)
+                - generic [ref=e1052]:
+                  - generic [ref=e1053]: $44.77
+                  - button [ref=e1055]
+            - generic [ref=e1060]:
+              - link [ref=e1061] [cursor=pointer]:
+                - /url: /product/triple-scale-hydrometer-pro
+                - img "Triple Scale Hydrometer Pro" [ref=e1062]
+              - generic [ref=e1063]:
+                - generic [ref=e1064]: testing tools
+                - link [ref=e1065] [cursor=pointer]:
+                  - /url: /product/triple-scale-hydrometer-pro
+                  - heading "Triple Scale Hydrometer Pro" [level=3] [ref=e1066]
+                - generic [ref=e1067]:
+                  - generic [ref=e1070]: "4.8"
+                  - generic [ref=e1071]: (213)
+                - generic [ref=e1072]:
+                  - generic [ref=e1073]: $14.00
+                  - button [ref=e1075]
+            - generic [ref=e1080]:
+              - link "Hydrometer & Plastic Test Jar - for Home Brew Beer, Wine, Mead and Kombucha - Deluxe Triple Scale Se SALE" [ref=e1081] [cursor=pointer]:
+                - /url: /product/hydrometer-plastic-test-jar-for-home-brew-beer-wine-mead-and-kombucha-deluxe-triple-scale-se
+                - img "Hydrometer & Plastic Test Jar - for Home Brew Beer, Wine, Mead and Kombucha - Deluxe Triple Scale Se" [ref=e1082]
+                - generic [ref=e1083]: SALE
+              - generic [ref=e1084]:
+                - generic [ref=e1085]: testing tools
+                - link [ref=e1086] [cursor=pointer]:
+                  - /url: /product/hydrometer-plastic-test-jar-for-home-brew-beer-wine-mead-and-kombucha-deluxe-triple-scale-se
+                  - heading "Hydrometer & Plastic Test Jar - for Home Brew Beer, Wine, Mead and Kombucha - Deluxe Triple Scale Se" [level=3] [ref=e1087]
+                - generic [ref=e1088]:
+                  - generic [ref=e1091]: "4.8"
+                  - generic [ref=e1092]: (123)
+                - generic [ref=e1093]:
+                  - generic [ref=e1094]:
+                    - generic [ref=e1095]: $148.95
+                    - generic [ref=e1096]: $26.40
+                  - button [ref=e1097]
+            - generic [ref=e1102]:
+              - link [ref=e1103] [cursor=pointer]:
+                - /url: /product/glass-graduated-cylinder-250ml
+                - img "Glass Graduated Cylinder 250ml" [ref=e1104]
+              - generic [ref=e1105]:
+                - generic [ref=e1106]: testing tools
+                - link [ref=e1107] [cursor=pointer]:
+                  - /url: /product/glass-graduated-cylinder-250ml
+                  - heading "Glass Graduated Cylinder 250ml" [level=3] [ref=e1108]
+                - generic [ref=e1109]:
+                  - generic [ref=e1112]: "4.6"
+                  - generic [ref=e1113]: (137)
+                - generic [ref=e1114]:
+                  - generic [ref=e1115]: $29.00
+                  - button [ref=e1117]
+            - generic [ref=e1122]:
+              - link [ref=e1123] [cursor=pointer]:
+                - /url: /product/precision-ph-meter-digital
+                - img "Precision pH Meter Digital" [ref=e1124]
+              - generic [ref=e1125]:
+                - generic [ref=e1126]: testing tools
+                - link [ref=e1127] [cursor=pointer]:
+                  - /url: /product/precision-ph-meter-digital
+                  - heading "Precision pH Meter Digital" [level=3] [ref=e1128]
+                - generic [ref=e1129]:
+                  - generic [ref=e1132]: "4.7"
+                  - generic [ref=e1133]: (258)
+                - generic [ref=e1134]:
+                  - generic [ref=e1135]: $34.00
+                  - button [ref=e1137]
+            - generic [ref=e1142]:
+              - link [ref=e1143] [cursor=pointer]:
+                - /url: /product/circrane-hydrometer-glass-test-jar-set-triple-scale-alcohol-hydrometer-with-glass-cylinder-for-br
+                - img "Circrane Hydrometer & Glass Test Jar Set, Triple Scale Alcohol Hydrometer with Glass Cylinder for Br" [ref=e1144]
+              - generic [ref=e1145]:
+                - generic [ref=e1146]: testing tools
+                - link [ref=e1147] [cursor=pointer]:
+                  - /url: /product/circrane-hydrometer-glass-test-jar-set-triple-scale-alcohol-hydrometer-with-glass-cylinder-for-br
+                  - heading "Circrane Hydrometer & Glass Test Jar Set, Triple Scale Alcohol Hydrometer with Glass Cylinder for Br" [level=3] [ref=e1148]
+                - generic [ref=e1149]:
+                  - generic [ref=e1152]: "4.6"
+                  - generic [ref=e1153]: (176)
+                - generic [ref=e1154]:
+                  - generic [ref=e1155]: $87.99
+                  - button [ref=e1157]
+            - generic [ref=e1162]:
+              - link "1000 Removable Food Labels, Water/Oil/Tear Resistant Blank Stickers with Perf... SALE" [ref=e1163] [cursor=pointer]:
+                - /url: /product/1000-removable-food-labels-water-oil-tear-resistant-blank-stickers-with-perf
+                - img "1000 Removable Food Labels, Water/Oil/Tear Resistant Blank Stickers with Perf..." [ref=e1164]
+                - generic [ref=e1165]: SALE
+              - generic [ref=e1166]:
+                - generic [ref=e1167]: bottling accessories
+                - link [ref=e1168] [cursor=pointer]:
+                  - /url: /product/1000-removable-food-labels-water-oil-tear-resistant-blank-stickers-with-perf
+                  - heading "1000 Removable Food Labels, Water/Oil/Tear Resistant Blank Stickers with Perf..." [level=3] [ref=e1169]
+                - generic [ref=e1170]:
+                  - generic [ref=e1173]: "4.4"
+                  - generic [ref=e1174]: (137)
+                - generic [ref=e1175]:
+                  - generic [ref=e1176]:
+                    - generic [ref=e1177]: $60.89
+                    - generic [ref=e1178]: $73.07
+                  - button [ref=e1179]
+            - generic [ref=e1184]:
+              - link [ref=e1185] [cursor=pointer]:
+                - /url: /product/480-pcs-waterproof-labels-for-kids-stuff-daycare-name-bottle-essentials-ani
+                - img "480 Pcs Waterproof Labels for Kids Stuff Daycare Name Bottle Essentials | Ani..." [ref=e1186]
+              - generic [ref=e1187]:
+                - generic [ref=e1188]: bottling accessories
+                - link [ref=e1189] [cursor=pointer]:
+                  - /url: /product/480-pcs-waterproof-labels-for-kids-stuff-daycare-name-bottle-essentials-ani
+                  - heading "480 Pcs Waterproof Labels for Kids Stuff Daycare Name Bottle Essentials | Ani..." [level=3] [ref=e1190]
+                - generic [ref=e1191]:
+                  - generic [ref=e1194]: "4.4"
+                  - generic [ref=e1195]: (255)
+                - generic [ref=e1196]:
+                  - generic [ref=e1197]: $47.35
+                  - button [ref=e1199]
+            - generic [ref=e1204]:
+              - link [ref=e1205] [cursor=pointer]:
+                - /url: /product/onupgo-chalkboard-labels-180pcs-waterproof-reusable-blackboard-stickers-with
+                - img "ONUPGO Chalkboard Labels-180pcs Waterproof Reusable Blackboard Stickers with..." [ref=e1206]
+              - generic [ref=e1207]:
+                - generic [ref=e1208]: bottling accessories
+                - link [ref=e1209] [cursor=pointer]:
+                  - /url: /product/onupgo-chalkboard-labels-180pcs-waterproof-reusable-blackboard-stickers-with
+                  - heading "ONUPGO Chalkboard Labels-180pcs Waterproof Reusable Blackboard Stickers with..." [level=3] [ref=e1210]
+                - generic [ref=e1211]:
+                  - generic [ref=e1214]: "4.7"
+                  - generic [ref=e1215]: (25)
+                - generic [ref=e1216]:
+                  - generic [ref=e1217]: $67.67
+                  - button [ref=e1219]
+            - generic [ref=e1224]:
+              - link [ref=e1225] [cursor=pointer]:
+                - /url: /product/imeepa-kraft-brown-mason-jar-bottle-label-stickers-2-x1-2-300pcs-blank
+                - img "Imeepa Kraft Brown Mason Jar & Bottle Label Stickers, 2\"x1.2\", 300PCS | Blank..." [ref=e1226]
+              - generic [ref=e1227]:
+                - generic [ref=e1228]: bottling accessories
+                - link [ref=e1229] [cursor=pointer]:
+                  - /url: /product/imeepa-kraft-brown-mason-jar-bottle-label-stickers-2-x1-2-300pcs-blank
+                  - heading "Imeepa Kraft Brown Mason Jar & Bottle Label Stickers, 2\"x1.2\", 300PCS | Blank..." [level=3] [ref=e1230]
+                - generic [ref=e1231]:
+                  - generic [ref=e1234]: "4.6"
+                  - generic [ref=e1235]: (227)
+                - generic [ref=e1236]:
+                  - generic [ref=e1237]: $42.60
+                  - button [ref=e1239]
+            - generic [ref=e1244]:
+              - link [ref=e1245] [cursor=pointer]:
+                - /url: /product/avery-round-printable-labels-2-5-diameter-matte-white-sure-feed-technol
+                - img "Avery® Round Printable Labels, 2.5\" Diameter, Matte White, Sure Feed® Technol..." [ref=e1246]
+              - generic [ref=e1247]:
+                - generic [ref=e1248]: bottling accessories
+                - link [ref=e1249] [cursor=pointer]:
+                  - /url: /product/avery-round-printable-labels-2-5-diameter-matte-white-sure-feed-technol
+                  - heading "Avery® Round Printable Labels, 2.5\" Diameter, Matte White, Sure Feed® Technol..." [level=3] [ref=e1250]
+                - generic [ref=e1251]:
+                  - generic [ref=e1254]: "4.3"
+                  - generic [ref=e1255]: (192)
+                - generic [ref=e1256]:
+                  - generic [ref=e1257]: $92.12
+                  - button [ref=e1259]
+            - generic [ref=e1264]:
+              - link [ref=e1265] [cursor=pointer]:
+                - /url: /product/chalkboard-labels-for-jars-162pcs-waterproof-reusable-stickers-with-marker
+                - img "Chalkboard Labels for Jars, 162pcs Waterproof Reusable Stickers with Marker |..." [ref=e1266]
+              - generic [ref=e1267]:
+                - generic [ref=e1268]: bottling accessories
+                - link [ref=e1269] [cursor=pointer]:
+                  - /url: /product/chalkboard-labels-for-jars-162pcs-waterproof-reusable-stickers-with-marker
+                  - heading "Chalkboard Labels for Jars, 162pcs Waterproof Reusable Stickers with Marker |..." [level=3] [ref=e1270]
+                - generic [ref=e1271]:
+                  - generic [ref=e1274]: "4.6"
+                  - generic [ref=e1275]: (227)
+                - generic [ref=e1276]:
+                  - generic [ref=e1277]: $39.08
+                  - button [ref=e1279]
+            - generic [ref=e1284]:
+              - link [ref=e1285] [cursor=pointer]:
+                - /url: /product/bottle-labels-food-pantry-label-write-on-self-laminating-waterproof-kids
+                - img "Bottle Labels, Food Pantry Label, Write-On, Self-Laminating, Waterproof Kids..." [ref=e1286]
+              - generic [ref=e1287]:
+                - generic [ref=e1288]: bottling accessories
+                - link [ref=e1289] [cursor=pointer]:
+                  - /url: /product/bottle-labels-food-pantry-label-write-on-self-laminating-waterproof-kids
+                  - heading "Bottle Labels, Food Pantry Label, Write-On, Self-Laminating, Waterproof Kids..." [level=3] [ref=e1290]
+                - generic [ref=e1291]:
+                  - generic [ref=e1294]: "4.4"
+                  - generic [ref=e1295]: (34)
+                - generic [ref=e1296]:
+                  - generic [ref=e1297]: $67.67
+                  - button [ref=e1299]
+            - generic [ref=e1304]:
+              - link [ref=e1305] [cursor=pointer]:
+                - /url: /product/600-baby-bottle-labels-for-daycare-20-multicolor-animal-designs-name-lable
+                - img "600 Baby Bottle Labels for Daycare, 20 Multicolor Animal Designs | Name Lable..." [ref=e1306]
+              - generic [ref=e1307]:
+                - generic [ref=e1308]: bottling accessories
+                - link [ref=e1309] [cursor=pointer]:
+                  - /url: /product/600-baby-bottle-labels-for-daycare-20-multicolor-animal-designs-name-lable
+                  - heading "600 Baby Bottle Labels for Daycare, 20 Multicolor Animal Designs | Name Lable..." [level=3] [ref=e1310]
+                - generic [ref=e1311]:
+                  - generic [ref=e1314]: "4.7"
+                  - generic [ref=e1315]: (126)
+                - generic [ref=e1316]:
+                  - generic [ref=e1317]: $54.12
+                  - button [ref=e1319]
+            - generic [ref=e1324]:
+              - link [ref=e1325] [cursor=pointer]:
+                - /url: /product/1000-pcs-blank-removable-freezer-labels-water-oil-resistant-for-food-containe
+                - img "1000 Pcs Blank Removable Freezer Labels Water Oil Resistant for Food Containe..." [ref=e1326]
+              - generic [ref=e1327]:
+                - generic [ref=e1328]: bottling accessories
+                - link [ref=e1329] [cursor=pointer]:
+                  - /url: /product/1000-pcs-blank-removable-freezer-labels-water-oil-resistant-for-food-containe
+                  - heading "1000 Pcs Blank Removable Freezer Labels Water Oil Resistant for Food Containe..." [level=3] [ref=e1330]
+                - generic [ref=e1331]:
+                  - generic [ref=e1334]: "4.6"
+                  - generic [ref=e1335]: (241)
+                - generic [ref=e1336]:
+                  - generic [ref=e1337]: $67.67
+                  - button [ref=e1339]
+            - generic [ref=e1344]:
+              - link "ThreeKin Waterproof Labels for Bottles and Containers - Custom Stickers - All... SALE" [ref=e1345] [cursor=pointer]:
+                - /url: /product/threekin-waterproof-labels-for-bottles-and-containers-custom-stickers-all
+                - img "ThreeKin Waterproof Labels for Bottles and Containers - Custom Stickers - All..." [ref=e1346]
+                - generic [ref=e1347]: SALE
+              - generic [ref=e1348]:
+                - generic [ref=e1349]: bottling accessories
+                - link [ref=e1350] [cursor=pointer]:
+                  - /url: /product/threekin-waterproof-labels-for-bottles-and-containers-custom-stickers-all
+                  - heading "ThreeKin Waterproof Labels for Bottles and Containers - Custom Stickers - All..." [level=3] [ref=e1351]
+                - generic [ref=e1352]:
+                  - generic [ref=e1355]: "4.5"
+                  - generic [ref=e1356]: (244)
+                - generic [ref=e1357]:
+                  - generic [ref=e1358]:
+                    - generic [ref=e1359]: $60.89
+                    - generic [ref=e1360]: $73.07
+                  - button [ref=e1361]
+            - generic [ref=e1366]:
+              - link [ref=e1367] [cursor=pointer]:
+                - /url: /product/crown-bottle-capper-tool
+                - img "Crown Bottle Capper Tool" [ref=e1368]
+              - generic [ref=e1369]:
+                - generic [ref=e1370]: bottling accessories
+                - link [ref=e1371] [cursor=pointer]:
+                  - /url: /product/crown-bottle-capper-tool
+                  - heading "Crown Bottle Capper Tool" [level=3] [ref=e1372]
+                - generic [ref=e1373]:
+                  - generic [ref=e1376]: "4.5"
+                  - generic [ref=e1377]: (214)
+                - generic [ref=e1378]:
+                  - generic [ref=e1379]: $9.00
+                  - button [ref=e1381]
+            - generic [ref=e1386]:
+              - link [ref=e1387] [cursor=pointer]:
+                - /url: /product/bench-bottle-capper-with-150-crown-caps
+                - img "Bench Bottle Capper with 150 Crown Caps" [ref=e1388]
+              - generic [ref=e1389]:
+                - generic [ref=e1390]: bottling accessories
+                - link [ref=e1391] [cursor=pointer]:
+                  - /url: /product/bench-bottle-capper-with-150-crown-caps
+                  - heading "Bench Bottle Capper with 150 Crown Caps" [level=3] [ref=e1392]
+                - generic [ref=e1393]:
+                  - generic [ref=e1396]: "4.4"
+                  - generic [ref=e1397]: (127)
+                - generic [ref=e1398]:
+                  - generic [ref=e1399]: $146.17
+                  - button [ref=e1401]
+            - generic [ref=e1406]:
+              - link [ref=e1407] [cursor=pointer]:
+                - /url: /product/fastrack-red-baron-bottle-capper-handheld-bench-top-bottle-capping-tool-for-homebrewing-fits-26m
+                - img "FastRack Red Baron Bottle Capper | Handheld Bench-Top Bottle Capping Tool for Homebrewing | Fits 26m" [ref=e1408]
+              - generic [ref=e1409]:
+                - generic [ref=e1410]: bottling accessories
+                - link [ref=e1411] [cursor=pointer]:
+                  - /url: /product/fastrack-red-baron-bottle-capper-handheld-bench-top-bottle-capping-tool-for-homebrewing-fits-26m
+                  - heading "FastRack Red Baron Bottle Capper | Handheld Bench-Top Bottle Capping Tool for Homebrewing | Fits 26m" [level=3] [ref=e1412]
+                - generic [ref=e1413]:
+                  - generic [ref=e1416]: "4.5"
+                  - generic [ref=e1417]: (194)
+                - generic [ref=e1418]:
+                  - generic [ref=e1419]: $128.63
+                  - button [ref=e1421]
+            - generic [ref=e1426]:
+              - link "Wing Bottle Capper with 150 Crown Caps SALE" [ref=e1427] [cursor=pointer]:
+                - /url: /product/wing-bottle-capper-with-150-crown-caps
+                - img "Wing Bottle Capper with 150 Crown Caps" [ref=e1428]
+                - generic [ref=e1429]: SALE
+              - generic [ref=e1430]:
+                - generic [ref=e1431]: bottling accessories
+                - link [ref=e1432] [cursor=pointer]:
+                  - /url: /product/wing-bottle-capper-with-150-crown-caps
+                  - heading "Wing Bottle Capper with 150 Crown Caps" [level=3] [ref=e1433]
+                - generic [ref=e1434]:
+                  - generic [ref=e1437]: "4.7"
+                  - generic [ref=e1438]: (115)
+                - generic [ref=e1439]:
+                  - generic [ref=e1440]:
+                    - generic [ref=e1441]: $146.17
+                    - generic [ref=e1442]: $28.80
+                  - button [ref=e1443]
+            - generic [ref=e1448]:
+              - link "Bottle Capper Including 120 Free Caps for Home Brew Beer Making or Lemonade Glass Bottles - Easy to SALE" [ref=e1449] [cursor=pointer]:
+                - /url: /product/bottle-capper-including-120-free-caps-for-home-brew-beer-making-or-lemonade-glass-bottles-easy-to
+                - img "Bottle Capper Including 120 Free Caps for Home Brew Beer Making or Lemonade Glass Bottles - Easy to" [ref=e1450]
+                - generic [ref=e1451]: SALE
+              - generic [ref=e1452]:
+                - generic [ref=e1453]: bottling accessories
+                - link [ref=e1454] [cursor=pointer]:
+                  - /url: /product/bottle-capper-including-120-free-caps-for-home-brew-beer-making-or-lemonade-glass-bottles-easy-to
+                  - heading "Bottle Capper Including 120 Free Caps for Home Brew Beer Making or Lemonade Glass Bottles - Easy to" [level=3] [ref=e1455]
+                - generic [ref=e1456]:
+                  - generic [ref=e1459]: "4.9"
+                  - generic [ref=e1460]: (222)
+                - generic [ref=e1461]:
+                  - generic [ref=e1462]:
+                    - generic [ref=e1463]: $114.81
+                    - generic [ref=e1464]: $40.80
+                  - button [ref=e1465]
+            - generic [ref=e1470]:
+              - link [ref=e1471] [cursor=pointer]:
+                - /url: /product/beer-bottle-capper-and-caps-kit-crown-bottle-cappers-tool-with-magnet-for-bottle-capping-red-baron
+                - img "Beer Bottle Capper and Caps Kit, Crown Bottle Cappers Tool With Magnet for Bottle Capping, Red Baron" [ref=e1472]
+              - generic [ref=e1473]:
+                - generic [ref=e1474]: bottling accessories
+                - link [ref=e1475] [cursor=pointer]:
+                  - /url: /product/beer-bottle-capper-and-caps-kit-crown-bottle-cappers-tool-with-magnet-for-bottle-capping-red-baron
+                  - heading "Beer Bottle Capper and Caps Kit, Crown Bottle Cappers Tool With Magnet for Bottle Capping, Red Baron" [level=3] [ref=e1476]
+                - generic [ref=e1477]:
+                  - generic [ref=e1480]: "4.5"
+                  - generic [ref=e1481]: (164)
+                - generic [ref=e1482]:
+                  - generic [ref=e1483]: $146.85
+                  - button [ref=e1485]
+            - generic [ref=e1490]:
+              - link [ref=e1491] [cursor=pointer]:
+                - /url: /product/qwork-adjustable-bench-bottle-capper-metal-lever-type-capping-machine-brew-wine-bottle-cap-pressi
+                - img "QWORK Adjustable Bench Bottle Capper – Metal Lever Type Capping Machine, Brew Wine Bottle Cap Pressi" [ref=e1492]
+              - generic [ref=e1493]:
+                - generic [ref=e1494]: bottling accessories
+                - link [ref=e1495] [cursor=pointer]:
+                  - /url: /product/qwork-adjustable-bench-bottle-capper-metal-lever-type-capping-machine-brew-wine-bottle-cap-pressi
+                  - heading "QWORK Adjustable Bench Bottle Capper – Metal Lever Type Capping Machine, Brew Wine Bottle Cap Pressi" [level=3] [ref=e1496]
+                - generic [ref=e1497]:
+                  - generic [ref=e1500]: "4.5"
+                  - generic [ref=e1501]: (231)
+                - generic [ref=e1502]:
+                  - generic [ref=e1503]: $270.73
+                  - button [ref=e1505]
+            - generic [ref=e1510]:
+              - link "North Mountain Supply Hammer Beer Bottle Capper, Black SALE" [ref=e1511] [cursor=pointer]:
+                - /url: /product/north-mountain-supply-hammer-beer-bottle-capper-black
+                - img "North Mountain Supply Hammer Beer Bottle Capper, Black" [ref=e1512]
+                - generic [ref=e1513]: SALE
+              - generic [ref=e1514]:
+                - generic [ref=e1515]: bottling accessories
+                - link [ref=e1516] [cursor=pointer]:
+                  - /url: /product/north-mountain-supply-hammer-beer-bottle-capper-black
+                  - heading "North Mountain Supply Hammer Beer Bottle Capper, Black" [level=3] [ref=e1517]
+                - generic [ref=e1518]:
+                  - generic [ref=e1521]: "4.9"
+                  - generic [ref=e1522]: (301)
+                - generic [ref=e1523]:
+                  - generic [ref=e1524]:
+                    - generic [ref=e1525]: $78.71
+                    - generic [ref=e1526]: $70.80
+                  - button [ref=e1527]
+            - generic [ref=e1532]:
+              - link [ref=e1533] [cursor=pointer]:
+                - /url: /product/craft-a-brew-one-step-no-rinse-cleanser-for-cleaning-at-home-brewing-equi
+                - img "Craft A Brew - One Step No Rinse Cleanser - For Cleaning At Home Brewing Equi..." [ref=e1534]
+              - generic [ref=e1535]:
+                - generic [ref=e1536]: cleaning tools
+                - link [ref=e1537] [cursor=pointer]:
+                  - /url: /product/craft-a-brew-one-step-no-rinse-cleanser-for-cleaning-at-home-brewing-equi
+                  - heading "Craft A Brew - One Step No Rinse Cleanser - For Cleaning At Home Brewing Equi..." [level=3] [ref=e1538]
+                - generic [ref=e1539]:
+                  - generic [ref=e1542]: "4.3"
+                  - generic [ref=e1543]: (281)
+                - generic [ref=e1544]:
+                  - generic [ref=e1545]: $61.56
+                  - button [ref=e1547]
+            - generic [ref=e1552]:
+              - link [ref=e1553] [cursor=pointer]:
+                - /url: /product/holikme-bottle-brush-tube-cleaning-lab-set-with-long-handle-white-straw-cle
+                - img "Holikme Bottle Brush Tube Cleaning Lab Set with Long Handle,White | Straw Cle..." [ref=e1554]
+              - generic [ref=e1555]:
+                - generic [ref=e1556]: cleaning tools
+                - link [ref=e1557] [cursor=pointer]:
+                  - /url: /product/holikme-bottle-brush-tube-cleaning-lab-set-with-long-handle-white-straw-cle
+                  - heading "Holikme Bottle Brush Tube Cleaning Lab Set with Long Handle,White | Straw Cle..." [level=3] [ref=e1558]
+                - generic [ref=e1559]:
+                  - generic [ref=e1562]: "4.4"
+                  - generic [ref=e1563]: (168)
+                - generic [ref=e1564]:
+                  - generic [ref=e1565]: $60.62
+                  - button [ref=e1567]
+            - generic [ref=e1572]:
+              - link [ref=e1573] [cursor=pointer]:
+                - /url: /product/five-star-pbw-1-lbs-non-caustic-alkaline-cleaner-white-pbw1
+                - img "Five Star PBW - 1 lbs - Non-Caustic Alkaline Cleaner, White - pbw1" [ref=e1574]
+              - generic [ref=e1575]:
+                - generic [ref=e1576]: cleaning tools
+                - link [ref=e1577] [cursor=pointer]:
+                  - /url: /product/five-star-pbw-1-lbs-non-caustic-alkaline-cleaner-white-pbw1
+                  - heading "Five Star PBW - 1 lbs - Non-Caustic Alkaline Cleaner, White - pbw1" [level=3] [ref=e1578]
+                - generic [ref=e1579]:
+                  - generic [ref=e1582]: "4.3"
+                  - generic [ref=e1583]: (84)
+                - generic [ref=e1584]:
+                  - generic [ref=e1585]: $48.15
+                  - button [ref=e1587]
+            - generic [ref=e1592]:
+              - link "[1lb] Single Step No Rinse Brewing Cleanser - Made in USA, Powerful Powdered... SALE" [ref=e1593] [cursor=pointer]:
+                - /url: /product/1lb-single-step-no-rinse-brewing-cleanser-made-in-usa-powerful-powdered
+                - img "[1lb] Single Step No Rinse Brewing Cleanser - Made in USA, Powerful Powdered..." [ref=e1594]
+                - generic [ref=e1595]: SALE
+              - generic [ref=e1596]:
+                - generic [ref=e1597]: cleaning tools
+                - link [ref=e1598] [cursor=pointer]:
+                  - /url: /product/1lb-single-step-no-rinse-brewing-cleanser-made-in-usa-powerful-powdered
+                  - heading "[1lb] Single Step No Rinse Brewing Cleanser - Made in USA, Powerful Powdered..." [level=3] [ref=e1599]
+                - generic [ref=e1600]:
+                  - generic [ref=e1603]: "4.5"
+                  - generic [ref=e1604]: (85)
+                - generic [ref=e1605]:
+                  - generic [ref=e1606]:
+                    - generic [ref=e1607]: $17.04
+                    - generic [ref=e1608]: $162.48
+                  - button [ref=e1609]
+            - generic [ref=e1614]:
+              - link [ref=e1615] [cursor=pointer]:
+                - /url: /product/one-step-no-rinse-cleanser-1-lb-homebrew-cleaner-in-foil-pouch
+                - img "One Step No Rinse Cleanser (1 lb) Homebrew Cleaner in Foil Pouch" [ref=e1616]
+              - generic [ref=e1617]:
+                - generic [ref=e1618]: cleaning tools
+                - link [ref=e1619] [cursor=pointer]:
+                  - /url: /product/one-step-no-rinse-cleanser-1-lb-homebrew-cleaner-in-foil-pouch
+                  - heading "One Step No Rinse Cleanser (1 lb) Homebrew Cleaner in Foil Pouch" [level=3] [ref=e1620]
+                - generic [ref=e1621]:
+                  - generic [ref=e1624]: "4.9"
+                  - generic [ref=e1625]: (297)
+                - generic [ref=e1626]:
+                  - generic [ref=e1627]: $46.40
+                  - button [ref=e1629]
+            - generic [ref=e1634]:
+              - link "Craft A Brew - Single-Use Cleansing Packets - Dissolvable No-Rinse Cleanser f... SALE" [ref=e1635] [cursor=pointer]:
+                - /url: /product/craft-a-brew-single-use-cleansing-packets-dissolvable-no-rinse-cleanser-f
+                - img "Craft A Brew - Single-Use Cleansing Packets - Dissolvable No-Rinse Cleanser f..." [ref=e1636]
+                - generic [ref=e1637]: SALE
+              - generic [ref=e1638]:
+                - generic [ref=e1639]: cleaning tools
+                - link [ref=e1640] [cursor=pointer]:
+                  - /url: /product/craft-a-brew-single-use-cleansing-packets-dissolvable-no-rinse-cleanser-f
+                  - heading "Craft A Brew - Single-Use Cleansing Packets - Dissolvable No-Rinse Cleanser f..." [level=3] [ref=e1641]
+                - generic [ref=e1642]:
+                  - generic [ref=e1645]: "4.4"
+                  - generic [ref=e1646]: (193)
+                - generic [ref=e1647]:
+                  - generic [ref=e1648]:
+                    - generic [ref=e1649]: $27.64
+                    - generic [ref=e1650]: $117.78
+                  - button [ref=e1651]
+            - generic [ref=e1656]:
+              - link "MOSOLAN Long Handle Bottle Brush, 17 Inch Bottle Brush Cleaner, 2 Pack | Extr... SALE" [ref=e1657] [cursor=pointer]:
+                - /url: /product/mosolan-long-handle-bottle-brush-17-inch-bottle-brush-cleaner-2-pack-extr
+                - img "MOSOLAN Long Handle Bottle Brush, 17 Inch Bottle Brush Cleaner, 2 Pack | Extr..." [ref=e1658]
+                - generic [ref=e1659]: SALE
+              - generic [ref=e1660]:
+                - generic [ref=e1661]: cleaning tools
+                - link [ref=e1662] [cursor=pointer]:
+                  - /url: /product/mosolan-long-handle-bottle-brush-17-inch-bottle-brush-cleaner-2-pack-extr
+                  - heading "MOSOLAN Long Handle Bottle Brush, 17 Inch Bottle Brush Cleaner, 2 Pack | Extr..." [level=3] [ref=e1663]
+                - generic [ref=e1664]:
+                  - generic [ref=e1667]: "4.7"
+                  - generic [ref=e1668]: (240)
+                - generic [ref=e1669]:
+                  - generic [ref=e1670]:
+                    - generic [ref=e1671]: $74.09
+                    - generic [ref=e1672]: $121.51
+                  - button [ref=e1673]
+            - generic [ref=e1678]:
+              - link [ref=e1679] [cursor=pointer]:
+                - /url: /product/five-star-91037068620-p-b-w-cleanser-4-pounds
+                - img "Five Star - 91037068620 P.B.W. Cleanser - 4 Pounds" [ref=e1680]
+              - generic [ref=e1681]:
+                - generic [ref=e1682]: cleaning tools
+                - link [ref=e1683] [cursor=pointer]:
+                  - /url: /product/five-star-91037068620-p-b-w-cleanser-4-pounds
+                  - heading "Five Star - 91037068620 P.B.W. Cleanser - 4 Pounds" [level=3] [ref=e1684]
+                - generic [ref=e1685]:
+                  - generic [ref=e1688]: "4.9"
+                  - generic [ref=e1689]: (203)
+                - generic [ref=e1690]:
+                  - generic [ref=e1691]: $42.96
+                  - button [ref=e1693]
+            - generic [ref=e1698]:
+              - link [ref=e1699] [cursor=pointer]:
+                - /url: /product/40-inches-brush-cleaner-for-cleaning-straw-kegerator-feeding-tube-siphon-h
+                - img "40 Inches Brush Cleaner for Cleaning Straw, Kegerator, Feeding Tube, Siphon H..." [ref=e1700]
+              - generic [ref=e1701]:
+                - generic [ref=e1702]: cleaning tools
+                - link [ref=e1703] [cursor=pointer]:
+                  - /url: /product/40-inches-brush-cleaner-for-cleaning-straw-kegerator-feeding-tube-siphon-h
+                  - heading "40 Inches Brush Cleaner for Cleaning Straw, Kegerator, Feeding Tube, Siphon H..." [level=3] [ref=e1704]
+                - generic [ref=e1705]:
+                  - generic [ref=e1708]: "4.9"
+                  - generic [ref=e1709]: (81)
+                - generic [ref=e1710]:
+                  - generic [ref=e1711]: $60.62
+                  - button [ref=e1713]
+            - generic [ref=e1718]:
+              - link "FastRack One Step - 8 oz. SALE" [ref=e1719] [cursor=pointer]:
+                - /url: /product/fastrack-one-step-8-oz
+                - img "FastRack One Step - 8 oz." [ref=e1720]
+                - generic [ref=e1721]: SALE
+              - generic [ref=e1722]:
+                - generic [ref=e1723]: cleaning tools
+                - link [ref=e1724] [cursor=pointer]:
+                  - /url: /product/fastrack-one-step-8-oz
+                  - heading "FastRack One Step - 8 oz." [level=3] [ref=e1725]
+                - generic [ref=e1726]:
+                  - generic [ref=e1729]: "4.4"
+                  - generic [ref=e1730]: (239)
+                - generic [ref=e1731]:
+                  - generic [ref=e1732]:
+                    - generic [ref=e1733]: $67.67
+                    - generic [ref=e1734]: $81.20
+                  - button [ref=e1735]
+            - generic [ref=e1740]:
+              - link [ref=e1741] [cursor=pointer]:
+                - /url: /product/holikme-6-pack-bottle-brush-14-stainless-steel-straw-cleaner-brush-black-b
+                - img "Holikme 6 Pack Bottle Brush 14\" Stainless Steel Straw Cleaner Brush,Black | B..." [ref=e1742]
+              - generic [ref=e1743]:
+                - generic [ref=e1744]: cleaning tools
+                - link [ref=e1745] [cursor=pointer]:
+                  - /url: /product/holikme-6-pack-bottle-brush-14-stainless-steel-straw-cleaner-brush-black-b
+                  - heading "Holikme 6 Pack Bottle Brush 14\" Stainless Steel Straw Cleaner Brush,Black | B..." [level=3] [ref=e1746]
+                - generic [ref=e1747]:
+                  - generic [ref=e1750]: "4.6"
+                  - generic [ref=e1751]: (97)
+                - generic [ref=e1752]:
+                  - generic [ref=e1753]: $60.62
+                  - button [ref=e1755]
+            - generic [ref=e1760]:
+              - link [ref=e1761] [cursor=pointer]:
+                - /url: /product/roseok-bottle-brush-with-straw-cleaner-brush-2-in-1-nylon-bristles-water
+                - img "ROSEOK Bottle Brush with Straw Cleaner Brush, 2 in 1, Nylon Bristles | Water..." [ref=e1762]
+              - generic [ref=e1763]:
+                - generic [ref=e1764]: cleaning tools
+                - link [ref=e1765] [cursor=pointer]:
+                  - /url: /product/roseok-bottle-brush-with-straw-cleaner-brush-2-in-1-nylon-bristles-water
+                  - heading "ROSEOK Bottle Brush with Straw Cleaner Brush, 2 in 1, Nylon Bristles | Water..." [level=3] [ref=e1766]
+                - generic [ref=e1767]:
+                  - generic [ref=e1770]: "4.4"
+                  - generic [ref=e1771]: (313)
+                - generic [ref=e1772]:
+                  - generic [ref=e1773]: $79.06
+                  - button [ref=e1775]
+            - generic [ref=e1780]:
+              - link [ref=e1781] [cursor=pointer]:
+                - /url: /product/mosolan-stainless-steel-water-bottle-cleaning-scrubbing-brush-15-in-2-pack
+                - img "MOSOLAN Stainless Steel Water Bottle Cleaning Scrubbing Brush, 15 in | 2 Pack..." [ref=e1782]
+              - generic [ref=e1783]:
+                - generic [ref=e1784]: cleaning tools
+                - link [ref=e1785] [cursor=pointer]:
+                  - /url: /product/mosolan-stainless-steel-water-bottle-cleaning-scrubbing-brush-15-in-2-pack
+                  - heading "MOSOLAN Stainless Steel Water Bottle Cleaning Scrubbing Brush, 15 in | 2 Pack..." [level=3] [ref=e1786]
+                - generic [ref=e1787]:
+                  - generic [ref=e1790]: "4.3"
+                  - generic [ref=e1791]: (212)
+                - generic [ref=e1792]:
+                  - generic [ref=e1793]: $9.63
+                  - button [ref=e1795]
+            - generic [ref=e1800]:
+              - link "MOSOLAN 2-in-1 Bottle Brush and Straw Cleaner Brush, Black, 1 Pack | Long Han... SALE" [ref=e1801] [cursor=pointer]:
+                - /url: /product/mosolan-2-in-1-bottle-brush-and-straw-cleaner-brush-black-1-pack-long-han
+                - img "MOSOLAN 2-in-1 Bottle Brush and Straw Cleaner Brush, Black, 1 Pack | Long Han..." [ref=e1802]
+                - generic [ref=e1803]: SALE
+              - generic [ref=e1804]:
+                - generic [ref=e1805]: cleaning tools
+                - link [ref=e1806] [cursor=pointer]:
+                  - /url: /product/mosolan-2-in-1-bottle-brush-and-straw-cleaner-brush-black-1-pack-long-han
+                  - heading "MOSOLAN 2-in-1 Bottle Brush and Straw Cleaner Brush, Black, 1 Pack | Long Han..." [level=3] [ref=e1807]
+                - generic [ref=e1808]:
+                  - generic [ref=e1811]: "4.5"
+                  - generic [ref=e1812]: (244)
+                - generic [ref=e1813]:
+                  - generic [ref=e1814]:
+                    - generic [ref=e1815]: $20.17
+                    - generic [ref=e1816]: $105.25
+                  - button [ref=e1817]
+            - generic [ref=e1822]:
+              - link [ref=e1823] [cursor=pointer]:
+                - /url: /product/alink-16-inch-long-bottle-brush-cleaner-for-narrow-neck-wine-beer-bottles-l
+                - img "ALINK 16 inch Long Bottle Brush Cleaner for Narrow Neck Wine Beer Bottles | L..." [ref=e1824]
+              - generic [ref=e1825]:
+                - generic [ref=e1826]: cleaning tools
+                - link [ref=e1827] [cursor=pointer]:
+                  - /url: /product/alink-16-inch-long-bottle-brush-cleaner-for-narrow-neck-wine-beer-bottles-l
+                  - heading "ALINK 16 inch Long Bottle Brush Cleaner for Narrow Neck Wine Beer Bottles | L..." [level=3] [ref=e1828]
+                - generic [ref=e1829]:
+                  - generic [ref=e1832]: "4.5"
+                  - generic [ref=e1833]: (31)
+                - generic [ref=e1834]:
+                  - generic [ref=e1835]: $47.35
+                  - button [ref=e1837]
+            - generic [ref=e1842]:
+              - link "Amazon Brand - Mama Bear Baby Bottle Brush with Nipple Cleaner and Suction Cu... SALE" [ref=e1843] [cursor=pointer]:
+                - /url: /product/amazon-brand-mama-bear-baby-bottle-brush-with-nipple-cleaner-and-suction-cu
+                - img "Amazon Brand - Mama Bear Baby Bottle Brush with Nipple Cleaner and Suction Cu..." [ref=e1844]
+                - generic [ref=e1845]: SALE
+              - generic [ref=e1846]:
+                - generic [ref=e1847]: cleaning tools
+                - link [ref=e1848] [cursor=pointer]:
+                  - /url: /product/amazon-brand-mama-bear-baby-bottle-brush-with-nipple-cleaner-and-suction-cu
+                  - heading "Amazon Brand - Mama Bear Baby Bottle Brush with Nipple Cleaner and Suction Cu..." [level=3] [ref=e1849]
+                - generic [ref=e1850]:
+                  - generic [ref=e1853]: "4.5"
+                  - generic [ref=e1854]: (213)
+                - generic [ref=e1855]:
+                  - generic [ref=e1856]:
+                    - generic [ref=e1857]: $52.83
+                    - generic [ref=e1858]: $63.40
+                  - button [ref=e1859]
+            - generic [ref=e1864]:
+              - link "OUTXE 5 Pack Bottle Brush Cleaning Set, 5-in-1 Cup Cleaner Brush | for Stanle... SALE" [ref=e1865] [cursor=pointer]:
+                - /url: /product/outxe-5-pack-bottle-brush-cleaning-set-5-in-1-cup-cleaner-brush-for-stanle
+                - img "OUTXE 5 Pack Bottle Brush Cleaning Set, 5-in-1 Cup Cleaner Brush | for Stanle..." [ref=e1866]
+                - generic [ref=e1867]: SALE
+              - generic [ref=e1868]:
+                - generic [ref=e1869]: cleaning tools
+                - link [ref=e1870] [cursor=pointer]:
+                  - /url: /product/outxe-5-pack-bottle-brush-cleaning-set-5-in-1-cup-cleaner-brush-for-stanle
+                  - heading "OUTXE 5 Pack Bottle Brush Cleaning Set, 5-in-1 Cup Cleaner Brush | for Stanle..." [level=3] [ref=e1871]
+                - generic [ref=e1872]:
+                  - generic [ref=e1875]: "4.8"
+                  - generic [ref=e1876]: (314)
+                - generic [ref=e1877]:
+                  - generic [ref=e1878]:
+                    - generic [ref=e1879]: $54.16
+                    - generic [ref=e1880]: $97.45
+                  - button [ref=e1881]
+            - generic [ref=e1886]:
+              - link [ref=e1887] [cursor=pointer]:
+                - /url: /product/holikme-6-pack-bottle-brush-14-5-long-handle-stainless-steel-brush-blue-bo
+                - img "Holikme 6 Pack Bottle Brush 14.5\" Long Handle Stainless Steel Brush,Blue | Bo..." [ref=e1888]
+              - generic [ref=e1889]:
+                - generic [ref=e1890]: cleaning tools
+                - link [ref=e1891] [cursor=pointer]:
+                  - /url: /product/holikme-6-pack-bottle-brush-14-5-long-handle-stainless-steel-brush-blue-bo
+                  - heading "Holikme 6 Pack Bottle Brush 14.5\" Long Handle Stainless Steel Brush,Blue | Bo..." [level=3] [ref=e1892]
+                - generic [ref=e1893]:
+                  - generic [ref=e1896]: "4.8"
+                  - generic [ref=e1897]: (289)
+                - generic [ref=e1898]:
+                  - generic [ref=e1899]: $40.57
+                  - button [ref=e1901]
+            - generic [ref=e1906]:
+              - link [ref=e1907] [cursor=pointer]:
+                - /url: /product/bottle-cleaning-brush-set-5-pack
+                - img "Bottle Cleaning Brush Set 5-Pack" [ref=e1908]
+              - generic [ref=e1909]:
+                - generic [ref=e1910]: cleaning tools
+                - link [ref=e1911] [cursor=pointer]:
+                  - /url: /product/bottle-cleaning-brush-set-5-pack
+                  - heading "Bottle Cleaning Brush Set 5-Pack" [level=3] [ref=e1912]
+                - generic [ref=e1913]:
+                  - generic [ref=e1916]: "4.8"
+                  - generic [ref=e1917]: (210)
+                - generic [ref=e1918]:
+                  - generic [ref=e1919]: $8.00
+                  - button [ref=e1921]
+            - generic [ref=e1926]:
+              - link [ref=e1927] [cursor=pointer]:
+                - /url: /product/three-piece-fermentation-airlock
+                - img "3-Piece Fermentation Airlock" [ref=e1928]
+              - generic [ref=e1929]:
+                - generic [ref=e1930]: fermentation
+                - link [ref=e1931] [cursor=pointer]:
+                  - /url: /product/three-piece-fermentation-airlock
+                  - heading "3-Piece Fermentation Airlock" [level=3] [ref=e1932]
+                - generic [ref=e1933]:
+                  - generic [ref=e1936]: "4.7"
+                  - generic [ref=e1937]: (0)
+                - generic [ref=e1938]:
+                  - generic [ref=e1939]: $2.29
+                  - button [ref=e1941]
+            - generic [ref=e1946]:
+              - link [ref=e1947] [cursor=pointer]:
+                - /url: /product/graduated-hydrometer-test-cylinder-250ml
+                - img "Graduated Hydrometer Test Cylinder, 250 mL" [ref=e1948]
+              - generic [ref=e1949]:
+                - generic [ref=e1950]: testing tools
+                - link [ref=e1951] [cursor=pointer]:
+                  - /url: /product/graduated-hydrometer-test-cylinder-250ml
+                  - heading "Graduated Hydrometer Test Cylinder, 250 mL" [level=3] [ref=e1952]
+                - generic [ref=e1953]:
+                  - generic [ref=e1956]: "4.7"
+                  - generic [ref=e1957]: (0)
+                - generic [ref=e1958]:
+                  - generic [ref=e1959]: $4.99
+                  - button [ref=e1961]
+            - generic [ref=e1966]:
+              - link [ref=e1967] [cursor=pointer]:
+                - /url: /product/combination-spring-bottle-filler-wand
+                - img "Combination Spring Bottle Filler Wand" [ref=e1968]
+              - generic [ref=e1969]:
+                - generic [ref=e1970]: bottling accessories
+                - link [ref=e1971] [cursor=pointer]:
+                  - /url: /product/combination-spring-bottle-filler-wand
+                  - heading "Combination Spring Bottle Filler Wand" [level=3] [ref=e1972]
+                - generic [ref=e1973]:
+                  - generic [ref=e1976]: "4.7"
+                  - generic [ref=e1977]: (0)
+                - generic [ref=e1978]:
+                  - generic [ref=e1979]: $4.49
+                  - button [ref=e1981]
+            - generic [ref=e1986]:
+              - link [ref=e1987] [cursor=pointer]:
+                - /url: /product/fermtech-spring-bottle-filler-with-tubing
+                - img "Fermtech Spring Bottle Filler with Tubing" [ref=e1988]
+              - generic [ref=e1989]:
+                - generic [ref=e1990]: bottling accessories
+                - link [ref=e1991] [cursor=pointer]:
+                  - /url: /product/fermtech-spring-bottle-filler-with-tubing
+                  - heading "Fermtech Spring Bottle Filler with Tubing" [level=3] [ref=e1992]
+                - generic [ref=e1993]:
+                  - generic [ref=e1996]: "4.7"
+                  - generic [ref=e1997]: (0)
+                - generic [ref=e1998]:
+                  - generic [ref=e1999]: $11.99
+                  - button [ref=e2001]
+            - generic [ref=e2006]:
+              - link [ref=e2007] [cursor=pointer]:
+                - /url: /product/craft-a-brew-carboy-cleaning-brush
+                - img "Craft a Brew Carboy Cleaning Brush" [ref=e2008]
+              - generic [ref=e2009]:
+                - generic [ref=e2010]: cleaning tools
+                - link [ref=e2011] [cursor=pointer]:
+                  - /url: /product/craft-a-brew-carboy-cleaning-brush
+                  - heading "Craft a Brew Carboy Cleaning Brush" [level=3] [ref=e2012]
+                - generic [ref=e2013]:
+                  - generic [ref=e2016]: "4.7"
+                  - generic [ref=e2017]: (0)
+                - generic [ref=e2018]:
+                  - generic [ref=e2019]: $5.99
+                  - button [ref=e2021]
+  - contentinfo [ref=e2025]:
+    - generic [ref=e2028]:
+      - generic [ref=e2029]:
+        - heading "Join the Craft" [level=3] [ref=e2030]
+        - paragraph [ref=e2031]: Get brewing tips, new product alerts, and exclusive offers. No spam, just craft.
+      - generic [ref=e2032]:
+        - textbox "Enter your email" [ref=e2033]
+        - button "Subscribe" [ref=e2034]
+    - generic [ref=e2035]:
+      - generic [ref=e2036]:
+        - generic [ref=e2037]:
+          - link "B BrewCraft Lab" [ref=e2038] [cursor=pointer]:
+            - /url: /
+            - generic [ref=e2039]: B
+            - generic [ref=e2041]:
+              - generic [ref=e2042]: BrewCraft
+              - generic [ref=e2043]: Lab
+          - paragraph [ref=e2044]: Tools for small batch creators. Professional brewing equipment, fermentation accessories, and workspace solutions.
+          - generic [ref=e2045]:
+            - link [ref=e2046] [cursor=pointer]:
+              - /url: "#"
+            - link [ref=e2050] [cursor=pointer]:
+              - /url: "#"
+            - link [ref=e2054] [cursor=pointer]:
+              - /url: "#"
+            - link [ref=e2057] [cursor=pointer]:
+              - /url: "#"
+        - generic [ref=e2064]:
+          - heading "Shop" [level=4] [ref=e2065]
+          - list [ref=e2066]:
+            - listitem [ref=e2067]:
+              - link "Starter Kits" [ref=e2068] [cursor=pointer]:
+                - /url: /shop/starter-kits
+            - listitem [ref=e2069]:
+              - link "Fermentation" [ref=e2070] [cursor=pointer]:
+                - /url: /shop/fermentation
+            - listitem [ref=e2071]:
+              - link "Testing Tools" [ref=e2072] [cursor=pointer]:
+                - /url: /shop/testing-tools
+            - listitem [ref=e2073]:
+              - link "Cleaning Tools" [ref=e2074] [cursor=pointer]:
+                - /url: /shop/cleaning-tools
+        - generic [ref=e2075]:
+          - heading "Company" [level=4] [ref=e2076]
+          - list [ref=e2077]:
+            - listitem [ref=e2078]:
+              - link "About Us" [ref=e2079] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=e2080]:
+              - link "Community" [ref=e2081] [cursor=pointer]:
+                - /url: /community
+            - listitem [ref=e2082]:
+              - link "Learn" [ref=e2083] [cursor=pointer]:
+                - /url: /learn
+            - listitem [ref=e2084]:
+              - link "Contact" [ref=e2085] [cursor=pointer]:
+                - /url: /contact
+        - generic [ref=e2086]:
+          - heading "Support" [level=4] [ref=e2087]
+          - list [ref=e2088]:
+            - listitem [ref=e2089]:
+              - link "Shipping Policy" [ref=e2090] [cursor=pointer]:
+                - /url: /policies/shipping
+            - listitem [ref=e2091]:
+              - link "Return Policy" [ref=e2092] [cursor=pointer]:
+                - /url: /policies/returns
+            - listitem [ref=e2093]:
+              - link "Refund Policy" [ref=e2094] [cursor=pointer]:
+                - /url: /policies/refund
+            - listitem [ref=e2095]:
+              - link "Privacy Policy" [ref=e2096] [cursor=pointer]:
+                - /url: /policies/privacy
+            - listitem [ref=e2097]:
+              - link "Cookie Policy" [ref=e2098] [cursor=pointer]:
+                - /url: /policies/cookie
+            - listitem [ref=e2099]:
+              - link "Terms of Service" [ref=e2100] [cursor=pointer]:
+                - /url: /policies/terms
+            - listitem [ref=e2101]:
+              - link "Accessibility" [ref=e2102] [cursor=pointer]:
+                - /url: /policies/accessibility
+            - listitem [ref=e2103]:
+              - link "FAQ" [ref=e2104] [cursor=pointer]:
+                - /url: /policies/faq
+      - generic [ref=e2107]:
+        - paragraph [ref=e2108]: © 2026 BrewCraft Lab. All rights reserved. Denver, Colorado.
+        - link "Do Not Sell My Personal Information" [ref=e2109] [cursor=pointer]:
+          - /url: /policies/privacy

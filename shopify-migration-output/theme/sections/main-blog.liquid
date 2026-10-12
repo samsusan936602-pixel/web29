@@ -1,0 +1,19 @@
+<section class="blog-main section-spacing">
+  <div class="page-width">
+    <header class="page-header"><p class="eyebrow eyebrow--terracotta">BrewCraft journal</p><h1>{{ blog.title }}</h1>{% if blog.articles_count > 0 %}<div class="rte">{{ blog.description }}</div>{% endif %}</header>
+    {% paginate blog.articles by section.settings.articles_per_page %}
+      <div class="article-grid article-grid--blog">
+        {% for article in blog.articles %}
+          <article class="article-card">
+            <a href="{{ article.url }}" class="article-card__link">{% if article.image != blank %}<div class="article-card__image">{{ article.image | image_url: width: 1000 | image_tag: loading: 'lazy', widths: '320, 480, 640, 1000', alt: article.image.alt | escape }}</div>{% endif %}<p class="eyebrow">{{ article.published_at | date: '%B %-d, %Y' }}</p><h2>{{ article.title }}</h2><p>{{ article.excerpt_or_content | strip_html | truncate: 180 }}</p></a>
+          </article>
+        {% endfor %}
+      </div>
+      {% if paginate.pages > 1 %}<nav class="pagination" aria-label="Pagination">{{ paginate | default_pagination }}</nav>{% endif %}
+    {% endpaginate %}
+  </div>
+</section>
+
+{% schema %}
+{ "name": "Blog", "settings": [{ "type": "range", "id": "articles_per_page", "label": "Articles per page", "min": 6, "max": 24, "step": 3, "default": 12 }] }
+{% endschema %}

@@ -1,0 +1,47 @@
+<div class="cart-drawer" data-cart-drawer aria-hidden="true">
+  <button class="cart-drawer__overlay" type="button" data-cart-close aria-label="Close cart"></button>
+  <aside class="cart-drawer__panel" role="dialog" aria-modal="true" aria-labelledby="CartDrawerTitle">
+    <header class="cart-drawer__header">
+      <h2 id="CartDrawerTitle">Your cart <span>({{ cart.item_count }})</span></h2>
+      <button class="icon-button" type="button" data-cart-close aria-label="Close cart">{% render 'icon', icon: 'close' %}</button>
+    </header>
+    {%- if cart.item_count == 0 -%}
+      <div class="cart-drawer__empty">
+        <p>Your cart is empty.</p>
+        <a class="button button--terracotta" href="{{ routes.all_products_collection_url }}" data-cart-close>Browse equipment</a>
+      </div>
+    {%- else -%}
+      <div class="cart-drawer__items">
+        {%- for item in cart.items -%}
+          <article class="cart-item">
+            <a class="cart-item__media" href="{{ item.url }}">
+              {%- if item.image != blank -%}{{ item.image | image_url: width: 160 | image_tag: loading: 'lazy', alt: item.image.alt | escape }}{%- endif -%}
+            </a>
+            <div class="cart-item__content">
+              <a href="{{ item.url }}">{{ item.product.title }}</a>
+              {%- unless item.product.has_only_default_variant -%}<p>{{ item.variant.title }}</p>{%- endunless -%}
+              <p class="price">{{ item.final_line_price | money }}</p>
+              <div class="quantity-control" aria-label="Quantity for {{ item.product.title | escape }}">
+                <button type="button" data-cart-change="{{ forloop.index }}" data-cart-quantity="{{ item.quantity | minus: 1 }}" aria-label="Decrease quantity">{% render 'icon', icon: 'minus' %}</button>
+                <input type="number" min="0" value="{{ item.quantity }}" inputmode="numeric" data-cart-quantity="{{ forloop.index }}" aria-label="Quantity">
+                <button type="button" data-cart-change="{{ forloop.index }}" data-cart-quantity="{{ item.quantity | plus: 1 }}" aria-label="Increase quantity">{% render 'icon', icon: 'plus' %}</button>
+                <button class="quantity-control__remove" type="button" data-cart-change="{{ forloop.index }}" data-cart-quantity="0" aria-label="Remove {{ item.product.title | escape }}">{% render 'icon', icon: 'trash' %}</button>
+              </div>
+            </div>
+          </article>
+        {%- endfor -%}
+      </div>
+      <footer class="cart-drawer__footer">
+        <div class="cart-drawer__subtotal"><span>Subtotal</span><strong>{{ cart.total_price | money }}</strong></div>
+        <a class="button button--terracotta button--full" href="{{ routes.cart_url }}">View cart</a>
+        <form action="{{ routes.cart_url }}" method="post">
+          <button class="button button--ink button--full" type="submit" name="checkout">Checkout</button>
+        </form>
+      </footer>
+    {%- endif -%}
+  </aside>
+</div>
+
+{% schema %}
+{ "name": "Cart drawer", "settings": [] }
+{% endschema %}

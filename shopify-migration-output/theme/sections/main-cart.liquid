@@ -1,0 +1,26 @@
+<section class="cart-main section-spacing">
+  <div class="page-width narrow-width">
+    <header class="page-header"><p class="eyebrow eyebrow--terracotta">Equipment ledger</p><h1>Your cart</h1></header>
+    {% if cart.item_count == 0 %}
+      <div class="empty-state"><p>Your cart is empty.</p><a class="button button--terracotta" href="{{ routes.all_products_collection_url }}">Browse equipment</a></div>
+    {% else %}
+      <form action="{{ routes.cart_url }}" method="post" class="cart-main__form">
+        <div class="cart-main__items">
+          {% for item in cart.items %}
+            <article class="cart-line">
+              <a href="{{ item.url }}" class="cart-line__media">{% if item.image != blank %}{{ item.image | image_url: width: 220 | image_tag: loading: 'lazy', alt: item.image.alt | escape }}{% endif %}</a>
+              <div><a href="{{ item.url }}"><h2>{{ item.product.title }}</h2></a>{% unless item.product.has_only_default_variant %}<p>{{ item.variant.title }}</p>{% endunless %}<p>{{ item.final_price | money }}</p></div>
+              <label>Quantity <input type="number" min="0" name="updates[]" value="{{ item.quantity }}"></label>
+              <strong>{{ item.final_line_price | money }}</strong>
+            </article>
+          {% endfor %}
+        </div>
+        <div class="cart-main__summary"><div><span>Subtotal</span><strong>{{ cart.total_price | money }}</strong></div><button class="button button--outline" type="submit" name="update">Update cart</button><button class="button button--terracotta" type="submit" name="checkout">Checkout</button></div>
+      </form>
+    {% endif %}
+  </div>
+</section>
+
+{% schema %}
+{ "name": "Cart", "settings": [] }
+{% endschema %}

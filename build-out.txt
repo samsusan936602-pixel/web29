@@ -1,0 +1,47 @@
+鈻?Next.js 16.2.12 (Turbopack)
+
+  Creating an optimized production build ...
+鉁?Compiled successfully in 7.1s
+  Running TypeScript ...
+  Finished TypeScript in 15.1s ...
+  Collecting page data using 7 workers ...
+  Generating static pages using 7 workers (0/27) ...
+  Generating static pages using 7 workers (6/27) 
+  Generating static pages using 7 workers (13/27) 
+  Generating static pages using 7 workers (20/27) 
+鉁?Generating static pages using 7 workers (27/27) in 1550ms
+  Finalizing page optimization ...
+
+Route (app)
+鈹?鈼?/
+鈹?鈼?/_not-found
+鈹?鈼?/about
+鈹?鈼?/account
+鈹?鈼?/account/forgot-password
+鈹?鈼?/account/login
+鈹?鈼?/account/register
+鈹?鈼?/cart
+鈹?鈼?/checkout
+鈹?鈼?/community
+鈹?鈼?/contact
+鈹?鈼?/learn
+鈹?鈼?/learn/beginner-guide
+鈹?鈼?/learn/brewing-tips
+鈹?鈼?/learn/setup-ideas
+鈹?鈼?/policies
+鈹?鈼?/policies/accessibility
+鈹?鈼?/policies/cookie
+鈹?鈼?/policies/faq
+鈹?鈼?/policies/privacy
+鈹?鈼?/policies/refund
+鈹?鈼?/policies/returns
+鈹?鈼?/policies/shipping
+鈹?鈼?/policies/terms
+鈹?茠 /product/[slug]
+鈹?鈼?/shop
+鈹?茠 /shop/[category]
+
+
+鈼? (Static)   prerendered as static content
+茠  (Dynamic)  server-rendered on demand
+

@@ -1,0 +1,104 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "BrewCraftLab" [ref=e4] [cursor=pointer]:
+        - /url: /
+      - navigation "Primary navigation" [ref=e5]:
+        - button "Equipment" [ref=e7]
+        - link "Starter Kits" [ref=e10] [cursor=pointer]:
+          - /url: /shop/starter-kits
+        - link "Learn" [ref=e11] [cursor=pointer]:
+          - /url: /learn
+        - link "Our Method" [ref=e12] [cursor=pointer]:
+          - /url: /about
+      - generic [ref=e13]:
+        - button "Search" [ref=e14]
+        - link "Account" [ref=e18] [cursor=pointer]:
+          - /url: /account
+        - button "Cart" [ref=e22]
+  - main [ref=e27]:
+    - paragraph [ref=e31]: Loading...
+  - contentinfo [ref=e32]:
+    - generic [ref=e33]:
+      - generic [ref=e34]:
+        - generic [ref=e35]:
+          - link "B BrewCraft Lab" [ref=e36] [cursor=pointer]:
+            - /url: /
+            - generic [ref=e37]: B
+            - generic [ref=e38]:
+              - generic [ref=e39]: BrewCraft
+              - generic [ref=e40]: Lab
+          - paragraph [ref=e41]: Tools for small batch creators. Designed to make the work more precise, organized, and enjoyable.
+        - generic [ref=e42]:
+          - heading "Shop" [level=4] [ref=e43]
+          - list [ref=e44]:
+            - listitem [ref=e45]:
+              - link "Starter Kits" [ref=e46] [cursor=pointer]:
+                - /url: /shop/starter-kits
+            - listitem [ref=e47]:
+              - link "Fermentation" [ref=e48] [cursor=pointer]:
+                - /url: /shop/fermentation
+            - listitem [ref=e49]:
+              - link "Testing Tools" [ref=e50] [cursor=pointer]:
+                - /url: /shop/testing-tools
+            - listitem [ref=e51]:
+              - link "Cleaning Tools" [ref=e52] [cursor=pointer]:
+                - /url: /shop/cleaning-tools
+        - generic [ref=e53]:
+          - heading "Company" [level=4] [ref=e54]
+          - list [ref=e55]:
+            - listitem [ref=e56]:
+              - link "About Us" [ref=e57] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=e58]:
+              - link "Community" [ref=e59] [cursor=pointer]:
+                - /url: /community
+            - listitem [ref=e60]:
+              - link "Learn" [ref=e61] [cursor=pointer]:
+                - /url: /learn
+            - listitem [ref=e62]:
+              - link "Contact" [ref=e63] [cursor=pointer]:
+                - /url: /contact
+        - generic [ref=e64]:
+          - heading "Support" [level=4] [ref=e65]
+          - list [ref=e66]:
+            - listitem [ref=e67]:
+              - link "Shipping Policy" [ref=e68] [cursor=pointer]:
+                - /url: /policies/shipping
+            - listitem [ref=e69]:
+              - link "Return Policy" [ref=e70] [cursor=pointer]:
+                - /url: /policies/returns
+            - listitem [ref=e71]:
+              - link "Refund Policy" [ref=e72] [cursor=pointer]:
+                - /url: /policies/refund
+            - listitem [ref=e73]:
+              - link "Privacy Policy" [ref=e74] [cursor=pointer]:
+                - /url: /policies/privacy
+            - listitem [ref=e75]:
+              - link "Cookie Policy" [ref=e76] [cursor=pointer]:
+                - /url: /policies/cookie
+            - listitem [ref=e77]:
+              - link "Terms of Service" [ref=e78] [cursor=pointer]:
+                - /url: /policies/terms
+            - listitem [ref=e79]:
+              - link "Accessibility" [ref=e80] [cursor=pointer]:
+                - /url: /policies/accessibility
+            - listitem [ref=e81]:
+              - link "FAQ" [ref=e82] [cursor=pointer]:
+                - /url: /policies/faq
+      - generic [ref=e83]:
+        - generic [ref=e84]:
+          - paragraph [ref=e85]: Payment methods
+          - generic "Supported payment methods" [ref=e87]:
+            - generic "Visa" [ref=e88]
+            - generic "Mastercard" [ref=e91]
+            - generic "American Express" [ref=e94]
+            - generic "Discover" [ref=e97]
+            - generic "PayPal" [ref=e100]
+            - generic "Apple Pay" [ref=e103]
+            - generic "Google Pay" [ref=e106]
+        - generic [ref=e109]:
+          - paragraph [ref=e110]: © 2026 BrewCraft Lab. All rights reserved. Denver, Colorado.
+          - link "Do Not Sell My Personal Information" [ref=e111] [cursor=pointer]:
+            - /url: /policies/privacy
+  - alert [ref=e112]

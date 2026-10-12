@@ -1,0 +1,5 @@
+[     991ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://advaninchbrewcraft-com-au0nfzqi.myshopify.com/collections/starter-kits:0
+[    1344ms] [INFO] [HotReload] CLI hot reload disabled - No hot reload port specified. @ https://advaninchbrewcraft-com-au0nfzqi.myshopify.com/cdn/shopifycloud/theme-hot-reload/theme-hot-reload.js:316
+[    1475ms] [ERROR] Framing 'https://shop.app/' violates the following Content Security Policy directive: "frame-ancestors 'self' https://shop.app https://admin.shopify.com". The request has been blocked.
+ @ :0
+[    1479ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ chrome-error://chromewebdata/:0

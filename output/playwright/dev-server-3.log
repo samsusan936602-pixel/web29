@@ -1,0 +1,29 @@
+
+> web29@0.1.0 dev
+> next dev -p 3011
+
+▲ Next.js 16.2.12 (Turbopack)
+- Local:         http://localhost:3011
+- Network:       http://192.168.8.101:3011
+✓ Ready in 753ms
+
+ GET /product/steel-dual-lever-bottle-capper-with-150-crown-caps 200 in 2.1s (next.js: 1260ms, application-code: 876ms)
+ GET /product/steel-dual-lever-bottle-capper-with-150-crown-caps 200 in 570ms (next.js: 21ms, application-code: 548ms)
+ GET / 200 in 174ms (next.js: 65ms, application-code: 110ms)
+ GET / 200 in 304ms (next.js: 4ms, application-code: 300ms)
+✓ Compiled in 144ms
+ GET / 200 in 452ms (next.js: 190ms, application-code: 261ms)
+ GET / 200 in 132ms (next.js: 9ms, application-code: 123ms)
+ GET / 200 in 75ms (next.js: 8ms, application-code: 67ms)
+ GET / 200 in 914ms (next.js: 5ms, application-code: 909ms)
+✓ Compiled in 86ms
+ GET / 200 in 308ms (next.js: 119ms, application-code: 189ms)
+ GET / 200 in 124ms (next.js: 9ms, application-code: 115ms)
+ GET / 200 in 57ms (next.js: 4ms, application-code: 53ms)
+ GET / 200 in 379ms (next.js: 5ms, application-code: 374ms)
+ GET / 200 in 1095ms (next.js: 304ms, application-code: 791ms)
+✓ Compiled in 1117ms
+ GET / 200 in 1137ms (next.js: 205ms, application-code: 932ms)
+ GET / 200 in 160ms (next.js: 23ms, application-code: 137ms)
+ GET / 200 in 725ms (next.js: 487ms, application-code: 238ms)
+ GET / 200 in 762ms (next.js: 18ms, application-code: 744ms)

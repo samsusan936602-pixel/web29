@@ -1,0 +1,36 @@
+[
+  {
+    "name": "Brand",
+    "settings": [
+      { "type": "image_picker", "id": "logo", "label": "Logo" },
+      { "type": "image_picker", "id": "favicon", "label": "Favicon" },
+      { "type": "text", "id": "brand_name", "label": "Brand name", "default": "BrewCraft Lab" },
+      { "type": "text", "id": "brand_tagline", "label": "Brand tagline", "default": "Tools for small batch creators." },
+      { "type": "text", "id": "legal_business_name", "label": "Legal business name" },
+      { "type": "text", "id": "support_email", "label": "Support email" },
+      { "type": "text", "id": "support_phone", "label": "Support phone" },
+      { "type": "textarea", "id": "business_address", "label": "Business address" }
+    ]
+  },
+  {
+    "name": "Colors",
+    "settings": [
+      { "type": "color", "id": "color_paper", "label": "Paper", "default": "#F3EEE3" },
+      { "type": "color", "id": "color_ink", "label": "Ink", "default": "#172B31" },
+      { "type": "color", "id": "color_teal", "label": "Deep teal", "default": "#16363C" },
+      { "type": "color", "id": "color_teal_dark", "label": "Deep teal dark", "default": "#10262C" },
+      { "type": "color", "id": "color_terracotta", "label": "Terracotta CTA", "default": "#A9472B" },
+      { "type": "color", "id": "color_salmon", "label": "Soft salmon", "default": "#E4A087" },
+      { "type": "color", "id": "color_light", "label": "Light copy", "default": "#F4EDDF" },
+      { "type": "color", "id": "color_divider", "label": "Divider", "default": "#C9C0B2" }
+    ]
+  },
+  {
+    "name": "Social links",
+    "settings": [
+      { "type": "url", "id": "social_instagram", "label": "Instagram URL" },
+      { "type": "url", "id": "social_youtube", "label": "YouTube URL" },
+      { "type": "url", "id": "social_facebook", "label": "Facebook URL" }
+    ]
+  }
+]
